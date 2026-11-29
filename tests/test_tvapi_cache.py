@@ -52,6 +52,8 @@ class FakeSession:
 def _api(session):
     api = tvapi.Api.__new__(tvapi.Api)
     api.session = session
+    api.user = 'someone'
+    api.log = lambda *a, **k: None
     api.profile_token = lambda: 'ptoken'
     api.user_token = lambda: 'utoken'
     api.tr = lambda i: ''
@@ -155,3 +157,60 @@ def test_refresh_tokens_falls_back_when_exchange_fails(monkeypatch, tmp_path):
     _REAL_REFRESH_TOKENS(api)
     assert request_calls == [True]
     assert api._user_token == 'fresh'
+
+
+class _Post:
+    def __init__(self, status_code, js):
+        self.status_code = status_code
+        self._js = js
+        self.text = str(js)
+
+    def json(self):
+        return self._js
+
+
+_ANON_TOKENS = [{'type': 'UserAccount', 'value': 'anon-token'}, {'type': 'UserProfile', 'value': 'p'}]
+
+
+def test_get_stream_without_login_uses_the_legacy_host(monkeypatch):
+    """No DR login: the numeric id ending the item path is resolved on the
+    legacy host with an anonymous token."""
+    posts = []
+    monkeypatch.setattr(tvapi.requests, 'post', lambda url, **kw: posts.append((url, kw)) or _Post(200, _ANON_TOKENS))
+    streams = [{'accessService': 'StandardVideo', 'subtitles': [], 'url': 'https://x/v.m3u8'}]
+    session = FakeSession([FakeResponse(streams)])
+    api = _api(session)
+    api.user = ''
+
+    stream = api.get_stream('uuid-ignored', '/episode/kontant_-en-beskidt-forretning_636027')
+
+    assert stream['url'] == 'https://x/v.m3u8'
+    assert posts[0][0] == tvapi.LEGACY_AUTH_URL + '/authorization/anonymous-sso'
+    call = session.calls[0]
+    assert call['url'] == tvapi.LEGACY_URL + '/account/items/636027/videos'
+    assert call['params']['sub'] == 'Anonymous'
+    assert call['headers']['Authorization'] == 'Bearer anon-token'
+    assert session.cache_disabled_used == 1
+
+
+def test_get_stream_without_login_reports_login_required_on_failure(monkeypatch):
+    monkeypatch.setattr(tvapi.requests, 'post', lambda url, **kw: _Post(404, 'gone'))
+    api = _api(FakeSession([]))
+    api.user = ''
+    try:
+        api.get_stream('x', '/episode/foo_1')
+    except tvapi.LoginRequired:
+        pass
+    else:
+        raise AssertionError('LoginRequired expected')
+
+
+def test_get_stream_without_login_needs_a_numeric_id_in_the_path():
+    api = _api(FakeSession([]))
+    api.user = ''
+    try:
+        api.get_stream('x', '/kanal/drtv')
+    except tvapi.LoginRequired:
+        pass
+    else:
+        raise AssertionError('LoginRequired expected')

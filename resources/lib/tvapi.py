@@ -29,7 +29,9 @@ from __future__ import annotations
 
 import os
 import pickle
+import re
 import time
+import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable, Optional, Union
@@ -44,7 +46,7 @@ from urllib3.util import Retry
 from resources.lib import subtitles
 
 # Re-export the names that used to live in this module
-from resources.lib.constants import A_AA, CHANNEL_IDS, CHANNEL_PRESET, GET_TIMEOUT, URL  # noqa: F401
+from resources.lib.constants import A_AA, CHANNEL_IDS, CHANNEL_PRESET, GET_TIMEOUT, LEGACY_AUTH_URL, LEGACY_URL, URL  # noqa: F401
 from resources.lib.drauth import (  # noqa: F401
     CLIENT_ID,
     exchange_token,
@@ -547,7 +549,9 @@ class Api:
                 items += self.unfold_list(item['list'], progress=progress)
         return items
 
-    def get_stream(self, id: str) -> Optional[dict]:
+    def get_stream(self, id: str, path: str = '') -> Optional[dict]:
+        if not self.user:
+            return self._get_stream_anonymous(path)
         url = URL + f'/account/items/{id}/videos?'
         headers = {'Authorization': f'Bearer {self.user_token()}'}
         data = {
@@ -559,11 +563,14 @@ class Api:
             'resolution': 'HD-1080',
             'sub': 'Registered',
         }
+        return self._fetch_stream(url, data, headers)
+
+    def _fetch_stream(self, url: str, params: dict, headers: dict) -> Optional[dict]:
         # playback URLs carry signed tokens and must always be requested live,
         # never served from the request cache (while keeping the session's
         # retry adapter)
         with self.session.cache_disabled():
-            u = self.session.get(url, params=data, headers=headers, timeout=GET_TIMEOUT)
+            u = self.session.get(url, params=params, headers=headers, timeout=GET_TIMEOUT)
 
         if u.status_code == 200:
             for stream in u.json():
@@ -574,6 +581,45 @@ class Api:
             return None
         else:
             raise ApiException(u.text)
+
+    def _get_stream_anonymous(self, path: str) -> Optional[dict]:
+        """Resolve a stream without a DR login through the legacy host.
+
+        drtv-platform has no anonymous token route, but the legacy
+        dr-massive host still hands out anonymous tokens (the flow yt-dlp
+        uses) and resolves the numeric id that ends every item path
+        ('/episode/kontant_-en-beskidt-forretning_636027'). DR can switch
+        that host off; any failure here is reported as a missing login so
+        the user is pointed at the settings instead of a raw API error.
+        """
+        match = re.search(r'_(\d+)$', path or '')
+        if match is None:
+            raise LoginRequired(self.tr(30909))
+        try:
+            token = self._legacy_anonymous_token()
+            data = {
+                'delivery': 'stream',
+                'device': 'phone_android',
+                'ff': 'idp,ldp,rpt',
+                'lang': 'da',
+                'resolution': 'HD-1080',
+                'sub': 'Anonymous',
+            }
+            headers = {'Authorization': f'Bearer {token}'}
+            return self._fetch_stream(f'{LEGACY_URL}/account/items/{match.group(1)}/videos', data, headers)
+        except (ApiException, requests.RequestException, KeyError, ValueError, IndexError) as ex:
+            self.log(['anonymous playback failed', path, str(ex)[:300]])
+            raise LoginRequired(self.tr(30909)) from ex
+
+    def _legacy_anonymous_token(self) -> str:
+        u = requests.post(
+            f'{LEGACY_AUTH_URL}/authorization/anonymous-sso',
+            params={'device': 'phone_android', 'lang': 'da', 'supportFallbackToken': 'true'},
+            json={'deviceId': str(uuid.uuid4()), 'scopes': ['Catalog'], 'optout': True},
+            timeout=GET_TIMEOUT)
+        if u.status_code != 200:
+            raise ApiException(u.text)
+        return next(t['value'] for t in u.json() if t['type'] == 'UserAccount')
 
     def get_livestream(self, path: str, with_subtitles: bool = False) -> dict:
         channel = self.get_programcard(path)['item']

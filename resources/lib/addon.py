@@ -366,7 +366,7 @@ class DrDkTvAddon:
                 video = self.api.get_livestream(path, with_subtitles=bool_setting('enable.livetv_subtitles'))
                 video['srt_subtitles'] = {}
             else:
-                video = self.api.get_stream(id)
+                video = self.api.get_stream(id, path)
         except tvapi.LoginRequired as ex:
             # drtv-platform has no anonymous token route, so an unconfigured
             # addon cannot resolve a stream. Report the missing login and

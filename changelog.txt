@@ -13,10 +13,12 @@
   setting are gone
 - A token file written by an older version is discarded instead of crashing
   the addon on the first start after the upgrade
-- Playback without a configured DR login now says so and offers to open the
-  settings, instead of failing silently: the new API has no anonymous token
-  route, so an unconfigured addon could not resolve a stream and Kodi just
-  logged "skipping unplayable item"
+- Playback works without a DR login again: the new API has no anonymous token
+  route, so the stream is resolved through DR's legacy host (the route
+  yt-dlp uses) from the numeric id at the end of the item path. If that host
+  is switched off, playback says a login is needed and offers to open the
+  settings, instead of failing silently. Live TV and the account lists still
+  need a login
 - The front page no longer lists the "Top text links" strip or the "Hjælp"
   row; they are site navigation, not programmes. They are recognised by DR's
   TX1 template, so a renamed strip is still skipped

@@ -11,7 +11,7 @@ def test_playvideo_handles_missing_stream(handle, monkeypatch):
     must report failure with the unavailable-video message, not crash."""
     errors = []
     resolved = []
-    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id: None)
+    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id, path='': None)
     monkeypatch.setattr(handle, 'displayError', lambda message='': errors.append(message))
     monkeypatch.setattr(addon_module.xbmcplugin, 'setResolvedUrl',
                         lambda h, succeeded, item: resolved.append(succeeded))
@@ -28,7 +28,7 @@ def test_playvideo_without_login_offers_the_login_dialog(handle, monkeypatch):
     resolve the item as failed and offer the login dialog, not fall through to
     the generic API-error dialog (which left Kodi logging "skipping unplayable
     item" with no hint that a login was missing)."""
-    def raise_login_required(video_id):
+    def raise_login_required(video_id, path=''):
         raise addon_module.tvapi.LoginRequired('login needed')
 
     resolved = []
@@ -143,7 +143,7 @@ def test_route_listvideos_empty_list_shows_empty_directory(handle, monkeypatch):
 
 def _resolved_item_for(handle, monkeypatch, has_adaptive):
     video = {'url': 'https://example.com/v.m3u8', 'subtitles': [], 'srt_subtitles': {}}
-    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id: video)
+    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id, path='': video)
     monkeypatch.setattr(addon_module, 'bool_setting', lambda name: False)
     monkeypatch.setattr(addon_module, 'get_setting', lambda name: '0')
     monkeypatch.setattr(addon_module.xbmc, 'getCondVisibility', lambda cond: has_adaptive)

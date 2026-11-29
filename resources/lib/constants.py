@@ -36,6 +36,9 @@ CHANNEL_PRESET = {
     'TVA Live': 4,
 }
 URL = 'https://api.drtv-platform.dr.dk/api'
+# legacy dr-massive hosts: only used to resolve streams without a DR login
+LEGACY_URL = 'https://production.dr-massive.com/api'
+LEGACY_AUTH_URL = 'https://isl.dr-massive.com/api'
 CLIENT_ID = '283ba39a2cf31d3b81e922b8'
 GET_TIMEOUT = 10
 A_AA = {

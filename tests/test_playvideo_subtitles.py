@@ -51,7 +51,7 @@ def test_playvideo_local_subtitles_passes_selected_path(handle, monkeypatch):
         'srt_subtitles': {'DanishLanguageSubtitles': '/tmp/dk.srt',
                           'ForeignLanguageSubtitles': '/tmp/fi.srt'},
     }
-    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id: video)
+    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id, path='': video)
     monkeypatch.setattr(addon_module, 'bool_setting', lambda name: True)
     monkeypatch.setattr(addon_module, 'get_setting', lambda name: 1)
     monkeypatch.setattr(addon_module.xbmc, 'Player', FakePlayer)
@@ -72,7 +72,7 @@ def test_playvideo_stream_subtitles_use_stream_index(handle, monkeypatch):
         'subtitles': [{'language': 'ForeignLanguageSubtitles'}],
         'srt_subtitles': {},
     }
-    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id: video)
+    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id, path='': video)
     monkeypatch.setattr(addon_module, 'bool_setting', lambda name: False)
     monkeypatch.setattr(addon_module, 'get_setting', lambda name: 0)
     monkeypatch.setattr(addon_module.xbmc, 'Player', FakePlayer)
@@ -94,7 +94,7 @@ def test_playvideo_foreign_stream_not_the_danish_file(handle, monkeypatch):
         'subtitles': [{'language': 'ForeignLanguageSubtitles'}],
         'srt_subtitles': {'DanishLanguageSubtitles': '/tmp/dk.srt'},
     }
-    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id: video)
+    monkeypatch.setattr(handle.api, 'get_stream', lambda video_id, path='': video)
     monkeypatch.setattr(addon_module, 'bool_setting',
                         lambda name: name not in ['enable.subtitles'])
     monkeypatch.setattr(addon_module, 'get_setting', lambda name: 0)
