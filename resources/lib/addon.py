@@ -509,7 +509,7 @@ class DrDkTvAddon:
             self.displayLoginRequired(str(ex))
 
         except tvapi.ApiException as ex:
-            log(['API exception', query], level=1)
+            log(['API exception', query, str(ex)[:500]], level=1)
             self.displayError(str(ex))
 
         except OSError as ex:
