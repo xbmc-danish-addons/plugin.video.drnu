@@ -660,7 +660,20 @@ class Api:
         # geoLocation is required here; without it the endpoint answers 400.
         # It must be the device's actual location: 'dk' from abroad gets
         # unsigned URLs that the CDN rejects with 403.
-        js = self._request_get(url, params={'geoLocation': self.geo_location()}, headers=headers, use_cache=use_cache)
+        # Outside Denmark DR signs the URLs (the '...Eu' entries), and the
+        # signature carries an expiry of about a day. A cached response can
+        # therefore hand out a URL that has already expired, which fails with
+        # the same 403, so non-Danish responses are never cached.
+        geo = self.geo_location()
+        if geo == 'dk' and use_cache:
+            js = self._request_get(url, params={'geoLocation': geo}, headers=headers)
+        else:
+            # keep the session (its retry adapter) but bypass the cache
+            with self.session.cache_disabled():
+                u = self.session.get(url, params={'geoLocation': geo}, headers=headers, timeout=GET_TIMEOUT)
+            if u.status_code != 200:
+                raise ApiException(u.text)
+            js = u.json()
         links = {item['type']: item['link'] for item in js}
 
         EU = 'Eu' if 'hlsURLEu' in links else ''
