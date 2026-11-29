@@ -59,27 +59,6 @@
     ]
   },
   {
-    "label": "Top text links + Jul (2)",
-    "url": "?listVideos=/liste/top-text-links-jul-2",
-    "params": {
-      "listVideos": "/liste/top-text-links-jul-2"
-    },
-    "info": {
-      "resume": null
-    },
-    "properties": {},
-    "contextmenu": [
-      [
-        "30205",
-        "RunAddon(plugin.video.drnu,?show=areaselector)"
-      ],
-      [
-        "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/liste/top-text-links-jul-2&nocache=1)"
-      ]
-    ]
-  },
-  {
     "label": "Nye programmer",
     "url": "?listVideos=/liste/nye-programmer-xf0na",
     "params": {
@@ -580,27 +559,6 @@
       [
         "30217",
         "RunAddon(plugin.video.drnu,?listVideos=/liste/p3-dokumentarer-xs5g7&nocache=1)"
-      ]
-    ]
-  },
-  {
-    "label": "Hjælp",
-    "url": "?listVideos=/liste/hjlp-xjtmq",
-    "params": {
-      "listVideos": "/liste/hjlp-xjtmq"
-    },
-    "info": {
-      "resume": null
-    },
-    "properties": {},
-    "contextmenu": [
-      [
-        "30205",
-        "RunAddon(plugin.video.drnu,?show=areaselector)"
-      ],
-      [
-        "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/liste/hjlp-xjtmq&nocache=1)"
       ]
     ]
   },

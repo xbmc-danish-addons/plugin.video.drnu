@@ -1,14 +1,18 @@
 [
   {
-    "label": "Nyheder",
-    "url": "?listVideos=/kategorier/nyhederogdebat&seasons=False",
+    "label": "Babylon Berlin 5",
+    "url": "?listVideos=/saeson/babylon-berlin_620932&seasons=False",
     "params": {
-      "listVideos": "/kategorier/nyhederogdebat",
+      "listVideos": "/saeson/babylon-berlin_620932",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Nyheder"
+      "title": "Babylon Berlin 5",
+      "plot": "Den kritikerroste tyske gigantsatsning 'Babylon Berlin' genskaber Berlin i de brølende 20'ere og start-30'ere. Serien er den dyreste ikke-engelsksprogede dramaserie nogensinde.",
+      "plotoutline": "Farvel til Berlin - sidste sæson af det kritikerroste tyske giganthit",
+      "season": 5,
+      "mediatype": "season"
     },
     "properties": {},
     "contextmenu": [
@@ -18,24 +22,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=0c303fb2-0d97-4b96-b1a9-644c867b5258)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=747004fa-0e7a-4794-8f46-5664f4d83051)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/nyhederogdebat&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/babylon-berlin_620932&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Jul",
-    "url": "?listVideos=/kategorier/jul&seasons=False",
+    "label": "Dragehjerter - dating i nye roller",
+    "url": "?listVideos=/serie/dragehjerter-_-dating-i-nye-roller_629365&seasons=False",
     "params": {
-      "listVideos": "/kategorier/jul",
+      "listVideos": "/serie/dragehjerter-_-dating-i-nye-roller_629365",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Jul"
+      "title": "Dragehjerter - dating i nye roller",
+      "plot": "16 singler flytter ind på et slot. De får tildelt en fantasykarakter og skal date hinanden på en helt ny måde. For måske er det lettere at finde kærligheden, når man får lov til at være en anden."
     },
     "properties": {},
     "contextmenu": [
@@ -45,24 +50,27 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=ee332e1c-36d4-4d69-aab5-32c8619c8bca)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=59fd745a-d6a6-486d-a921-a262722b27d8)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/jul&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/dragehjerter-_-dating-i-nye-roller_629365&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Dokumentar",
-    "url": "?listVideos=/kategorier/dokumentar&seasons=False",
+    "label": "Den, der slap væk 2",
+    "url": "?listVideos=/saeson/den-der-slap-vaek_607380&seasons=False",
     "params": {
-      "listVideos": "/kategorier/dokumentar",
+      "listVideos": "/saeson/den-der-slap-vaek_607380",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Dokumentar"
+      "title": "Den, der slap væk 2",
+      "plot": "Et lig findes i en skov. Fundet har uhyggelige ligheder med en 12 år gammel drabssag. Er der en kopimorder på spil? Politifolkene - og ekskæresterne - Ffion og Rick går på jagt efter svaret.",
+      "season": 2,
+      "mediatype": "season"
     },
     "properties": {},
     "contextmenu": [
@@ -72,24 +80,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=5891bcb1-727c-4417-a3da-67502669b0cb)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=16ab61cd-accf-4532-8f04-a297aeb456bd)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/dokumentar&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/den-der-slap-vaek_607380&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Serier",
-    "url": "?listVideos=/kategorier/fiktionsserier&seasons=False",
+    "label": "Nøglerne til slottet",
+    "url": "?listVideos=/serie/noeglerne-til-slottet_621001&seasons=False",
     "params": {
-      "listVideos": "/kategorier/fiktionsserier",
+      "listVideos": "/serie/noeglerne-til-slottet_621001",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Serier"
+      "title": "Nøglerne til slottet",
+      "plot": "Hemmelige rum, private arkiver og gemte steder. Fra Blenheim Palace til Versailles udforsker og afslører historiker Lucy Worsley de skjulte historier bag Europas mest ikoniske og storslåede paladser."
     },
     "properties": {},
     "contextmenu": [
@@ -99,24 +108,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=186b609d-8a80-4220-84d5-5a1eb077b53d)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=3916b71d-4dbb-4b12-b365-ab7aaccd4604)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/fiktionsserier&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/noeglerne-til-slottet_621001&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Film",
-    "url": "?listVideos=/kategorier/film&seasons=False",
+    "label": "Magter ikke mænd",
+    "url": "?listVideos=/serie/magter-ikke-maend_628445&seasons=False",
     "params": {
-      "listVideos": "/kategorier/film",
+      "listVideos": "/serie/magter-ikke-maend_628445",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Film"
+      "title": "Magter ikke mænd",
+      "plot": "Fem kvinder er trætte af mænd og deler deres vildeste, sjoveste og mest håbløse datingoplevelser på TikTok. Vi møder kvinderne bag skærmene og spørger: Hvad sker der med drømmen om kærlighed, når troen på mænd er ved at forsvinde?"
     },
     "properties": {},
     "contextmenu": [
@@ -126,24 +136,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=812ba887-dd65-4716-a07a-22371e821e55)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=998b256b-52fa-4b2c-90fe-55e50c919de2)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/film&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/magter-ikke-maend_628445&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Livsstil",
-    "url": "?listVideos=/kategorier/livsstil&seasons=False",
+    "label": "Korpigerne",
+    "url": "?listVideos=/serie/korpigerne_632465&seasons=False",
     "params": {
-      "listVideos": "/kategorier/livsstil",
+      "listVideos": "/serie/korpigerne_632465",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Livsstil"
+      "title": "Korpigerne",
+      "plot": "Korpigerne følger piger mellem 12 og 16 år i DR Juniorkoret gennem auditions, store koncerter og et teenageliv fyldt med tætte venskaber, solodrømme, store opture og svære skuffelser. Sammen skaber de musik, mens de hver især forsøger at finde deres plads"
     },
     "properties": {},
     "contextmenu": [
@@ -153,24 +164,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=b68b8535-1b4b-4d4b-a36b-fcd39d754ae1)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=2cda2fe7-7047-44e7-ac1b-cd9de4e21403)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/livsstil&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/korpigerne_632465&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Sport",
-    "url": "?listVideos=/kategorier/sport&seasons=False",
+    "label": "Børn eller ej",
+    "url": "?listVideos=/serie/boern-eller-ej_632094&seasons=False",
     "params": {
-      "listVideos": "/kategorier/sport",
+      "listVideos": "/serie/boern-eller-ej_632094",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Sport"
+      "title": "Børn eller ej",
+      "plot": "To par står over for en af livets største beslutninger: Skal de have børn - eller ej? Det er ikke længere en løs snak om fremtiden, men et valg, der kan splitte deres forhold ad. De mærker forventningerne fra omverdenen og et biologisk ur, der tikker, men"
     },
     "properties": {},
     "contextmenu": [
@@ -180,24 +192,27 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=9b1fbbaa-7a1f-46e2-872b-ecf2a4b04d75)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=fdda606a-4e55-48d4-916c-a2acd2a618ef)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/sport&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/boern-eller-ej_632094&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Historie",
-    "url": "?listVideos=/kategorier/historie&seasons=False",
+    "label": "Signe Moldes Roadshow 2",
+    "url": "?listVideos=/saeson/signe-moldes-roadshow_634943&seasons=False",
     "params": {
-      "listVideos": "/kategorier/historie",
+      "listVideos": "/saeson/signe-moldes-roadshow_634943",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Historie"
+      "title": "Signe Moldes Roadshow 2",
+      "plot": "Hvad ville du foreslå vores politikere, hvis du fik muligheden? I Signe Moldes Roadshow går danskerne på scenen med deres egne konkrete borgerforslag - og forsøger at overbevise et panel af toppolitikere fra Christiansborg. Forbyd AI i folkeskolen! Giv ko",
+      "season": 2,
+      "mediatype": "season"
     },
     "properties": {},
     "contextmenu": [
@@ -207,26 +222,32 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=40fe5405-9ac3-4e7e-b7d3-018f24e78a64)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=83369aca-e871-4ec6-aac1-1edfbac7db82)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/historie&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/signe-moldes-roadshow_634943&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Natur",
-    "url": "?listVideos=/kategorier/natur&seasons=False",
+    "label": "Epsteins modelfælde",
+    "url": "?playVideo=48cb38b8-bd23-4418-ba9d-d491f838b291&kids=False&idpath=/program/epsteins-modelfaelde_632115",
     "params": {
-      "listVideos": "/kategorier/natur",
-      "seasons": "False"
+      "playVideo": "48cb38b8-bd23-4418-ba9d-d491f838b291",
+      "kids": "False",
+      "idpath": "/program/epsteins-modelfaelde_632115"
     },
     "info": {
       "resume": null,
-      "title": "Natur"
+      "title": "Epsteins modelfælde",
+      "plot": "De hjalp Jeffrey Epstein med at få adgang til unge kvinder fra hele verden - selv efter hans dom for sexforbrydelser. Nu afslører nye vidnesbyrd fra modeller og dokumenter fra det amerikanske justitsministerium, hvordan talentspejdere, modelbureauer og ma",
+      "plotoutline": "Nye vidnesbyrd afslører, hvem der hjalp Epstein med at finde sine ofre",
+      "mediatype": "tvshow"
     },
-    "properties": {},
+    "properties": {
+      "IsPlayable": "true"
+    },
     "contextmenu": [
       [
         "30205",
@@ -234,24 +255,24 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=3fbfeea9-effb-490f-8d9a-1363373450bd)"
-      ],
-      [
-        "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/natur&seasons=False&nocache=1)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=48cb38b8-bd23-4418-ba9d-d491f838b291)"
       ]
     ]
   },
   {
-    "label": "Kultur",
-    "url": "?listVideos=/kategorier/kultur&seasons=False",
+    "label": "Maria Wern 10",
+    "url": "?listVideos=/saeson/maria-wern_621662&seasons=False",
     "params": {
-      "listVideos": "/kategorier/kultur",
+      "listVideos": "/saeson/maria-wern_621662",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Kultur"
+      "title": "Maria Wern 10",
+      "plot": "Maria Wern er enlig mor til to og vicekommissær på den svenske ø Gotland. Og så er hun hovedperson i den svenske krimserie 'Maria Wern', der bygger på romaner af Anna Jansson.",
+      "plotoutline": "Fire nye sager venter den svenske vicekommissær",
+      "season": 10,
+      "mediatype": "season"
     },
     "properties": {},
     "contextmenu": [
@@ -261,24 +282,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=ac70941d-b9fe-4069-9238-b259b2e56db4)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=1ffd162a-bc18-4a6a-97c0-e9b77dfdf9be)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/kultur&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/maria-wern_621662&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Krimi",
-    "url": "?listVideos=/kategorier/krimi&seasons=False",
+    "label": "Ukendt makker, ukendt land",
+    "url": "?listVideos=/serie/ukendt-makker-ukendt-land_626605&seasons=False",
     "params": {
-      "listVideos": "/kategorier/krimi",
+      "listVideos": "/serie/ukendt-makker-ukendt-land_626605",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Krimi"
+      "title": "Ukendt makker, ukendt land",
+      "plot": "Hvad sker der, når man sender unge og ældre til Sydkorea sammen, tilføjer youtuberen Jeppe Ølgaard, og et hav af vanvittige koreanske udfordringer undervejs på deres rejse. Det er UKENDT MAKKER - UKENDT LAND."
     },
     "properties": {},
     "contextmenu": [
@@ -288,24 +310,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=8a8718d7-4c15-4ec5-b1bd-64761e35d5eb)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=ef2c24eb-0e05-4c8b-96a4-636ea4b17a3d)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/krimi&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/ukendt-makker-ukendt-land_626605&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Underholdning og satire",
-    "url": "?listVideos=/kategorier/underholdning&seasons=False",
+    "label": "Det danske filmmirakel",
+    "url": "?listVideos=/serie/det-danske-filmmirakel_627898&seasons=False",
     "params": {
-      "listVideos": "/kategorier/underholdning",
+      "listVideos": "/serie/det-danske-filmmirakel_627898",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Underholdning og satire"
+      "title": "Det danske filmmirakel",
+      "plot": "En flok unge og rebelske filmfolk, med nogle kompromisløse ledere og visionære originaler omkring sig, ændrer dansk fiktion for altid ved at eksperimentere, nedbryde normer og overskride grænser."
     },
     "properties": {},
     "contextmenu": [
@@ -315,24 +338,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=9f2491a4-6152-4a5d-b27b-ca167a799e4a)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=335c6189-c7f6-42cd-b286-4b6cbf7446a3)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/underholdning&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/det-danske-filmmirakel_627898&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Gensyn",
-    "url": "?listVideos=/gensyn&seasons=False",
+    "label": "SoMe-krigerne på Borgen",
+    "url": "?listVideos=/serie/some_krigerne-paa-borgen_623435&seasons=False",
     "params": {
-      "listVideos": "/gensyn",
+      "listVideos": "/serie/some_krigerne-paa-borgen_623435",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Gensyn"
+      "title": "SoMe-krigerne på Borgen",
+      "plot": "Under valget 2026 følger vi unge SoMe-ansatte bag politikerne i kampen om vores opmærksomhed. Hvor langt vil de gå med sjove og provokerende videoer, og hvad betyder det for den demokratiske samtale?"
     },
     "properties": {},
     "contextmenu": [
@@ -342,24 +366,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=32cf5b21-1e48-4580-8795-3e30578f7307)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=9758ba66-c8c1-4189-b70a-077486d0739a)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/gensyn&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/some_krigerne-paa-borgen_623435&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Minisjang",
-    "url": "?listVideos=/minisjang&seasons=False",
+    "label": "Du skulle høre dig selv",
+    "url": "?listVideos=/serie/du-skulle-hoere-dig-selv_630498&seasons=False",
     "params": {
-      "listVideos": "/minisjang",
+      "listVideos": "/serie/du-skulle-hoere-dig-selv_630498",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Minisjang"
+      "title": "Du skulle høre dig selv",
+      "plot": "Tre par lader to eksperter overvåge dem i 30 dage, og viser dem de skænderier, der går igen. Kan parrene ændre adfærd, når først de hører og ser sig selv udefra? Se med i et banebrydende eksperiment."
     },
     "properties": {},
     "contextmenu": [
@@ -369,24 +394,28 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=041fa86e-c582-4a26-a813-ba1b33124616)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=d64c64ba-4bcf-4a72-aab5-c6ee69851de0)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/minisjang&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/du-skulle-hoere-dig-selv_630498&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Ramasjang",
-    "url": "?listVideos=/ramasjang&seasons=False",
+    "label": "Kontant 2026",
+    "url": "?listVideos=/saeson/kontant_574026&seasons=False",
     "params": {
-      "listVideos": "/ramasjang",
+      "listVideos": "/saeson/kontant_574026",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Ramasjang"
+      "title": "Kontant 2026",
+      "plot": "Kontant er forbrugermagasinet, som undersøger væsentlige emner, der berører danskerne og deres pengepung. Redaktionen modtager omkring 5000 henvendelser om året og har stærkt fokus på forbrugernes dagsorden. Programmet tager forbrugernes klager op og følg",
+      "plotoutline": "Tagline text",
+      "season": 2026,
+      "mediatype": "season"
     },
     "properties": {},
     "contextmenu": [
@@ -396,24 +425,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=4d3e10d3-af52-4d4f-8ac5-8bcb3e7954b9)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=ef8a3585-b5ec-422a-a381-bbb405ad6686)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/ramasjang&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/kontant_574026&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "Ultra",
-    "url": "?listVideos=/ultra&seasons=False",
+    "label": "Superkræsen",
+    "url": "?listVideos=/serie/superkraesen_627884&seasons=False",
     "params": {
-      "listVideos": "/ultra",
+      "listVideos": "/serie/superkraesen_627884",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "Ultra"
+      "title": "Superkræsen",
+      "plot": "Fem superkræsne danskere tjekker ind på en mad-bootcamp, hvor Christian Bonde, Mette Blomsterberg og Marie Steenberger udfordrer deres madvaner. Men hvor kræsen kan man egentlig være og hvilke personlige omkostninger har det?"
     },
     "properties": {},
     "contextmenu": [
@@ -423,24 +453,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=df02b35b-a4ca-4f59-a827-23dd79901866)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=48a01deb-d879-4ae1-bb23-610ac240341d)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/ultra&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/superkraesen_627884&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "P3",
-    "url": "?listVideos=/kategorier/p3&seasons=False",
+    "label": "Hitlers håndlangere",
+    "url": "?listVideos=/serie/hitlers-haandlangere_620984&seasons=False",
     "params": {
-      "listVideos": "/kategorier/p3",
+      "listVideos": "/serie/hitlers-haandlangere_620984",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "P3"
+      "title": "Hitlers håndlangere",
+      "plot": "Magt, ambition eller fanatisme. Hvad drev dem, der stod Hitler nærmest? Serien undersøger hans inderkreds: Martin Bormann, Albert Speer, Joseph Goebbels, Rudolf Hess, Hermann Göring og Eva Braun."
     },
     "properties": {},
     "contextmenu": [
@@ -450,24 +481,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=04273a5a-3d29-4ac3-b23e-c0c33b1de197)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=c026c031-fe0a-408f-93ef-12b8347c6b8f)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/p3&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/hitlers-haandlangere_620984&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "DR1",
-    "url": "?listVideos=/kategorier/dr1&seasons=False",
+    "label": "Tossede turister",
+    "url": "?listVideos=/serie/tossede-turister_621007&seasons=False",
     "params": {
-      "listVideos": "/kategorier/dr1",
+      "listVideos": "/serie/tossede-turister_621007",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "DR1"
+      "title": "Tossede turister",
+      "plot": "Vanvittige udfordringer, som de fleste ville holde sig fra, venter komikerduoen Jack og Falcon, når de kaster sig over en liste af ekstreme rejse- og overlevelsesoplevelser i alverdens lande."
     },
     "properties": {},
     "contextmenu": [
@@ -477,24 +509,25 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=fdadb3a7-0438-41ca-aca0-0a75cba97f8b)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=4a936edc-c173-48ff-8fd0-00353d279c7c)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/dr1&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/tossede-turister_621007&seasons=False&nocache=1)"
       ]
     ]
   },
   {
-    "label": "DR2",
-    "url": "?listVideos=/kategorier/dr2&seasons=False",
+    "label": "Indefra med Anders Agger - Gaden i Grenaa",
+    "url": "?listVideos=/serie/indefra-med-anders-agger-_-gaden-i-grenaa_596288&seasons=False",
     "params": {
-      "listVideos": "/kategorier/dr2",
+      "listVideos": "/serie/indefra-med-anders-agger-_-gaden-i-grenaa_596288",
       "seasons": "False"
     },
     "info": {
       "resume": null,
-      "title": "DR2"
+      "title": "Indefra med Anders Agger - Gaden i Grenaa",
+      "plot": "Over tre måneder besøger Anders Agger Fredensgade og dens beboere i Grenaa. \nEn gade, man altid har bedt sine børn gå udenom. Og et billede på alt det, der kan gå galt i selv de bedste familier.\nI de 24 ens rækkehuse bor hovedsageligt mænd med det tilfæll"
     },
     "properties": {},
     "contextmenu": [
@@ -504,11 +537,557 @@
       ],
       [
         "30009",
-        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=4123ff36-577a-4a8f-8b3a-530380fe76a6)"
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=988c5dc6-63dd-44c3-be7e-9ba74b4692e4)"
       ],
       [
         "30217",
-        "RunAddon(plugin.video.drnu,?listVideos=/kategorier/dr2&seasons=False&nocache=1)"
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/indefra-med-anders-agger-_-gaden-i-grenaa_596288&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Med på legen",
+    "url": "?listVideos=/serie/med-paa-legen_627911&seasons=False",
+    "params": {
+      "listVideos": "/serie/med-paa-legen_627911",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Med på legen",
+      "plot": "Hvor åbne og villige til at lege med er danskerne egentlig? Det tester Jesper Ole Feit Andersen, når han sender tre hold kendte danskere rundt i landet for at løse sjove opgaver i \"Med på legen\"."
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=89ac11d1-733c-4c6e-8b33-dd1e6062a1cf)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/med-paa-legen_627911&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Pigen, der aldrig kom hjem",
+    "url": "?listVideos=/serie/pigen-der-aldrig-kom-hjem_618236&seasons=False",
+    "params": {
+      "listVideos": "/serie/pigen-der-aldrig-kom-hjem_618236",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Pigen, der aldrig kom hjem",
+      "plot": "Fuld og helt alene. I 2019 forsvinder en 21-årig kvinde efter en bytur - og udløser en af de største eftersøgninger i britisk historie. Hvad skete der med Libby Squire - og hvem stod bag?"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=9d8785ba-c33f-4ea9-a8fa-366d8e6a55c6)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/pigen-der-aldrig-kom-hjem_618236&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Nørgaards særlige sans",
+    "url": "?playVideo=b6479f23-3f85-47b0-8155-9c90eaa30136&kids=False&idpath=/program/noergaards-saerlige-sans_627906",
+    "params": {
+      "playVideo": "b6479f23-3f85-47b0-8155-9c90eaa30136",
+      "kids": "False",
+      "idpath": "/program/noergaards-saerlige-sans_627906"
+    },
+    "info": {
+      "resume": null,
+      "title": "Nørgaards særlige sans",
+      "plot": "Fænomenet teenagere er helt nyt, da 25-årige Jørgen Nørgaard i 1958 overtager familiens skrantende sørgemagasin på Strøget i København. Gennem 5 årtier udvikler han sin egen måde at sælge tøj på. Han hylder ungdommen og blander købmandsgerning med kunst o",
+      "plotoutline": "Gennem fem årtier udviklede Jørgen Nørgaard sin egen måde at sælge tøj på",
+      "mediatype": "tvshow"
+    },
+    "properties": {
+      "IsPlayable": "true"
+    },
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=b6479f23-3f85-47b0-8155-9c90eaa30136)"
+      ]
+    ]
+  },
+  {
+    "label": "Kollegiet",
+    "url": "?listVideos=/serie/kollegiet_627917&seasons=False",
+    "params": {
+      "listVideos": "/serie/kollegiet_627917",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Kollegiet",
+      "plot": "For godt 30 år siden fik DR unik adgang til livet på en kollegiegang i den populære serie \"Nye II\", som gav et indblik i de unges liv. Nu er vi tilbage på Egmont Kollegiet i København. For hvordan er livet som ung - 30 år senere? Hvad er forandret, og hva"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=e311f6c8-1af6-45bb-918c-45bbb09e7693)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/kollegiet_627917&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Brutale børn",
+    "url": "?listVideos=/serie/brutale-boern_627993&seasons=False",
+    "params": {
+      "listVideos": "/serie/brutale-boern_627993",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Brutale børn",
+      "plot": "Efter drabet på 15-årige Elias afdækker journalisten Isabel Morales en mørk digital verden, hvor unge filmer og deler vold og ydmygelser på nettet. Hvad får en 14-årig dreng til at filme kniven lige efter, han har begået et drab?"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=273a1a83-7f12-417c-b18f-0482e6f36094)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/brutale-boern_627993&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Generation hovedpine",
+    "url": "?listVideos=/serie/generation-hovedpine_627891&seasons=False",
+    "params": {
+      "listVideos": "/serie/generation-hovedpine_627891",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Generation hovedpine",
+      "plot": "Sebastian Kanani undersøger unges paracetamolforbrug. I 2025 købte 9% af 15-30-årige det på recept - 56% flere end i 2014. Hvorfor så meget? Hvad gør det ved kroppen, og hvad siger det om vores kultur?"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=cc2e5825-db75-4837-8161-b461bb9606fc)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/generation-hovedpine_627891&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Kriminelt 7",
+    "url": "?listVideos=/saeson/kriminelt_577697&seasons=False",
+    "params": {
+      "listVideos": "/saeson/kriminelt_577697",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Kriminelt 7",
+      "plot": "Kriminelt dykker ned i store straffesager og går tæt på de mennesker, som har kriminalitet helt inde på livet. \nVært: Trine Maria Ilsøe.",
+      "season": 7,
+      "mediatype": "season"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=0d6179c8-b9ef-4f26-a590-1871dfc65511)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/kriminelt_577697&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Ud i vildmarken med Simon Reeve 2",
+    "url": "?listVideos=/saeson/ud-i-vildmarken-med-simon-reeve_620996&seasons=False",
+    "params": {
+      "listVideos": "/saeson/ud-i-vildmarken-med-simon-reeve_620996",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Ud i vildmarken med Simon Reeve 2",
+      "plot": "Vi bor på en overbefolket planet. Men der er stadig vidtstrakte områder, hvor det er naturen, der bestemmer. Tag med Simon Reeve, når han forsøger at krydse fire af de sidste store vildmarker.",
+      "season": 2,
+      "mediatype": "season"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=c2ea9da9-a68a-427f-b35f-edc227df2991)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/ud-i-vildmarken-med-simon-reeve_620996&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Når alt slukker",
+    "url": "?listVideos=/serie/naar-alt-slukker_626604&seasons=False",
+    "params": {
+      "listVideos": "/serie/naar-alt-slukker_626604",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Når alt slukker",
+      "plot": "Hvad sker der, når man uden varsel mister strøm, vand, varme og internet? I dette eksperiment flytter 10 danskere ind i fem lejligheder ved siden af hinanden. De ved godt, de skal være med i et tv-eksperiment - men de ved ikke, hvad det går ud på. Efter f"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=01b77757-78c6-430e-9c51-adeb200355fc)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/naar-alt-slukker_626604&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Mors dreng",
+    "url": "?listVideos=/serie/mors-dreng_622934&seasons=False",
+    "params": {
+      "listVideos": "/serie/mors-dreng_622934",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Mors dreng",
+      "plot": "Forholdet mellem mor og søn er skildret som noget helt særligt. Men hvad betyder det for en ung mand, når hans mor flytter med ind i voksenlivet?\nI \"Mors dreng\" følger vi 5 sønner og deres mødre og går tæt på relationen på et tidspunkt i livet, hvor sønne"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=b8333c00-a643-443a-bca8-bd7b58e4c4a8)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/mors-dreng_622934&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "The Other Bennet Sister",
+    "url": "?listVideos=/serie/the-other-bennet-sister_626927&seasons=False",
+    "params": {
+      "listVideos": "/serie/the-other-bennet-sister_626927",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "The Other Bennet Sister",
+      "plot": "Skal hun forsøge at behage sin familie? Eller at finde sin egen vej i livet? Veloplagt, kritikerrost dramaserie med en helt ny vinkel på Jane Austens klassiker 'Stolthed og fordom'."
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=a78e9e12-ff52-4144-9d55-28650eb7d1bc)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/the-other-bennet-sister_626927&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Mord efter bogen 2",
+    "url": "?listVideos=/saeson/mord-efter-bogen_607402&seasons=False",
+    "params": {
+      "listVideos": "/saeson/mord-efter-bogen_607402",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Mord efter bogen 2",
+      "plot": "Han er boghandler i efterkrigstidens London - og så hjælper han politiet med at opklare drabssager. Britisk krimiserie.",
+      "season": 2,
+      "mediatype": "season"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=158cfbc7-1d1c-4646-af93-689123b63f26)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/mord-efter-bogen_607402&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Stjernerne fra lokal-tv",
+    "url": "?listVideos=/serie/stjernerne-fra-lokal_tv_625621&seasons=False",
+    "params": {
+      "listVideos": "/serie/stjernerne-fra-lokal_tv_625621",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Stjernerne fra lokal-tv",
+      "plot": "Bornholmske kultfigurer, erotik, nordjysk bingo og kristent børne-tv. En kulørt dansk kulturrevolution fortalt af dem, der vendte bunden i vejret på danskernes fjernsyn. Puk Elgård, Stéphanie Surrugue, Jacob Riising m.fl. ser tilbage på deres første spæde"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=9ba970cd-afeb-4372-8bb5-621577409674)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/stjernerne-fra-lokal_tv_625621&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Høst",
+    "url": "?listVideos=/serie/hoest_623827&seasons=False",
+    "params": {
+      "listVideos": "/serie/hoest_623827",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Høst",
+      "plot": "Landmanden Gorm afslører gårdens fremtid og peger på en arvtager ingen havde set komme. Det bliver begyndelsen på et opgør mellem hans voksne børn om, hvem der skal føre familiegården videre.\n\nMedvirkende: Katrine Greis-Rosenthal, Elliott Crosset Hove, Si"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=d597df6f-a28f-4fd8-b869-81008c7e8231)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/hoest_623827&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Ultra Vildt! 1",
+    "url": "?listVideos=/saeson/ultra-vildt_550416&seasons=False",
+    "params": {
+      "listVideos": "/saeson/ultra-vildt_550416",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Ultra Vildt! 1",
+      "plot": "Hvor vildt kan det blive, når man kaster sig ud i naturens største udfordringer? Emil Poulsen tester på egen krop, hvad der sker, når han synker i kviksand i Danmark, overlever 24 timer på en øde ø eller dykker ned til sunkne skibe i iskoldt vand. Underve",
+      "season": 1,
+      "mediatype": "season"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=f65289ca-f0cc-4770-98b2-aef0a9fc314a)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/ultra-vildt_550416&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Frank & Kastaniegaarden 2026",
+    "url": "?listVideos=/saeson/frank-and-kastaniegaarden_567443&seasons=False",
+    "params": {
+      "listVideos": "/saeson/frank-and-kastaniegaarden_567443",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Frank & Kastaniegaarden 2026",
+      "plot": "I Frank & Kastaniegarden (tidligere Bonderøven) viser Frank Erichsen vejen til et liv med fokus på bæredygtighed og selvforsyning. Udgangspunktet er familielivet på Kastaniegaarden, hvor han finder på nye idéer med inspiration fra nær og fjern.",
+      "season": 2026,
+      "mediatype": "season"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=178d0eb3-92fc-4008-8d6e-8b0e66db0010)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/frank-and-kastaniegaarden_567443&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Kommissionen",
+    "url": "?listVideos=/serie/kommissionen_589959&seasons=False",
+    "params": {
+      "listVideos": "/serie/kommissionen_589959",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Kommissionen",
+      "plot": "Aktuel satire. DR har nedsat Kommissionen for at undersøge magtens hykleri. Her tager Simon Talbot og et skarpt hold af satirikere dig gennem ugens aktuelle nyheder og verdens absurditeter."
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=5ef9f771-a88b-4869-9429-17c57fd046c0)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/kommissionen_589959&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "FredagsTamTam",
+    "url": "?listVideos=/serie/fredagstamtam_357146&seasons=False",
+    "params": {
+      "listVideos": "/serie/fredagstamtam_357146",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "FredagsTamTam",
+      "plot": "En fantastisk blanding af helt nye og klassiske tegnefilm for børn og deres forældre - det er god TamTam!",
+      "plotoutline": "En fantastisk blanding af helt nye og klassiske tegnefilm"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=38939752-f702-4ab1-856d-f8c609621e4d)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/serie/fredagstamtam_357146&seasons=False&nocache=1)"
+      ]
+    ]
+  },
+  {
+    "label": "Ultra Gaming 10",
+    "url": "?listVideos=/saeson/ultra-gaming_587030&seasons=False",
+    "params": {
+      "listVideos": "/saeson/ultra-gaming_587030",
+      "seasons": "False"
+    },
+    "info": {
+      "resume": null,
+      "title": "Ultra Gaming 10",
+      "plot": "Her finder du sjove og vilde gaming-klip om Fortnite, FIFA, Minecraft og meget, meget andet godt.",
+      "season": 10,
+      "mediatype": "season"
+    },
+    "properties": {},
+    "contextmenu": [
+      [
+        "30205",
+        "RunAddon(plugin.video.drnu,?show=areaselector)"
+      ],
+      [
+        "30009",
+        "RunPlugin(plugin://plugin.video.drnu/?addfavorite=e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30)"
+      ],
+      [
+        "30217",
+        "RunAddon(plugin.video.drnu,?listVideos=/saeson/ultra-gaming_587030&seasons=False&nocache=1)"
       ]
     ]
   }

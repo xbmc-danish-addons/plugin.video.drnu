@@ -187,3 +187,26 @@ def test_schedule_windows_caps_at_seven_days():
     assert tvapi.Api._schedule_windows(168) == [(i, 24) for i in range(7)]
     assert tvapi.Api._schedule_windows(169) == [(i, 24) for i in range(7)]
     assert tvapi.Api._schedule_windows(200) == [(i, 24) for i in range(7)]
+
+
+def test_get_home_skips_the_text_link_strips():
+    """The front page's text-link strips (DRTV 'Top text links', Ultra's
+    'Ultra text links') and the 'Hjælp' row are site navigation, not content.
+    They are identified by DR's TX1 template, not by their titles, so a
+    renamed or translated strip is still skipped."""
+    api = _api_without_kodi()
+    api.get_programcard = lambda path, data=None, use_cache=True: {'entries': [
+        {'type': 'ListEntry', 'template': 'DRH6', 'title': '',
+         'list': {'title': 'Hero Fredag', 'path': '/liste/hero-fredag'}},
+        {'type': 'ListEntry', 'template': 'TX1', 'title': '',
+         'list': {'title': 'Top text links + Jul (2)', 'path': '/liste/top-text-links-jul-2'}},
+        {'type': 'ListEntry', 'template': 'P1', 'title': 'Nye programmer',
+         'list': {'title': 'Nye programmer', 'path': '/liste/nye-programmer-xipg9'}},
+        {'type': 'ListEntry', 'template': 'TX1', 'title': '',
+         'list': {'title': 'Hjælp', 'path': '/liste/hjlp-xjtmq'}},
+    ]}
+    titles = [item['title'] for item in api.get_home('drtv')]
+    assert 'Top text links + Jul (2)' not in titles
+    assert 'Hjælp' not in titles
+    assert 'Daglige forslag' in titles
+    assert 'Nye programmer' in titles

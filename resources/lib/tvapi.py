@@ -461,6 +461,15 @@ class Api:
         for item in js['entries']:
             if item['type'] != 'ListEntry':
                 continue
+            # TX1 is DR's text-link strip: on a front page it holds the top
+            # text links (DRTV's 'Top text links', Ultra's 'Ultra text links')
+            # and the 'Hjælp' row, which are site navigation, not content. The
+            # template identifies them structurally, so no title matching is
+            # needed. TX1 also appears on the A-Å and Gensyn-year pages, which
+            # are listed through list_entries/get_front_items, so those useful
+            # navigation links are unaffected.
+            if item.get('template') == 'TX1':
+                continue
             title = item['title']
             if title in ['Se live tv']:
                 continue
