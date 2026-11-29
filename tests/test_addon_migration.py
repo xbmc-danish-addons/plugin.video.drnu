@@ -80,3 +80,16 @@ def test_version_fixes_skips_without_version_change(monkeypatch):
     calls = _run_version_fixes(
         monkeypatch, False, '7.0.0', addon.version('7.0.0'), addon.version('7.1.0'))
     assert calls == []
+
+
+def test_migrate_pre_7_3_removes_token_and_request_cache(tmp_path):
+    for name in ('token.p', 'requests.cache.sqlite', 'requests.cache.sqlite-wal', 'search6.pickle'):
+        (tmp_path / name).write_text('x')
+
+    addon.migrate_pre_7_3(tmp_path)
+
+    assert sorted(p.name for p in tmp_path.iterdir()) == ['search6.pickle']
+
+
+def test_migrate_pre_7_3_tolerates_missing_files(tmp_path):
+    addon.migrate_pre_7_3(tmp_path)

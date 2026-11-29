@@ -64,6 +64,18 @@ def migrate_pre_7_1():
             set_setting(old_key, '')
 
 
+def migrate_pre_7_3(cache_path):
+    """Drop the token file and request cache written by the old API.
+
+    Before 7.3 the addon talked to the old DR host; its cached responses and
+    token.p are meaningless to drtv-platform and made the first start after
+    the upgrade fail with API errors until they were deleted by hand. The
+    files are removed before the Api object exists, so it starts clean.
+    """
+    for path in [*cache_path.glob('requests.cache*'), cache_path / 'token.p']:
+        path.unlink(missing_ok=True)
+
+
 def _wait_for_playback(player, monitor):
     """Wait until the player confirms playback, or give up after 5 seconds.
 
@@ -94,6 +106,8 @@ class DrDkTvAddon:
         self.search_path = self.cache_path / 'search6.pickle'
         self.fanart_image = str(resources_path() / 'media' / 'fanart.jpg')
 
+        self._purge_pre_7_3_state()
+
         self._startup_error = None
         try:
             self.api = tvapi.Api(self.cache_path, tr, get_setting, log)
@@ -109,6 +123,15 @@ class DrDkTvAddon:
         self.menuItems.append((tr(30205), runScript))
 
         self._version_change_fixes()
+
+    def _purge_pre_7_3_state(self):
+        # must run before the Api is built, and before _version_check records
+        # the new version, which is what tells the two releases apart
+        settings_version = get_setting('version')
+        settings_V = version(settings_version.split('+')[0]) if settings_version != '' else version('6.0.2')
+        addon_V = version(get_addon_info('version').split('+')[0])
+        if settings_V < version('7.3.0') <= addon_V:
+            migrate_pre_7_3(self.cache_path)
 
     def _version_change_fixes(self):
         first_run, settings_version, settings_V, addon_V = self._version_check()
