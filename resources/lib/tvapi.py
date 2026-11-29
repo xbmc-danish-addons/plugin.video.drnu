@@ -94,6 +94,10 @@ def fix_query(url: str, remove: Optional[dict[str, str]] = None, add: Optional[d
 
 
 class Api:
+    # tests and any caller that builds an Api with __new__ get the Danish
+    # default; __init__ resets it so the real value is looked up once
+    _geo_location: Optional[str] = None
+
     def __init__(self, cachePath: Path, getLocalizedString: Callable[[int], str], get_setting: Callable[[str], str], log_func: Optional[Callable] = None, refresh: bool = True) -> None:
         self.cachePath = cachePath
         self.tr = getLocalizedString
@@ -115,6 +119,7 @@ class Api:
         # login instead of raising AttributeError on an unset attribute
         self._profile_token = None
         self.get_setting = get_setting
+        self._geo_location = None
         self._refresh_settings()
         if refresh:
             # the login route rebuilds the Api with refresh=False so it can
@@ -549,6 +554,25 @@ class Api:
                 items += self.unfold_list(item['list'], progress=progress)
         return items
 
+    def geo_location(self) -> str:
+        """Ask DR where this device is: 'dk', 'eu' or 'abroad'.
+
+        The channel and stream endpoints answer with plain URLs for 'dk' but
+        signed ones for 'eu'/'abroad'. Sending 'dk' from abroad therefore
+        yields URLs the CDN rejects with 403, which is why a user abroad
+        could only watch TVA Live (the one channel that is not geo-fenced).
+        The web player reads the value from this endpoint on startup, so the
+        addon does the same instead of assuming Denmark. Falls back to 'dk'
+        when the endpoint is unreachable, which matches the old behaviour.
+        """
+        if self._geo_location is None:
+            try:
+                u = requests.post(f'{URL}/geolocation', timeout=GET_TIMEOUT)
+                self._geo_location = u.json()['geoLocation'] if u.status_code == 200 else 'dk'
+            except (requests.RequestException, KeyError, ValueError, TypeError):
+                self._geo_location = 'dk'
+        return self._geo_location
+
     def get_stream(self, id: str, path: str = '') -> Optional[dict]:
         if not self.user:
             return self._get_stream_anonymous(path)
@@ -558,7 +582,7 @@ class Api:
             'delivery': 'stream',
             'device': 'web_browser',
             'ff': 'idp,ldp,rpt',
-            'geoLocation': 'dk',
+            'geoLocation': self.geo_location(),
             'lang': 'da',
             'resolution': 'HD-1080',
             'sub': 'Registered',
@@ -633,8 +657,10 @@ class Api:
         id = channel['id']
         url = URL + f'/channels/{id}/liveStreams?'
         headers = {'Authorization': f'Bearer {self.profile_token()}'}
-        # geoLocation is required here; without it the endpoint answers 400
-        js = self._request_get(url, params={'geoLocation': 'dk'}, headers=headers, use_cache=use_cache)
+        # geoLocation is required here; without it the endpoint answers 400.
+        # It must be the device's actual location: 'dk' from abroad gets
+        # unsigned URLs that the CDN rejects with 403.
+        js = self._request_get(url, params={'geoLocation': self.geo_location()}, headers=headers, use_cache=use_cache)
         links = {item['type']: item['link'] for item in js}
 
         EU = 'Eu' if 'hlsURLEu' in links else ''

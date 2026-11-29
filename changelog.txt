@@ -4,6 +4,11 @@
   page rows served days-old items; they now match dr.dk/drtv
 - Search now uses /v2/search. DR's search reports nothing without the
   segments=drtv,optedin parameter, and the term parameter is 'term'
+- Live TV and playback work again for users in the EU: the addon asks DR
+  where the device is ('dk', 'eu' or 'abroad') instead of always sending
+  'dk'. With the wrong location DR returns unsigned URLs that the CDN
+  rejects with 403, which left only TVA Live playable (it is not geo-fenced).
+  DR still blocks DR1/DR2 outside the EU
 - Live TV, the IPTV channels and the programme guide use the new API: the
   channels are identified by UUID, and the guide's start times come from the
   schedule's startDate because startTimeInDefaultTimeZone is now empty

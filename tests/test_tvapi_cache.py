@@ -49,11 +49,13 @@ class FakeSession:
         return self.responses.pop(0)
 
 
-def _api(session):
+def _api(session, geo='dk'):
     api = tvapi.Api.__new__(tvapi.Api)
     api.session = session
     api.user = 'someone'
     api.log = lambda *a, **k: None
+    api._geo_location = geo
+    api.caching = True
     api.profile_token = lambda: 'ptoken'
     api.user_token = lambda: 'utoken'
     api.tr = lambda i: ''
@@ -89,6 +91,42 @@ def test_get_stream_sends_the_required_geo_location():
     assert session.calls[0]['params']['geoLocation'] == 'dk'
     assert session.calls[0]['url'] == tvapi.URL + '/account/items/abc/videos?'
     assert session.calls[0]['headers']['Authorization'] == 'Bearer utoken'
+
+
+def test_geo_location_is_looked_up_once_from_the_api(monkeypatch):
+    """The device's location decides whether DR hands out signed stream URLs;
+    assuming 'dk' made every channel but TVA Live fail with 403 abroad."""
+    posts = []
+
+    def fake_post(url, **kw):
+        posts.append(url)
+        return _Post(200, {'isDeviceAbroad': True, 'geoLocation': 'abroad'})
+
+    monkeypatch.setattr(tvapi.requests, 'post', fake_post)
+    api = _api(FakeSession([]), geo=None)
+
+    assert api.geo_location() == 'abroad'
+    assert api.geo_location() == 'abroad'
+    assert posts == [tvapi.URL + '/geolocation']
+
+
+def test_geo_location_falls_back_to_denmark_when_unreachable(monkeypatch):
+    def boom(url, **kw):
+        raise tvapi.requests.RequestException('offline')
+
+    monkeypatch.setattr(tvapi.requests, 'post', boom)
+    assert _api(FakeSession([]), geo=None).geo_location() == 'dk'
+
+
+def test_get_channel_url_sends_the_detected_geo_location():
+    """A user abroad must get the signed 'abroad' URLs, not the plain ones."""
+    links = [{'type': 'hlsURL', 'link': 'https://x/plain.m3u8'},
+             {'type': 'hlsWithSubtitlesURL', 'link': 'https://x/plain-subs.m3u8'}]
+    session = FakeSession([FakeResponse(links)])
+    api = _api(session, geo='abroad')
+
+    assert api.get_channel_url({'id': 'ch'}) == 'https://x/plain.m3u8'
+    assert session.calls[0]['params']['geoLocation'] == 'abroad'
 
 
 def _token_api(user):
