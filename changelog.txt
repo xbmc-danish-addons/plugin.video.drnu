@@ -13,6 +13,10 @@
   setting are gone
 - A token file written by an older version is discarded instead of crashing
   the addon on the first start after the upgrade
+- Playback without a configured DR login now says so and offers to open the
+  settings, instead of failing silently: the new API has no anonymous token
+  route, so an unconfigured addon could not resolve a stream and Kodi just
+  logged "skipping unplayable item"
 
 [B]Version 7.2.0 - 2026-10-24[/B]
 - New setting "Show duration in titles" (default off): playable items get

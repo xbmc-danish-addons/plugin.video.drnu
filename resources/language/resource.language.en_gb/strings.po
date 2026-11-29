@@ -332,3 +332,15 @@ msgstr ""
 msgctxt "#30909"
 msgid "Log in to play DR TV. Open the addon settings and enter your DR username and password."
 msgstr ""
+
+msgctxt "#30910"
+msgid "Open settings"
+msgstr ""
+
+msgctxt "#30911"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "#30912"
+msgid "login required"
+msgstr ""

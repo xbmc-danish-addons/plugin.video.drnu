@@ -136,15 +136,23 @@ def test_refresh_tokens_without_credentials_leaves_no_token_and_does_not_raise()
 
 def test_profile_token_without_credentials_raises_the_login_hint():
     """Playback and the account lists call profile_token(); without a login it
-    must raise a readable ApiException, never return None for 'Bearer ' + None."""
+    must raise a readable ApiException, never return None for 'Bearer ' + None.
+    It is a LoginRequired so the UI can offer the login dialog."""
     api = _token_api()
     api.tr = lambda string_id: f'tr({string_id})'
 
-    with pytest.raises(tvapi.ApiException, match=r'tr\(30909\)'):
+    with pytest.raises(tvapi.LoginRequired, match=r'tr\(30909\)'):
         api.profile_token()
 
-    with pytest.raises(tvapi.ApiException, match=r'tr\(30909\)'):
+    with pytest.raises(tvapi.LoginRequired, match=r'tr\(30909\)'):
         api.user_token()
+
+
+def test_login_required_is_an_api_exception():
+    """LoginRequired subclasses ApiException, so existing callers that catch
+    ApiException keep working; the addon catches the subclass first to show
+    the login dialog instead of the generic API-error one."""
+    assert issubclass(tvapi.LoginRequired, tvapi.ApiException)
 
 
 def test_refresh_tokens_raises_instead_of_leaving_profile_token_none(monkeypatch):

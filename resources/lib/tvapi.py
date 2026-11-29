@@ -282,13 +282,13 @@ class Api:
         # sending 'Bearer None'.
         self.refresh_tokens()
         if self._user_token is None:
-            raise ApiException(self.tr(30909))
+            raise LoginRequired(self.tr(30909))
         return self._user_token
 
     def profile_token(self) -> Optional[str]:
         self.refresh_tokens()
         if self._profile_token is None:
-            raise ApiException(self.tr(30909))
+            raise LoginRequired(self.tr(30909))
         return self._profile_token
 
     def _request_get(self, url: str, params: Optional[dict] = None, headers: Optional[dict] = None, use_cache: bool = True) -> Any:
@@ -690,4 +690,15 @@ class Api:
 
 
 class ApiException(Exception):
+    pass
+
+
+class LoginRequired(ApiException):
+    """Raised when an operation needs a DR login that is not configured.
+
+    drtv-platform has no anonymous token route, so playback and the account
+    lists cannot work without credentials. This is a distinct type so the UI
+    can offer the login dialog instead of the generic API-error dialog, which
+    would leave the user guessing why nothing plays.
+    """
     pass

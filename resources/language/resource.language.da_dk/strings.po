@@ -329,3 +329,15 @@ msgstr ""
 msgctxt "#30909"
 msgid "Log ind for at afspille DR TV. Åbn indstillingerne for addonet og indtast dit DR brugernavn og din adgangskode."
 msgstr ""
+
+msgctxt "#30910"
+msgid "Åbn indstillinger"
+msgstr ""
+
+msgctxt "#30911"
+msgid "Annuller"
+msgstr ""
+
+msgctxt "#30912"
+msgid "login påkrævet"
+msgstr ""

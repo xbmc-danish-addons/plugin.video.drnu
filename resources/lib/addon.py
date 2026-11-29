@@ -337,12 +337,21 @@ class DrDkTvAddon:
             raise tvapi.ApiException(f"{item['type']} unknown")
 
     def playVideo(self, id, kids_channel, path):
-        if path.startswith('/kanal'):
-            # live stream
-            video = self.api.get_livestream(path, with_subtitles=bool_setting('enable.livetv_subtitles'))
-            video['srt_subtitles'] = {}
-        else:
-            video = self.api.get_stream(id)
+        try:
+            if path.startswith('/kanal'):
+                # live stream
+                video = self.api.get_livestream(path, with_subtitles=bool_setting('enable.livetv_subtitles'))
+                video['srt_subtitles'] = {}
+            else:
+                video = self.api.get_stream(id)
+        except tvapi.LoginRequired as ex:
+            # drtv-platform has no anonymous token route, so an unconfigured
+            # addon cannot resolve a stream. Report the missing login and
+            # resolve the item as failed, or Kodi keeps waiting and logs
+            # "skipping unplayable item"
+            xbmcplugin.setResolvedUrl(self._plugin_handle, False, xbmcgui.ListItem(offscreen=True))
+            self.displayLoginRequired(str(ex))
+            return
 
         if video is None:
             # no StandardVideo stream available for this item
@@ -443,6 +452,19 @@ class DrDkTvAddon:
         else:
             self.displayError(str(ex))
 
+    def displayLoginRequired(self, message=''):
+        """Offer to open the settings when an operation needs a DR login.
+
+        drtv-platform has no anonymous token route, so playback and the
+        account lists cannot work unconfigured. Show the login hint with a
+        shortcut into the settings instead of the generic API-error dialog,
+        which left the user with no idea that a login was the missing piece.
+        """
+        log(['login required', message], level=1)
+        if xbmcgui.Dialog().yesno(tr(30912), message or tr(30909),
+                                  yeslabel=tr(30910), nolabel=tr(30911)):
+            get_addon().openSettings()
+
     def displayIOError(self, message='n/a'):
         heading = 'I/O error'
         xbmcgui.Dialog().ok(heading, '\n'.join([tr(30902), tr(30903), message]))
@@ -477,6 +499,14 @@ class DrDkTvAddon:
             areas = ['none', 'drtv', 'minisjang', 'ramasjang', 'ultra', 'gensyn']
             area = PARAMS.get('area', areas[int(get_setting('area'))])
             self.showArea(area)
+
+        except tvapi.LoginRequired as ex:
+            # playback and the account lists need a login the addon does not
+            # have; offer the settings shortcut rather than the generic
+            # API-error dialog. Must precede the ApiException clause, which it
+            # subclasses
+            log(['login required', query], level=1)
+            self.displayLoginRequired(str(ex))
 
         except tvapi.ApiException as ex:
             log(['API exception', query], level=1)
