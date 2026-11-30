@@ -50,7 +50,7 @@ def _run_version_fixes(monkeypatch, first_run, settings_version, settings_V, add
     monkeypatch.setattr(addon, 'set_setting', lambda *a: None)
 
     class Fake:
-        def _version_check(self, record=True):
+        def _version_check(self):
             return first_run, settings_version, settings_V, addon_V
 
     Fake._version_change_fixes = addon.DrDkTvAddon._version_change_fixes
@@ -121,10 +121,7 @@ def test_migrate_pre_7_3_reports_complete_when_everything_is_removed(tmp_path):
     assert addon.migrate_pre_7_3(tmp_path) is True
 
 
-def _purge(monkeypatch, cache_path, settings_version, addon_version_str):
-    monkeypatch.setattr(addon, 'get_setting', lambda key: settings_version if key == 'version' else '')
-    monkeypatch.setattr(addon, 'get_addon_info', lambda key: addon_version_str)
-
+def _purge(cache_path):
     class Fake:
         pass
 
@@ -134,35 +131,64 @@ def _purge(monkeypatch, cache_path, settings_version, addon_version_str):
     return fake._purge_pre_7_3_state()
 
 
-def test_purge_runs_only_on_the_upgrade_to_7_3(tmp_path, monkeypatch):
-    ran = []
-    monkeypatch.setattr(addon, 'migrate_pre_7_3', lambda p: ran.append(p) or True)
+def test_purge_writes_its_marker_only_after_a_complete_run(tmp_path, monkeypatch):
+    marker = tmp_path / addon.PURGE_7_3_MARKER
+    monkeypatch.setattr(addon, 'migrate_pre_7_3', lambda p: False)
 
-    _purge(monkeypatch, tmp_path, '7.2.1', '7.3.0')
-    assert ran == [tmp_path]
+    _purge(tmp_path)
+    assert not marker.exists()
 
-    # already on 7.3: nothing to do on a later start
-    assert _purge(monkeypatch, tmp_path, '7.3.0', '7.3.0') is True
-    assert ran == [tmp_path]
+    monkeypatch.setattr(addon, 'migrate_pre_7_3', lambda p: True)
+    _purge(tmp_path)
+    assert marker.exists()
 
 
-def test_version_is_not_recorded_when_the_purge_is_incomplete(monkeypatch):
-    """If the purge is deferred, the settings version must stay put so the next
-    start retries it; otherwise the old cache is kept forever."""
-    recorded = []
-    monkeypatch.setattr(addon, 'set_setting', lambda k, v: recorded.append((k, v)))
-    monkeypatch.setattr(addon, 'get_setting', lambda key: '7.2.1')
+def test_purge_retries_on_the_next_start_while_the_marker_is_missing(tmp_path, monkeypatch):
+    """A purge deferred by a locked database has to run again next time, and
+    stop running once it got through."""
+    calls = []
+    monkeypatch.setattr(addon, 'migrate_pre_7_3', lambda p: calls.append(p) or False)
+
+    _purge(tmp_path)
+    _purge(tmp_path)
+    assert calls == [tmp_path, tmp_path]
+
+    # once it succeeds the marker stops the retries
+    monkeypatch.setattr(addon, 'migrate_pre_7_3', lambda p: calls.append(p) or True)
+    _purge(tmp_path)
+    _purge(tmp_path)
+    assert calls == [tmp_path, tmp_path, tmp_path]
+
+
+def test_retrying_the_purge_does_not_repeat_the_version_migrations(tmp_path, monkeypatch):
+    """The purge and the version-gated settings migrations are tracked
+    separately: a deferred purge must not make a pre-7.1 user's recache
+    settings reset again on every start."""
+    monkeypatch.setattr(addon, 'migrate_pre_7_3', lambda p: False)
+    migrated = []
+    monkeypatch.setattr(addon, 'migrate_pre_7_1', lambda: migrated.append(1))
+    store = {'version': '7.0.0'}
+    monkeypatch.setattr(addon, 'set_setting', lambda k, v: store.__setitem__(k, v))
+    monkeypatch.setattr(addon, 'get_setting', store.get)
     monkeypatch.setattr(addon, 'get_addon_info', lambda key: '7.3.0')
 
     class Fake:
         pass
 
+    Fake._purge_pre_7_3_state = addon.DrDkTvAddon._purge_pre_7_3_state
     Fake._version_check = addon.DrDkTvAddon._version_check
     Fake._version_change_fixes = addon.DrDkTvAddon._version_change_fixes
     fake = Fake()
+    fake.cache_path = tmp_path
 
-    fake._version_change_fixes(record_version=False)
-    assert recorded == []
+    # first start: purge is blocked, so the version is still recorded and the
+    # 7.1 migration runs exactly once
+    fake._purge_pre_7_3_state()
+    fake._version_change_fixes()
+    assert migrated == [1]
 
-    fake._version_change_fixes(record_version=True)
-    assert recorded == [('version', '7.3.0')]
+    # second start, still blocked: the purge retries but the 7.1 migration
+    # must not run again
+    fake._purge_pre_7_3_state()
+    fake._version_change_fixes()
+    assert migrated == [1]

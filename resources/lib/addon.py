@@ -45,6 +45,10 @@ from resources.lib.kodiutils import (
 )
 from resources.lib.subtitles import resolve_subtitle_action
 
+# written once the pre-7.3 purge has fully succeeded; its absence is what makes
+# a deferred purge retry on the next start
+PURGE_7_3_MARKER = 'purged_pre_7_3'
+
 
 def migrate_pre_7_1():
     """Enforce the 7.1 recache defaults and drop the deprecated cronxbmc job.
@@ -75,8 +79,7 @@ def migrate_pre_7_3(cache_path):
     Returns True only when nothing is left behind. The service shares this
     profile directory and opens the cache database at startup, so on Windows
     a delete can fail with PermissionError while the service holds it; the
-    caller must not record the new version in that case, or the retry on the
-    next start would never happen and the old cache would be kept forever.
+    caller retries on the next start in that case.
     """
     clean = True
     for path in [*cache_path.glob('requests.cache*'), cache_path / 'token.p']:
@@ -121,7 +124,7 @@ class DrDkTvAddon:
         self.search_path = self.cache_path / 'search6.pickle'
         self.fanart_image = str(resources_path() / 'media' / 'fanart.jpg')
 
-        purge_complete = self._purge_pre_7_3_state()
+        self._purge_pre_7_3_state()
 
         self._startup_error = None
         try:
@@ -137,22 +140,22 @@ class DrDkTvAddon:
         runScript = "RunAddon(plugin.video.drnu,?show=areaselector)"
         self.menuItems.append((tr(30205), runScript))
 
-        self._version_change_fixes(purge_complete)
+        self._version_change_fixes()
 
-    def _purge_pre_7_3_state(self) -> bool:
-        # must run before the Api is built, and before _version_check records
-        # the new version, which is what tells the two releases apart
-        settings_version = get_setting('version')
-        settings_V = version(settings_version.split('+')[0]) if settings_version != '' else version('6.0.2')
-        addon_V = version(get_addon_info('version').split('+')[0])
-        if settings_V < version('7.3.0') <= addon_V:
-            return migrate_pre_7_3(self.cache_path)
-        return True
+    def _purge_pre_7_3_state(self) -> None:
+        # Tracked by its own marker, not by the settings version. The purge can
+        # be deferred when the service holds the cache database, and retrying it
+        # must not re-run the version-gated migrations in _version_change_fixes:
+        # a user upgrading from before 7.1 would otherwise have their recache
+        # settings reset again on every start until the purge got through.
+        marker = self.cache_path / PURGE_7_3_MARKER
+        if marker.exists():
+            return
+        if migrate_pre_7_3(self.cache_path):
+            marker.touch()
 
-    def _version_change_fixes(self, record_version=True):
-        # record_version is False when the 7.3 purge could not finish: leaving
-        # the settings version alone makes the next start retry the purge
-        first_run, settings_version, settings_V, addon_V = self._version_check(record=record_version)
+    def _version_change_fixes(self):
+        first_run, settings_version, settings_V, addon_V = self._version_check()
         if first_run:
             if settings_V < version('7.1.0') <= addon_V:
                 # upgrading from before 7.1: cronxbmc scheduling is gone and
@@ -164,7 +167,7 @@ class DrDkTvAddon:
             elif addon_V == version('6.2.0') and kodi_version_major() == 20:
                 set_setting('enable.localsubtitles', 'false')
 
-    def _version_check(self, record=True):
+    def _version_check(self):
         # Get version from settings.xml
         settings_version = get_setting('version')
 
@@ -176,9 +179,8 @@ class DrDkTvAddon:
         addon_V = version(addon_version.split('+')[0])
 
         if addon_V > settings_V:
-            if record:
-                # New version found, save addon version to settings
-                set_setting('version', addon_version)
+            # New version found, save addon version to settings
+            set_setting('version', addon_version)
             return True, settings_version, settings_V, addon_V
 
         return False, settings_version, settings_V, addon_V

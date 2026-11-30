@@ -83,6 +83,9 @@ def addon_handle(request):
 
     addon.tvapi.Api.refresh_tokens = lambda self: None
     addon.tvapi.Api.init_sqlite_db = lambda self: None
+    # the pre-7.3 purge deletes requests.cache* from the profile dir, which is
+    # the tracked tests/userdata tree here; the migration has its own tests
+    addon.DrDkTvAddon._purge_pre_7_3_state = lambda self: None
     handle = addon.DrDkTvAddon(plugin_url=PLUGIN_URL, plugin_handle=1)
     handle._plugin_handle = {}
     handle.api.read_tokens(_test_tokens())
