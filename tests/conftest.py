@@ -51,6 +51,13 @@ def pytest_configure(config):
     import test_routing
     test_routing.UPDATE_TESTS = config.getoption('--update-golden')
     test_routing.RECORD_FIXTURES = config.getoption('--record-fixtures')
+    # Session-wide, not per fixture: the test profile dir is the tracked
+    # tests/userdata tree, and any test that builds a DrDkTvAddon (several do,
+    # to exercise startup) would otherwise delete its requests.cache.sqlite.
+    # The real method is kept on the module for the migration tests, which run
+    # after this and so cannot capture it themselves.
+    addon._REAL_PURGE_PRE_7_3 = addon.DrDkTvAddon._purge_pre_7_3_state
+    addon.DrDkTvAddon._purge_pre_7_3_state = lambda self: None
 
 
 def _test_tokens():
@@ -83,9 +90,6 @@ def addon_handle(request):
 
     addon.tvapi.Api.refresh_tokens = lambda self: None
     addon.tvapi.Api.init_sqlite_db = lambda self: None
-    # the pre-7.3 purge deletes requests.cache* from the profile dir, which is
-    # the tracked tests/userdata tree here; the migration has its own tests
-    addon.DrDkTvAddon._purge_pre_7_3_state = lambda self: None
     handle = addon.DrDkTvAddon(plugin_url=PLUGIN_URL, plugin_handle=1)
     handle._plugin_handle = {}
     handle.api.read_tokens(_test_tokens())

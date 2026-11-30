@@ -1,6 +1,11 @@
 """Tests for the pre-7.1 recache migration in resources/lib/addon.py."""
 from resources.lib import addon
 
+# conftest's pytest_configure patches _purge_pre_7_3_state class-wide to a no-op
+# so no test can delete the tracked tests/userdata cache; it keeps the real one
+# on the addon module for these tests, which run after that patch is in place
+_REAL_PURGE = addon._REAL_PURGE_PRE_7_3
+
 
 def _settings_store(initial):
     store = dict(initial)
@@ -125,7 +130,7 @@ def _purge(cache_path):
     class Fake:
         pass
 
-    Fake._purge_pre_7_3_state = addon.DrDkTvAddon._purge_pre_7_3_state
+    Fake._purge_pre_7_3_state = _REAL_PURGE
     fake = Fake()
     fake.cache_path = cache_path
     return fake._purge_pre_7_3_state()
@@ -175,7 +180,7 @@ def test_retrying_the_purge_does_not_repeat_the_version_migrations(tmp_path, mon
     class Fake:
         pass
 
-    Fake._purge_pre_7_3_state = addon.DrDkTvAddon._purge_pre_7_3_state
+    Fake._purge_pre_7_3_state = _REAL_PURGE
     Fake._version_check = addon.DrDkTvAddon._version_check
     Fake._version_change_fixes = addon.DrDkTvAddon._version_change_fixes
     fake = Fake()
