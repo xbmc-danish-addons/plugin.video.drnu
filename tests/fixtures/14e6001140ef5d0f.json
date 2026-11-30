@@ -1,0 +1,2956 @@
+{
+ "status": 200,
+ "json": {
+  "metadata": {
+   "description": "",
+   "keywords": []
+  },
+  "entries": [
+   {
+    "id": "2399adc4-2248-4006-9388-ea4fb13d98e9",
+    "type": "CustomEntry",
+    "title": "Nye programmer",
+    "template": "H11",
+    "customFields": {
+     "backgroundColor": {
+      "color": "#ffffff",
+      "opacity": 100
+     },
+     "textColor": {
+      "color": "#000000",
+      "opacity": 100
+     },
+     "textHorizontalAlignment": "left"
+    }
+   },
+   {
+    "id": "d826bf4e-5874-4a9f-81f1-9b6eae36f298",
+    "type": "ListDetailEntry",
+    "title": "",
+    "template": "CS5",
+    "customFields": {
+     "displayFilter": false,
+     "assetTitlePosition": "below"
+    }
+   }
+  ],
+  "customFields": {},
+  "list": {
+   "id": "cda0b411-469a-874e-ab43-940dbca01597",
+   "title": "Nye programmer",
+   "description": "",
+   "shortDescription": "",
+   "tagline": "",
+   "path": "/liste/nye-programmer-xf0na",
+   "itemTypes": [
+    "season",
+    "show",
+    "program"
+   ],
+   "size": 38,
+   "items": [
+    {
+     "id": "747004fa-0e7a-4794-8f46-5664f4d83051",
+     "type": "season",
+     "subtype": "",
+     "title": "Babylon Berlin",
+     "shortDescription": "Den kritikerroste tyske gigantsatsning 'Babylon Berlin' genskaber Berlin i de brølende 20'ere og start-30'ere. Serien er den dyreste ikke-engelsksprogede dramaserie nogensinde.",
+     "tagline": "Farvel til Berlin - sidste sæson af det kritikerroste tyske giganthit",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/babylon-berlin_620932",
+     "scopes": [
+      "747004fa-0e7a-4794-8f46-5664f4d83051"
+     ],
+     "releaseYear": 2025,
+     "seasonNumber": 5,
+     "seasonId": "747004fa-0e7a-4794-8f46-5664f4d83051",
+     "badge": "Ny sæson",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6640583860015",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M77QQ2F7CYPAH9VYG43DPRTF%27&entityId=%27747004fa-0e7a-4794-8f46-5664f4d83051%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M77QR2KBBZAP478BPWBPAVG9%27&entityId=%27747004fa-0e7a-4794-8f46-5664f4d83051%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M77QT1E908DMZ6SWS6Z4KJRN%27&entityId=%27747004fa-0e7a-4794-8f46-5664f4d83051%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "67ec316bdcddfe6787524f834e2b463a75aa981ada6d7b9fc15a0819c5e531a4",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Fiktionsserie",
+      "ExtraDetails": "Fiktionsserie | SÆSON 5",
+      "IsGeoRestricted": true,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Fiktionsserie,DR1",
+      "PageTitle": "Babylon Berlin: Sæson 5",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "ShortVideoUrl": "https://drod24a.akamaized.net/all/clear/none/25/6b00284475d80d0001025525/6b0028442a144e0001deb70f/stream_fmp4/master_manifest.m3u8"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "fiktionsserie"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "59fd745a-d6a6-486d-a921-a262722b27d8",
+     "type": "show",
+     "subtype": "",
+     "title": "Dragehjerter - dating i nye roller",
+     "shortDescription": "16 singler flytter ind på et slot. De får tildelt en fantasykarakter og skal date hinanden på en helt ny måde. For måske er det lettere at finde kærligheden, når man får lov til at være en anden.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/dragehjerter-_-dating-i-nye-roller_629365",
+     "scopes": [
+      "59fd745a-d6a6-486d-a921-a262722b27d8"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640878116297",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M83W4CRV375FMW9RPZF1SHXD%27&entityId=%2759fd745a-d6a6-486d-a921-a262722b27d8%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M83W4CRTQD2ZF00XCXP9WX01%27&entityId=%2759fd745a-d6a6-486d-a921-a262722b27d8%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M83W58Z4XH770MF77BRED1SP%27&entityId=%2759fd745a-d6a6-486d-a921-a262722b27d8%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "a81f4c143ed911a95df2161dc0eb2651d0f80759f1ffd7e28210b156c4244a32",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Underholdning,Reality",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Underholdning,Reality,DR1",
+      "PageTitle": "Dragehjerter - dating i nye roller",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "dr1",
+      "livsstil",
+      "reality",
+      "underholdning"
+     ],
+     "keywords": [
+      "agetargetgroup_15-24 år",
+      "controlled_cosplay",
+      "culturalorigin_dansk",
+      "editorialptaxsub_romantik/kærlighed",
+      "editorialptaxtop_tv-program",
+      "thesaurus_dating"
+     ]
+    },
+    {
+     "id": "16ab61cd-accf-4532-8f04-a297aeb456bd",
+     "type": "season",
+     "subtype": "",
+     "title": "Den, der slap væk",
+     "shortDescription": "Et lig findes i en skov. Fundet har uhyggelige ligheder med en 12 år gammel drabssag. Er der en kopimorder på spil? Politifolkene - og ekskæresterne - Ffion og Rick går på jagt efter svaret.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/den-der-slap-vaek_607380",
+     "scopes": [
+      "16ab61cd-accf-4532-8f04-a297aeb456bd"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 2,
+     "seasonId": "16ab61cd-accf-4532-8f04-a297aeb456bd",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6640499122496",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CNY529CFS848GZV37XS7RF%27&entityId=%2716ab61cd-accf-4532-8f04-a297aeb456bd%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CNYE4HJX5NE2N2WEA0PH7A%27&entityId=%2716ab61cd-accf-4532-8f04-a297aeb456bd%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CNYRH0JJM6AJEKQDNA2SSQ%27&entityId=%2716ab61cd-accf-4532-8f04-a297aeb456bd%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "a92bb00e5e06a7f28bf3bddc5abe4f12ed27e27c95bb1a19c51a272bffe4d989",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Fiktionsserie",
+      "ExtraDetails": "Fiktionsserie | SÆSON 2",
+      "IsGeoRestricted": true,
+      "IsSeasonDRMPlayoutRequired": true,
+      "OwnedCategory": "Fiktionsserie,DR1",
+      "PageTitle": "Den, der slap væk: Sæson 2",
+      "PresentationTypeCode": "Show",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "fiktionsserie"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "3916b71d-4dbb-4b12-b365-ab7aaccd4604",
+     "type": "show",
+     "subtype": "",
+     "title": "Nøglerne til slottet",
+     "shortDescription": "Hemmelige rum, private arkiver og gemte steder. Fra Blenheim Palace til Versailles udforsker og afslører historiker Lucy Worsley de skjulte historier bag Europas mest ikoniske og storslåede paladser.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/noeglerne-til-slottet_621001",
+     "scopes": [
+      "3916b71d-4dbb-4b12-b365-ab7aaccd4604"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640660508927",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M708ZHB6CANPZKH9CT6Q3AN1%27&entityId=%273916b71d-4dbb-4b12-b365-ab7aaccd4604%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M709G4VKPZCKD5AWHD1VTRY9%27&entityId=%273916b71d-4dbb-4b12-b365-ab7aaccd4604%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M709H7BW662VYFQMF4C5CF1R%27&entityId=%273916b71d-4dbb-4b12-b365-ab7aaccd4604%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "8ead99ddc668c0c33a2eae3954f9016738efdca6a4de8acbcd5acdb7c8c4ed30",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Historie",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Historie,DR2",
+      "PageTitle": "Nøglerne til slottet",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR2 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr2",
+      "historie"
+     ],
+     "keywords": [
+      "controlled_bygningsværker",
+      "culturalorigin_ikke-dansk",
+      "editorialptaxsub_design/arkitektur",
+      "editorialptaxsub_historie",
+      "editorialptaxtop_dokumentar",
+      "thesaurus_arkitektur",
+      "thesaurus_slotte"
+     ]
+    },
+    {
+     "id": "998b256b-52fa-4b2c-90fe-55e50c919de2",
+     "type": "show",
+     "subtype": "",
+     "title": "Magter ikke mænd",
+     "shortDescription": "Fem kvinder er trætte af mænd og deler deres vildeste, sjoveste og mest håbløse datingoplevelser på TikTok. Vi møder kvinderne bag skærmene og spørger: Hvad sker der med drømmen om kærlighed, når troen på mænd er ved at forsvinde?",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/magter-ikke-maend_628445",
+     "scopes": [
+      "998b256b-52fa-4b2c-90fe-55e50c919de2"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640817361412",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M86NNZZNNN6Y1VPNY94HRH2N%27&entityId=%27998b256b-52fa-4b2c-90fe-55e50c919de2%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M86NQCC0J8KPBCDGJR1XHS1N%27&entityId=%27998b256b-52fa-4b2c-90fe-55e50c919de2%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M86NV79KRZJ08MWVX1EFKDMW%27&entityId=%27998b256b-52fa-4b2c-90fe-55e50c919de2%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "P3",
+      "BrandingChannelShort": "TP3",
+      "Checksum": "03388df94b0f5d2497e65810905a1ccec840d9737b503e8804de3bab95c860b9",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Krop",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Krop,P3",
+      "PageTitle": "Magter ikke mænd",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "P3 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "krop",
+      "p3"
+     ],
+     "keywords": [
+      "agetargetgroup_15-24 år",
+      "controlled_forelskelse",
+      "controlled_kærestesorg",
+      "culturalorigin_dansk",
+      "editorialptaxsub_romantik/kærlighed",
+      "editorialptaxtop_tv-program",
+      "thesaurus_adfærd",
+      "thesaurus_dating",
+      "thesaurus_følelser",
+      "thesaurus_kærlighed",
+      "thesaurus_kvinder"
+     ]
+    },
+    {
+     "id": "2cda2fe7-7047-44e7-ac1b-cd9de4e21403",
+     "type": "show",
+     "subtype": "",
+     "title": "Korpigerne",
+     "shortDescription": "Korpigerne følger piger mellem 12 og 16 år i DR Juniorkoret gennem auditions, store koncerter og et teenageliv fyldt med tætte venskaber, solodrømme, store opture og svære skuffelser. Sammen skaber de musik, mens de hver især forsøger at finde deres plads",
+     "classification": {
+      "code": "DR-Ramasjang",
+      "name": "Ramasjang"
+     },
+     "path": "/serie/korpigerne_632465",
+     "scopes": [
+      "2cda2fe7-7047-44e7-ac1b-cd9de4e21403"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6641208007926",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M730AF9Z67GCTDPFXAEHY3AY%27&entityId=%272cda2fe7-7047-44e7-ac1b-cd9de4e21403%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M730AF9Z1E34N3Y5XPZ7QTMG%27&entityId=%272cda2fe7-7047-44e7-ac1b-cd9de4e21403%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M730ANH5Y7ZQ5EH9AXPJE9XW%27&entityId=%272cda2fe7-7047-44e7-ac1b-cd9de4e21403%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR Ultra",
+      "BrandingChannelShort": "TVL",
+      "Checksum": "03f71af36cbe005a4f28ea2ccfa56717202a9f6268ed2962f8df2ac10bab8cdc",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv",
+       "ultra",
+       "ramasjang"
+      ],
+      "DisplayCategory": "Musik,Fakta",
+      "ExtraDetails": "Musik | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Musik,Fakta,DR Ultra",
+      "PageTitle": "Korpigerne",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "Ultra",
+      "RatingSegment": "Ramasjang",
+      "TargetAudience": "All",
+      "TitleExtraDetails": "DR Ultra | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "dr ultra",
+      "fakta",
+      "musik"
+     ],
+     "keywords": [
+      "agetargetgroup_12-14 år",
+      "agetargetgroup_9-11 år",
+      "charactertype_børn som hovedpersoner",
+      "culturalorigin_dansk",
+      "editorialptaxsub_fakta",
+      "editorialptaxtop_børn",
+      "format_serie",
+      "mood_genkendelig",
+      "recommendationgenre_dokumentar"
+     ]
+    },
+    {
+     "id": "fdda606a-4e55-48d4-916c-a2acd2a618ef",
+     "type": "show",
+     "subtype": "",
+     "title": "Børn eller ej",
+     "shortDescription": "To par står over for en af livets største beslutninger: Skal de have børn - eller ej? Det er ikke længere en løs snak om fremtiden, men et valg, der kan splitte deres forhold ad. De mærker forventningerne fra omverdenen og et biologisk ur, der tikker, men",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/boern-eller-ej_632094",
+     "scopes": [
+      "fdda606a-4e55-48d4-916c-a2acd2a618ef"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640456103072",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6NWRHW414RX7AVQAKRNTM3S%27&entityId=%27fdda606a-4e55-48d4-916c-a2acd2a618ef%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6NWRHW5A404BZZKQVW91MTM%27&entityId=%27fdda606a-4e55-48d4-916c-a2acd2a618ef%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6NWSDB0EA9PEH5RQHKH6DJT%27&entityId=%27fdda606a-4e55-48d4-916c-a2acd2a618ef%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "c16d92f93fa28dbd09f27059a6754dfe4fa61c43eaa19bf8e53976f0d063af55",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Krop,Sundhed",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Krop,Sundhed,DR1",
+      "PageTitle": "Børn eller ej",
+      "PresentationTypeCode": "Show",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_sign_language",
+      "dr1",
+      "krop",
+      "livsstil",
+      "sundhed"
+     ],
+     "keywords": [
+      "controlled_familieformer",
+      "controlled_familieplanlægning",
+      "culturalorigin_dansk",
+      "editorialptaxsub_identitet/relationer",
+      "editorialptaxtop_tv-program",
+      "thesaurus_børn",
+      "thesaurus_parforhold"
+     ]
+    },
+    {
+     "id": "83369aca-e871-4ec6-aac1-1edfbac7db82",
+     "type": "season",
+     "subtype": "",
+     "title": "Signe Moldes Roadshow",
+     "shortDescription": "Hvad ville du foreslå vores politikere, hvis du fik muligheden? I Signe Moldes Roadshow går danskerne på scenen med deres egne konkrete borgerforslag - og forsøger at overbevise et panel af toppolitikere fra Christiansborg. Forbyd AI i folkeskolen! Giv ko",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/signe-moldes-roadshow_634943",
+     "scopes": [
+      "83369aca-e871-4ec6-aac1-1edfbac7db82"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 2,
+     "seasonId": "83369aca-e871-4ec6-aac1-1edfbac7db82",
+     "badge": "Ny sæson",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6641010024673",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M77C06JREAPZHR1ETCYA4443%27&entityId=%2783369aca-e871-4ec6-aac1-1edfbac7db82%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M77C06JQXS2KE6JDXH8X4XBW%27&entityId=%2783369aca-e871-4ec6-aac1-1edfbac7db82%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M77C157WV7BM94GY7DCGJ2PW%27&entityId=%2783369aca-e871-4ec6-aac1-1edfbac7db82%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "7dd503a8ceb7726f8be54edf2889c41dbd391982b908afbb1c9e5dde573968e0",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Nyheder,Underholdning,Debat",
+      "ExtraDetails": "Nyheder | SÆSON 2",
+      "IsGeoRestricted": false,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Nyheder,Underholdning,Debat,DR2",
+      "PageTitle": "Signe Moldes Roadshow: Sæson 2",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "debat",
+      "dr2",
+      "nyheder",
+      "underholdning"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "48cb38b8-bd23-4418-ba9d-d491f838b291",
+     "type": "program",
+     "subtype": "",
+     "title": "Epsteins modelfælde",
+     "shortDescription": "De hjalp Jeffrey Epstein med at få adgang til unge kvinder fra hele verden - selv efter hans dom for sexforbrydelser. Nu afslører nye vidnesbyrd fra modeller og dokumenter fra det amerikanske justitsministerium, hvordan talentspejdere, modelbureauer og ma",
+     "tagline": "Nye vidnesbyrd afslører, hvem der hjalp Epstein med at finde sine ofre",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/program/epsteins-modelfaelde_632115",
+     "watchPath": "/se/epsteins-modelfaelde_632115",
+     "scopes": [
+      "48cb38b8-bd23-4418-ba9d-d491f838b291"
+     ],
+     "releaseYear": 2026,
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "duration": 3400,
+     "customId": "urn:dr:ocs:tv:content:playable:00022650300",
+     "round": "",
+     "offers": [
+      {
+       "id": "657122f2-9e5f-4b8b-b418-75f8f891dd56",
+       "name": "Coming Soon Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      },
+      {
+       "id": "b2c79b38-ceb4-4e94-9d78-0c4945cf58cf",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      },
+      {
+       "id": "79ca0e84-632c-46fb-af42-c2f0e26c2a93",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      },
+      {
+       "id": "715f2ac5-573a-4c98-a485-517fc689ac11",
+       "name": "Coming Soon Offer",
+       "price": 0,
+       "availability": "ComingSoon",
+       "ownership": "None",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M70CTAN6ZKA2JW39JW3KA497%27&entityId=%2748cb38b8-bd23-4418-ba9d-d491f838b291%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M70CTT46JHE1Z4ZEAD39DD4C%27&entityId=%2748cb38b8-bd23-4418-ba9d-d491f838b291%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M70CTAN4QZ87GYD06G3H0W2D%27&entityId=%2748cb38b8-bd23-4418-ba9d-d491f838b291%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "AccessServicesOffered": "StandardVideo,SpokenSubtitles",
+      "AvailableFrom": "2026-11-17T05:00:00.0000000+00:00",
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "9bc35ae494d46fcf822eed894309cc23e4fdf39f6edbddfea9e36f2f0868d242",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "ContextualTitleExtraDetails": "17. NOV. 2026 | 57M",
+      "DisplayCategory": "Dokumentar,Krimi",
+      "ExtraDetails": "Dokumentar | 57M",
+      "IsGeoRestricted": true,
+      "OwnedCategory": "Dokumentar,Krimi,DR1,acc_spoken_subtitles",
+      "PageTitle": "Epsteins modelfælde",
+      "PrimaryContentUniverse": "DRTV",
+      "ProductionCountry": "STORBRITANNIEN",
+      "RatingSegment": "DRTV",
+      "ShortVideoUrl": "https://drod21h.akamaized.net/all/clear/none/c5/6af56a04c4eec40001e9bdc5/6af56a036baf9b00013626d6/stream_fmp4/master_manifest.m3u8",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 57M"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr1",
+      "krimi"
+     ],
+     "keywords": [
+      "controlled_epstein-filerne",
+      "culturalorigin_ikke-dansk",
+      "editorialptaxsub_international aktualitet/samfundsforhold",
+      "editorialptaxsub_kriminalitet",
+      "editorialptaxtop_dokumentar",
+      "person_jeffrey epstein",
+      "thesaurus_seksualforbrydelser"
+     ]
+    },
+    {
+     "id": "1ffd162a-bc18-4a6a-97c0-e9b77dfdf9be",
+     "type": "season",
+     "subtype": "",
+     "title": "Maria Wern",
+     "shortDescription": "Maria Wern er enlig mor til to og vicekommissær på den svenske ø Gotland. Og så er hun hovedperson i den svenske krimserie 'Maria Wern', der bygger på romaner af Anna Jansson.",
+     "tagline": "Fire nye sager venter den svenske vicekommissær",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/maria-wern_621662",
+     "scopes": [
+      "1ffd162a-bc18-4a6a-97c0-e9b77dfdf9be"
+     ],
+     "releaseYear": 2025,
+     "seasonNumber": 10,
+     "seasonId": "1ffd162a-bc18-4a6a-97c0-e9b77dfdf9be",
+     "badge": "Ny sæson",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6640248803475",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YMYEQX0F5TDPYZ80GQZSW7%27&entityId=%271ffd162a-bc18-4a6a-97c0-e9b77dfdf9be%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YMZ2X6MA8G5XQKFMEVJ8A5%27&entityId=%271ffd162a-bc18-4a6a-97c0-e9b77dfdf9be%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YMZR41F7SNW5QB76W6RZ0Y%27&entityId=%271ffd162a-bc18-4a6a-97c0-e9b77dfdf9be%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "f6645d54aa469de44e9a2d6eacbf9f76ff351617e8aaf235db9e86ce1c925443",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Fiktionsserie,Krimi",
+      "ExtraDetails": "Fiktionsserie | SÆSON 10",
+      "IsGeoRestricted": true,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Fiktionsserie,Krimi,DR1",
+      "PageTitle": "Maria Wern: Sæson 10",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "ShortVideoUrl": "https://drod20q.akamaized.net/all/clear/none/82/6af46d27c4eec40001e9bc82/6af46d266baf9b00013626bb/stream_fmp4/master_manifest.m3u8",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "fiktionsserie",
+      "krimi"
+     ],
+     "keywords": [
+      "editorialptaxsub_krimi",
+      "editorialptaxtop_serier"
+     ]
+    },
+    {
+     "id": "ef2c24eb-0e05-4c8b-96a4-636ea4b17a3d",
+     "type": "show",
+     "subtype": "",
+     "title": "Ukendt makker, ukendt land",
+     "shortDescription": "Hvad sker der, når man sender unge og ældre til Sydkorea sammen, tilføjer youtuberen Jeppe Ølgaard, og et hav af vanvittige koreanske udfordringer undervejs på deres rejse. Det er UKENDT MAKKER - UKENDT LAND.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/ukendt-makker-ukendt-land_626605",
+     "scopes": [
+      "ef2c24eb-0e05-4c8b-96a4-636ea4b17a3d"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640790829281",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M63S3KAVSN5DPCA7HCMVGAPE%27&entityId=%27ef2c24eb-0e05-4c8b-96a4-636ea4b17a3d%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M63TH2G7FN84MDRBT9T9Z95S%27&entityId=%27ef2c24eb-0e05-4c8b-96a4-636ea4b17a3d%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M63TH2G7ZSTFQ4DHTTKVAW6H%27&entityId=%27ef2c24eb-0e05-4c8b-96a4-636ea4b17a3d%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "019c097023be2f9b5cb9f54bd6be70420d076bcd844619a7c217da94370efced",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Underholdning,Rejse",
+      "ExtraDetails": "Underholdning | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Underholdning,Rejse,DR1",
+      "PageTitle": "Ukendt makker, ukendt land",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "rejse",
+      "underholdning"
+     ],
+     "keywords": [
+      "culturalorigin_dansk",
+      "editorialptaxsub_underholdning",
+      "editorialptaxtop_tv-program"
+     ]
+    },
+    {
+     "id": "335c6189-c7f6-42cd-b286-4b6cbf7446a3",
+     "type": "show",
+     "subtype": "",
+     "title": "Det danske filmmirakel",
+     "shortDescription": "En flok unge og rebelske filmfolk, med nogle kompromisløse ledere og visionære originaler omkring sig, ændrer dansk fiktion for altid ved at eksperimentere, nedbryde normer og overskride grænser.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/det-danske-filmmirakel_627898",
+     "scopes": [
+      "335c6189-c7f6-42cd-b286-4b6cbf7446a3"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640815334749",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4DB2Z98TP3P6QW9PER3XFCV%27&entityId=%27335c6189-c7f6-42cd-b286-4b6cbf7446a3%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4DB6R6TJHYMY9P5M1BAE6E5%27&entityId=%27335c6189-c7f6-42cd-b286-4b6cbf7446a3%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4DB17VD4XM9NMPS89Q8EYE4%27&entityId=%27335c6189-c7f6-42cd-b286-4b6cbf7446a3%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "ec422803b28cd57513dbd00af611599828d48a5b07e0abb7fb7913dad3fbbf22",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Kultur",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Kultur,DR2",
+      "PageTitle": "Det danske filmmirakel",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR2 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr2",
+      "kultur"
+     ],
+     "keywords": [
+      "culturalorigin_dansk",
+      "editorialptaxsub_kunst/kultur",
+      "editorialptaxtop_tv-program",
+      "thesaurus_filmhistorie"
+     ]
+    },
+    {
+     "id": "9758ba66-c8c1-4189-b70a-077486d0739a",
+     "type": "show",
+     "subtype": "",
+     "title": "SoMe-krigerne på Borgen",
+     "shortDescription": "Under valget 2026 følger vi unge SoMe-ansatte bag politikerne i kampen om vores opmærksomhed. Hvor langt vil de gå med sjove og provokerende videoer, og hvad betyder det for den demokratiske samtale?",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/some_krigerne-paa-borgen_623435",
+     "scopes": [
+      "9758ba66-c8c1-4189-b70a-077486d0739a"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640857284198",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YNR56MHBDGA0K243FAVHXC%27&entityId=%279758ba66-c8c1-4189-b70a-077486d0739a%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YNR56JCX3SV73P0Q3PSE31%27&entityId=%279758ba66-c8c1-4189-b70a-077486d0739a%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YNRQCMJ5D9GAMQC37M525E%27&entityId=%279758ba66-c8c1-4189-b70a-077486d0739a%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "b868e6d0c764cfa03e3089a28bf71a09b52187098f5c2457af1b3c316f11c052",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Politik,Teknologi",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Politik,Teknologi,DR1",
+      "PageTitle": "SoMe-krigerne på Borgen",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "dokumentar",
+      "dr1",
+      "politik",
+      "teknologi"
+     ],
+     "keywords": [
+      "controlled_folketingsvalg 2026",
+      "controlled_valgkampe",
+      "culturalorigin_dansk",
+      "editorialptaxsub_politik",
+      "editorialptaxtop_dokumentar",
+      "thesaurus_danmark",
+      "thesaurus_kommunikation",
+      "thesaurus_politiske valg",
+      "thesaurus_sociale medier"
+     ]
+    },
+    {
+     "id": "d64c64ba-4bcf-4a72-aab5-c6ee69851de0",
+     "type": "show",
+     "subtype": "",
+     "title": "Du skulle høre dig selv",
+     "shortDescription": "Tre par lader to eksperter overvåge dem i 30 dage, og viser dem de skænderier, der går igen. Kan parrene ændre adfærd, når først de hører og ser sig selv udefra? Se med i et banebrydende eksperiment.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/du-skulle-hoere-dig-selv_630498",
+     "scopes": [
+      "d64c64ba-4bcf-4a72-aab5-c6ee69851de0"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640485894834",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YDYC6CWZ03X29PQMZ286E3%27&entityId=%27d64c64ba-4bcf-4a72-aab5-c6ee69851de0%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YDYC6DQHT2KQE9VEXRC3NV%27&entityId=%27d64c64ba-4bcf-4a72-aab5-c6ee69851de0%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5YED526NBZFZVMATQF0135X%27&entityId=%27d64c64ba-4bcf-4a72-aab5-c6ee69851de0%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "d173453c669ab46319c1d1cb0401a4f85727d08d12a7743e190d739af6832946",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Krop,Sundhed",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Krop,Sundhed,DR1",
+      "PageTitle": "Du skulle høre dig selv",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "krop",
+      "livsstil",
+      "sundhed"
+     ],
+     "keywords": [
+      "controlled_samliv",
+      "controlled_skænderier",
+      "culturalorigin_dansk",
+      "editorialptaxsub_romantik/kærlighed",
+      "editorialptaxtop_tv-program",
+      "thesaurus_adfærd",
+      "thesaurus_parforhold"
+     ]
+    },
+    {
+     "id": "ef8a3585-b5ec-422a-a381-bbb405ad6686",
+     "type": "season",
+     "subtype": "",
+     "title": "Kontant",
+     "shortDescription": "Kontant er forbrugermagasinet, som undersøger væsentlige emner, der berører danskerne og deres pengepung. Redaktionen modtager omkring 5000 henvendelser om året og har stærkt fokus på forbrugernes dagsorden. Programmet tager forbrugernes klager op og følg",
+     "tagline": "Tagline text",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/kontant_574026",
+     "scopes": [
+      "ef8a3585-b5ec-422a-a381-bbb405ad6686"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 2026,
+     "seasonId": "ef8a3585-b5ec-422a-a381-bbb405ad6686",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6640297672761",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5VTAYB4QXVPP9ASP6HH4681%27&entityId=%27ef8a3585-b5ec-422a-a381-bbb405ad6686%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5VTAYB2TNARNPQEBG6956VZ%27&entityId=%27ef8a3585-b5ec-422a-a381-bbb405ad6686%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5VTAYB2SJM2PF52XCQTVP1Y%27&entityId=%27ef8a3585-b5ec-422a-a381-bbb405ad6686%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "8d95f8b63f654af45bf886facc11c8aa4c93f13899e11c4eb867b5ddcb7f338a",
+      "ClassificationRating": "MRAM-EXCEPT",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Nyheder,Dokumentar",
+      "ExtraDetails": "Nyheder | SÆSON 2026",
+      "IsGeoRestricted": false,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Nyheder,Dokumentar,DR1",
+      "PageTitle": "Kontant: Sæson 2026",
+      "PresentationTypeCode": "CurrentAffairs",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_sign_language",
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr1",
+      "nyheder"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "48a01deb-d879-4ae1-bb23-610ac240341d",
+     "type": "show",
+     "subtype": "",
+     "title": "Superkræsen",
+     "shortDescription": "Fem superkræsne danskere tjekker ind på en mad-bootcamp, hvor Christian Bonde, Mette Blomsterberg og Marie Steenberger udfordrer deres madvaner. Men hvor kræsen kan man egentlig være og hvilke personlige omkostninger har det?",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/superkraesen_627884",
+     "scopes": [
+      "48a01deb-d879-4ae1-bb23-610ac240341d"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640804874346",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M526N924E4GKVNJT9CWK392T%27&entityId=%2748a01deb-d879-4ae1-bb23-610ac240341d%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M526N924R4GE2PB7BGEE6K5J%27&entityId=%2748a01deb-d879-4ae1-bb23-610ac240341d%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M526N924T28YR0J6XWX4CJX2%27&entityId=%2748a01deb-d879-4ae1-bb23-610ac240341d%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "d8a063c514be69a2d4bfb0f860f15ae4593491d11b4db1498a9bc80a7d960f90",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Mad,Sundhed",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Mad,Sundhed,DR1",
+      "PageTitle": "Superkræsen",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "dr1",
+      "livsstil",
+      "mad",
+      "sundhed"
+     ],
+     "keywords": [
+      "controlled_kræsenhed",
+      "culturalorigin_dansk",
+      "editorialptaxsub_livsstil",
+      "editorialptaxtop_tv-program",
+      "thesaurus_mad",
+      "thesaurus_spisevaner"
+     ]
+    },
+    {
+     "id": "c026c031-fe0a-408f-93ef-12b8347c6b8f",
+     "type": "show",
+     "subtype": "",
+     "title": "Hitlers håndlangere",
+     "shortDescription": "Magt, ambition eller fanatisme. Hvad drev dem, der stod Hitler nærmest? Serien undersøger hans inderkreds: Martin Bormann, Albert Speer, Joseph Goebbels, Rudolf Hess, Hermann Göring og Eva Braun.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/hitlers-haandlangere_620984",
+     "scopes": [
+      "c026c031-fe0a-408f-93ef-12b8347c6b8f"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640660529423",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6GS8J8W5QQH20R2GNSVX9CH%27&entityId=%27c026c031-fe0a-408f-93ef-12b8347c6b8f%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6GS7Z4B57SSN1HWMSQW5T8R%27&entityId=%27c026c031-fe0a-408f-93ef-12b8347c6b8f%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6GS7Z49GB3G2QMCMVVDQ9AJ%27&entityId=%27c026c031-fe0a-408f-93ef-12b8347c6b8f%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "378a2d75506399d616c00673a008fa95fa5f340541f72191a736240253f60795",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Historie",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Historie,DR2",
+      "PageTitle": "Hitlers håndlangere",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR2 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr2",
+      "historie"
+     ],
+     "keywords": [
+      "culturalorigin_ikke-dansk",
+      "editorialptaxsub_historie",
+      "editorialptaxtop_dokumentar",
+      "person_adolf hitler",
+      "thesaurus_diktatur",
+      "thesaurus_nazisme",
+      "thesaurus_tyskland"
+     ]
+    },
+    {
+     "id": "4a936edc-c173-48ff-8fd0-00353d279c7c",
+     "type": "show",
+     "subtype": "",
+     "title": "Tossede turister",
+     "shortDescription": "Vanvittige udfordringer, som de fleste ville holde sig fra, venter komikerduoen Jack og Falcon, når de kaster sig over en liste af ekstreme rejse- og overlevelsesoplevelser i alverdens lande.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/tossede-turister_621007",
+     "scopes": [
+      "4a936edc-c173-48ff-8fd0-00353d279c7c"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640510987803",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M74S8KN6QZ7FFJJ3S9FY75KH%27&entityId=%274a936edc-c173-48ff-8fd0-00353d279c7c%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M74S9PR37EAKZV4T9SH8XZA5%27&entityId=%274a936edc-c173-48ff-8fd0-00353d279c7c%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M74SAMN32VSTMHRPFVTFMX37%27&entityId=%274a936edc-c173-48ff-8fd0-00353d279c7c%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "2110668260606526bdf18e277d23261be8eefab2a7f7ea1a70c3b8187b46589d",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Rejse",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": true,
+      "OwnedCategory": "Dokumentar,Rejse,DR2",
+      "PageTitle": "Tossede turister",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR2 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr2",
+      "rejse"
+     ],
+     "keywords": [
+      "culturalorigin_ikke-dansk",
+      "editorialptaxsub_rejser",
+      "editorialptaxtop_tv-program"
+     ]
+    },
+    {
+     "id": "988c5dc6-63dd-44c3-be7e-9ba74b4692e4",
+     "type": "show",
+     "subtype": "",
+     "title": "Indefra med Anders Agger - Gaden i Grenaa",
+     "shortDescription": "Over tre måneder besøger Anders Agger Fredensgade og dens beboere i Grenaa. \nEn gade, man altid har bedt sine børn gå udenom. Og et billede på alt det, der kan gå galt i selv de bedste familier.\nI de 24 ens rækkehuse bor hovedsageligt mænd med det tilfæll",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/indefra-med-anders-agger-_-gaden-i-grenaa_596288",
+     "scopes": [
+      "988c5dc6-63dd-44c3-be7e-9ba74b4692e4"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6578388546000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4ZKQ049HD900MSF8HMJNHP5%27&entityId=%27988c5dc6-63dd-44c3-be7e-9ba74b4692e4%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4ZKQ049RRGJFHDP4FXNK4M1%27&entityId=%27988c5dc6-63dd-44c3-be7e-9ba74b4692e4%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4ZKQ049R6M2BXMFQ97FEWW0%27&entityId=%27988c5dc6-63dd-44c3-be7e-9ba74b4692e4%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "cc84605f6cdbfcd076a8634384b7f2d32649d147f182c8f89529813761e07a40",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,DR1",
+      "PageTitle": "Indefra med Anders Agger - Gaden i Grenaa",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_sign_language",
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr1"
+     ],
+     "keywords": [
+      "culturalorigin_dansk",
+      "editorialptaxsub_aktualitet/samfundsforhold",
+      "editorialptaxsub_identitet/relationer",
+      "editorialptaxtop_tv-program",
+      "thesaurus_herberger",
+      "thesaurus_hjemløse",
+      "thesaurus_socialt udsatte"
+     ]
+    },
+    {
+     "id": "89ac11d1-733c-4c6e-8b33-dd1e6062a1cf",
+     "type": "show",
+     "subtype": "",
+     "title": "Med på legen",
+     "shortDescription": "Hvor åbne og villige til at lege med er danskerne egentlig? Det tester Jesper Ole Feit Andersen, når han sender tre hold kendte danskere rundt i landet for at løse sjove opgaver i \"Med på legen\".",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/med-paa-legen_627911",
+     "scopes": [
+      "89ac11d1-733c-4c6e-8b33-dd1e6062a1cf"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640418883381",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M60R3SFSM2ECCXCKH13DZE46%27&entityId=%2789ac11d1-733c-4c6e-8b33-dd1e6062a1cf%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M60R6ZQRYQWQ93BB7NPV4WB4%27&entityId=%2789ac11d1-733c-4c6e-8b33-dd1e6062a1cf%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M60R8YQQGMHQA5A26PPRHK6R%27&entityId=%2789ac11d1-733c-4c6e-8b33-dd1e6062a1cf%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "04e0dbf5d3363d650e8090e90f52db95eead7698ce419a5267ad273e148c3047",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Underholdning,Humor",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Underholdning,Humor,DR1",
+      "PageTitle": "Med på legen",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "humor",
+      "livsstil",
+      "underholdning"
+     ],
+     "keywords": [
+      "culturalorigin_dansk",
+      "editorialptaxsub_underholdning",
+      "editorialptaxtop_tv-program"
+     ]
+    },
+    {
+     "id": "9d8785ba-c33f-4ea9-a8fa-366d8e6a55c6",
+     "type": "show",
+     "subtype": "",
+     "title": "Pigen, der aldrig kom hjem",
+     "shortDescription": "Fuld og helt alene. I 2019 forsvinder en 21-årig kvinde efter en bytur - og udløser en af de største eftersøgninger i britisk historie. Hvad skete der med Libby Squire - og hvem stod bag?",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/pigen-der-aldrig-kom-hjem_618236",
+     "scopes": [
+      "9d8785ba-c33f-4ea9-a8fa-366d8e6a55c6"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640498947826",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M56JNMQDH8YZDZS9T2BXA30K%27&entityId=%279d8785ba-c33f-4ea9-a8fa-366d8e6a55c6%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M56JNMXH4WBPB13G5AY959B7%27&entityId=%279d8785ba-c33f-4ea9-a8fa-366d8e6a55c6%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M56JNMQECAFBBDFTE87D7FME%27&entityId=%279d8785ba-c33f-4ea9-a8fa-366d8e6a55c6%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "edb15d3ceeb034fddf3d8a2072671807bb00620278f4722b450722003ae74ac3",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Krimi",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": true,
+      "OwnedCategory": "Dokumentar,Krimi,DR1",
+      "PageTitle": "Pigen, der aldrig kom hjem",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr1",
+      "krimi"
+     ],
+     "keywords": [
+      "controlled_true crime",
+      "culturalorigin_ikke-dansk",
+      "editorialptaxsub_kriminalitet",
+      "editorialptaxtop_dokumentar",
+      "thesaurus_drab",
+      "thesaurus_efterforskning",
+      "thesaurus_forsvundne personer"
+     ]
+    },
+    {
+     "id": "b6479f23-3f85-47b0-8155-9c90eaa30136",
+     "type": "program",
+     "subtype": "",
+     "title": "Nørgaards særlige sans",
+     "shortDescription": "Fænomenet teenagere er helt nyt, da 25-årige Jørgen Nørgaard i 1958 overtager familiens skrantende sørgemagasin på Strøget i København. Gennem 5 årtier udvikler han sin egen måde at sælge tøj på. Han hylder ungdommen og blander købmandsgerning med kunst o",
+     "tagline": "Gennem fem årtier udviklede Jørgen Nørgaard sin egen måde at sælge tøj på",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/program/noergaards-saerlige-sans_627906",
+     "watchPath": "/se/noergaards-saerlige-sans_627906",
+     "scopes": [
+      "b6479f23-3f85-47b0-8155-9c90eaa30136"
+     ],
+     "releaseYear": 2026,
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "duration": 3505,
+     "customId": "urn:dr:ocs:tv:content:playable:00922601210",
+     "round": "",
+     "offers": [
+      {
+       "id": "657122f2-9e5f-4b8b-b418-75f8f891dd56",
+       "name": "Coming Soon Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      },
+      {
+       "id": "b2c79b38-ceb4-4e94-9d78-0c4945cf58cf",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      },
+      {
+       "id": "79ca0e84-632c-46fb-af42-c2f0e26c2a93",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      },
+      {
+       "id": "715f2ac5-573a-4c98-a485-517fc689ac11",
+       "name": "Coming Soon Offer",
+       "price": 0,
+       "availability": "ComingSoon",
+       "ownership": "None",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5F74CPK665KHXPG58ZC5TFV%27&entityId=%27b6479f23-3f85-47b0-8155-9c90eaa30136%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5F74CPKNJR5Y5QV2J3XZS4Y%27&entityId=%27b6479f23-3f85-47b0-8155-9c90eaa30136%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6144FV6S7EXBH22BSCWBKCZ%27&entityId=%27b6479f23-3f85-47b0-8155-9c90eaa30136%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "AccessServicesOffered": "StandardVideo,SpokenSubtitles",
+      "AvailableFrom": "2026-11-05T05:00:00.0000000+00:00",
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "054883043bc9228baff8284017dc8be5db63e934ee59c7e95aa7c22a86caa050",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "ContextualTitleExtraDetails": "5. NOV. 2026 | 58M",
+      "DisplayCategory": "Dokumentar,Kultur",
+      "ExtraDetails": "Dokumentar | 58M",
+      "IsGeoRestricted": false,
+      "OwnedCategory": "Dokumentar,Kultur,DR2,acc_spoken_subtitles",
+      "PageTitle": "Nørgaards særlige sans",
+      "PrimaryContentUniverse": "DRTV",
+      "ProductionCountry": "DANMARK",
+      "RatingSegment": "DRTV",
+      "ShortVideoUrl": "https://drod22o.akamaized.net/all/clear/none/a1/6ae056921b6f5a0001ff84a1/6ae056926f7f910001a17224/stream_fmp4/master_manifest.m3u8",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR2 | 58M"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr2",
+      "kultur"
+     ],
+     "keywords": [
+      "controlled_modebranchen",
+      "controlled_t-shirts",
+      "culturalorigin_dansk",
+      "editorialptaxsub_fashion",
+      "editorialptaxtop_tv-program",
+      "thesaurus_beklædning",
+      "thesaurus_kulturhistorie",
+      "thesaurus_mode"
+     ]
+    },
+    {
+     "id": "e311f6c8-1af6-45bb-918c-45bbb09e7693",
+     "type": "show",
+     "subtype": "",
+     "title": "Kollegiet",
+     "shortDescription": "For godt 30 år siden fik DR unik adgang til livet på en kollegiegang i den populære serie \"Nye II\", som gav et indblik i de unges liv. Nu er vi tilbage på Egmont Kollegiet i København. For hvordan er livet som ung - 30 år senere? Hvad er forandret, og hva",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/kollegiet_627917",
+     "scopes": [
+      "e311f6c8-1af6-45bb-918c-45bbb09e7693"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6537949131000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M7AFQ4ZX7JRJPRC8GEC4V1JF%27&entityId=%27e311f6c8-1af6-45bb-918c-45bbb09e7693%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M7AFQZC330SMFNFQBSVNZA0N%27&entityId=%27e311f6c8-1af6-45bb-918c-45bbb09e7693%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M7AFQZC3T4MF21WWG11DNWFZ%27&entityId=%27e311f6c8-1af6-45bb-918c-45bbb09e7693%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "e3ba2528600e18ccb6cd614d62a26d24643a960c72ec8a5ea12d6be746d3d67b",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Livsstil,Bolig",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Livsstil,Bolig,DR1",
+      "PageTitle": "Kollegiet",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "bolig",
+      "dokumentar",
+      "dr1",
+      "livsstil"
+     ],
+     "keywords": [
+      "controlled_studieliv",
+      "culturalorigin_dansk",
+      "editorialptaxsub_dansk identitet/relationer",
+      "editorialptaxtop_dokumentar",
+      "location_egmont kollegiet",
+      "thesaurus_studerende"
+     ]
+    },
+    {
+     "id": "273a1a83-7f12-417c-b18f-0482e6f36094",
+     "type": "show",
+     "subtype": "",
+     "title": "Brutale børn",
+     "shortDescription": "Efter drabet på 15-årige Elias afdækker journalisten Isabel Morales en mørk digital verden, hvor unge filmer og deler vold og ydmygelser på nettet. Hvad får en 14-årig dreng til at filme kniven lige efter, han har begået et drab?",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/brutale-boern_627993",
+     "scopes": [
+      "273a1a83-7f12-417c-b18f-0482e6f36094"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6428368252000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CG7GT98CDSXY1BVY8KPJQE%27&entityId=%27273a1a83-7f12-417c-b18f-0482e6f36094%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CG7GTAAVG37KTB35NEFQC2%27&entityId=%27273a1a83-7f12-417c-b18f-0482e6f36094%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CG872JBNY78B3CNYP9F27K%27&entityId=%27273a1a83-7f12-417c-b18f-0482e6f36094%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "4dbbd036422288d9d59667ae2d27e80d4f76308572d5374b175b74265cdddc69",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,DR1",
+      "PageTitle": "Brutale børn",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr1"
+     ],
+     "keywords": [
+      "controlled_videooptagelser",
+      "controlled_voldsofre",
+      "culturalorigin_dansk",
+      "editorialptaxsub_dansk aktualitet/samfundsforhold",
+      "editorialptaxsub_kriminalitet",
+      "editorialptaxtop_dokumentar",
+      "thesaurus_børn",
+      "thesaurus_krænkelser",
+      "thesaurus_ungdomskriminalitet",
+      "thesaurus_vold"
+     ]
+    },
+    {
+     "id": "cc2e5825-db75-4837-8161-b461bb9606fc",
+     "type": "show",
+     "subtype": "",
+     "title": "Generation hovedpine",
+     "shortDescription": "Sebastian Kanani undersøger unges paracetamolforbrug. I 2025 købte 9% af 15-30-årige det på recept - 56% flere end i 2014. Hvorfor så meget? Hvad gør det ved kroppen, og hvad siger det om vores kultur?",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/generation-hovedpine_627891",
+     "scopes": [
+      "cc2e5825-db75-4837-8161-b461bb9606fc"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640628363602",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4DHPHWMCBY09E5K5XAQ0PRB%27&entityId=%27cc2e5825-db75-4837-8161-b461bb9606fc%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4DHPHWJTJCPTRMFDT17JTJB%27&entityId=%27cc2e5825-db75-4837-8161-b461bb9606fc%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4DHPHWN9P5NQED1HZZ2EB6V%27&entityId=%27cc2e5825-db75-4837-8161-b461bb9606fc%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "P3",
+      "BrandingChannelShort": "TP3",
+      "Checksum": "f946a7bf52ea551421652264b4390ebd2ac4c69bf48e2249db5fd1574d7a78ac",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Krop,Sundhed,Videnskab",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Krop,Sundhed,Videnskab,P3",
+      "PageTitle": "Generation hovedpine",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "P3 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "krop",
+      "livsstil",
+      "p3",
+      "sundhed",
+      "videnskab"
+     ],
+     "keywords": [
+      "controlled_hovedpinepiller",
+      "controlled_overforbrug",
+      "controlled_panodil",
+      "controlled_paracetamol",
+      "culturalorigin_dansk",
+      "editorialptaxsub_sundhed",
+      "editorialptaxtop_tv-program",
+      "thesaurus_medicin",
+      "thesaurus_medicinsk behandling"
+     ]
+    },
+    {
+     "id": "0d6179c8-b9ef-4f26-a590-1871dfc65511",
+     "type": "season",
+     "subtype": "",
+     "title": "Kriminelt",
+     "shortDescription": "Kriminelt dykker ned i store straffesager og går tæt på de mennesker, som har kriminalitet helt inde på livet. \nVært: Trine Maria Ilsøe.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/kriminelt_577697",
+     "scopes": [
+      "0d6179c8-b9ef-4f26-a590-1871dfc65511"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 7,
+     "seasonId": "0d6179c8-b9ef-4f26-a590-1871dfc65511",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6519088030000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M1GEYAM24HTNFY9AEJAN0GQC%27&entityId=%270d6179c8-b9ef-4f26-a590-1871dfc65511%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M1GEZW0VTNTHNVYA2BHKXMH5%27&entityId=%270d6179c8-b9ef-4f26-a590-1871dfc65511%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M1GF149DSX25XJSN1YCNDEXA%27&entityId=%270d6179c8-b9ef-4f26-a590-1871dfc65511%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "c561baf042d61e06bf0dba930a7a71b6229d7e146cd418d56414d2b966cf6ada",
+      "ClassificationRating": "MRAM-EXCEPT",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Nyheder,Dokumentar,Krimi",
+      "ExtraDetails": "Nyheder | SÆSON 7",
+      "IsGeoRestricted": false,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Nyheder,Dokumentar,Krimi,DR1",
+      "PageTitle": "Kriminelt: Sæson 7",
+      "PresentationTypeCode": "CurrentAffairs",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_sign_language",
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr1",
+      "krimi",
+      "nyheder"
+     ],
+     "keywords": [
+      "controlled_kriminalsager",
+      "editorialptaxtop_dokumentar",
+      "thesaurus_kriminalitet"
+     ]
+    },
+    {
+     "id": "c2ea9da9-a68a-427f-b35f-edc227df2991",
+     "type": "season",
+     "subtype": "",
+     "title": "Ud i vildmarken med Simon Reeve",
+     "shortDescription": "Vi bor på en overbefolket planet. Men der er stadig vidtstrakte områder, hvor det er naturen, der bestemmer. Tag med Simon Reeve, når han forsøger at krydse fire af de sidste store vildmarker.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/ud-i-vildmarken-med-simon-reeve_620996",
+     "scopes": [
+      "c2ea9da9-a68a-427f-b35f-edc227df2991"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 2,
+     "seasonId": "c2ea9da9-a68a-427f-b35f-edc227df2991",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6640660502011",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M489SHZ9TP3Y6P0G83PS2GYD%27&entityId=%27c2ea9da9-a68a-427f-b35f-edc227df2991%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M489TCYCABKZBV9QECK6HXJR%27&entityId=%27c2ea9da9-a68a-427f-b35f-edc227df2991%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M489TCYDTJD2RM1WA7WG36TW%27&entityId=%27c2ea9da9-a68a-427f-b35f-edc227df2991%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "ccec292a1bfa25fcfaef010af494d86b72da89c9f490f6c13598e3b0a484e001",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar,Natur,Rejse",
+      "ExtraDetails": "Dokumentar | SÆSON 2",
+      "IsGeoRestricted": true,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,Natur,Rejse,DR2",
+      "PageTitle": "Ud i vildmarken med Simon Reeve: Sæson 2",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "dr2",
+      "natur",
+      "rejse"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "01b77757-78c6-430e-9c51-adeb200355fc",
+     "type": "show",
+     "subtype": "",
+     "title": "Når alt slukker",
+     "shortDescription": "Hvad sker der, når man uden varsel mister strøm, vand, varme og internet? I dette eksperiment flytter 10 danskere ind i fem lejligheder ved siden af hinanden. De ved godt, de skal være med i et tv-eksperiment - men de ved ikke, hvad det går ud på. Efter f",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/naar-alt-slukker_626604",
+     "scopes": [
+      "01b77757-78c6-430e-9c51-adeb200355fc"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640418878294",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CP0P25ECMVQMZ9ECZRFNWY%27&entityId=%2701b77757-78c6-430e-9c51-adeb200355fc%27&entityType=%27Item%27&Width=1024&Height=576",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CP1EXGP0MMGGWDG43MRKMY%27&entityId=%2701b77757-78c6-430e-9c51-adeb200355fc%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M5CP24QK7J778MQP241W81J2%27&entityId=%2701b77757-78c6-430e-9c51-adeb200355fc%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "373c20d5cd6fdcc36943af6071ac3611df8e7d40d886d2facd9c178546260f60",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Debat,Reality",
+      "ExtraDetails": "Livsstil | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Debat,Reality,DR1",
+      "PageTitle": "Når alt slukker",
+      "PresentationTypeCode": "Show",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_audio_description",
+      "acc_sign_language",
+      "debat",
+      "dr1",
+      "livsstil",
+      "reality"
+     ],
+     "keywords": [
+      "controlled_beredskabsøvelser",
+      "controlled_kriseberedskab",
+      "controlled_krisehåndtering",
+      "culturalorigin_dansk",
+      "editorialptaxsub_aktualitet/samfundsforhold",
+      "editorialptaxsub_underholdning",
+      "editorialptaxtop_tv-program",
+      "thesaurus_beredskab"
+     ]
+    },
+    {
+     "id": "b8333c00-a643-443a-bca8-bd7b58e4c4a8",
+     "type": "show",
+     "subtype": "",
+     "title": "Mors dreng",
+     "shortDescription": "Forholdet mellem mor og søn er skildret som noget helt særligt. Men hvad betyder det for en ung mand, når hans mor flytter med ind i voksenlivet?\nI \"Mors dreng\" følger vi 5 sønner og deres mødre og går tæt på relationen på et tidspunkt i livet, hvor sønne",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/mors-dreng_622934",
+     "scopes": [
+      "b8333c00-a643-443a-bca8-bd7b58e4c4a8"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640593905002",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4G0TNNRCWJTRCWVH3Y7WE6J%27&entityId=%27b8333c00-a643-443a-bca8-bd7b58e4c4a8%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4G0TNNRGQPD5M70976H5610%27&entityId=%27b8333c00-a643-443a-bca8-bd7b58e4c4a8%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4G0TNNRRPDQJPYKZ8K34NRR%27&entityId=%27b8333c00-a643-443a-bca8-bd7b58e4c4a8%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "P3",
+      "BrandingChannelShort": "TP3",
+      "Checksum": "b14c65a491732f303496879cd6acf60aaaa29493bde1017db84276bfba4504d6",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Dokumentar",
+      "ExtraDetails": "Dokumentar | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Dokumentar,P3",
+      "PageTitle": "Mors dreng",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "P3 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dokumentar",
+      "p3"
+     ],
+     "keywords": [
+      "agetargetgroup_15-24 år",
+      "controlled_familierelationer",
+      "culturalorigin_dansk",
+      "editorialptaxsub_dansk identitet/relationer",
+      "editorialptaxtop_dokumentar",
+      "franchise_fars/mors",
+      "thesaurus_familieliv"
+     ]
+    },
+    {
+     "id": "a78e9e12-ff52-4144-9d55-28650eb7d1bc",
+     "type": "show",
+     "subtype": "",
+     "title": "The Other Bennet Sister",
+     "shortDescription": "Skal hun forsøge at behage sin familie? Eller at finde sin egen vej i livet? Veloplagt, kritikerrost dramaserie med en helt ny vinkel på Jane Austens klassiker 'Stolthed og fordom'.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/the-other-bennet-sister_626927",
+     "scopes": [
+      "a78e9e12-ff52-4144-9d55-28650eb7d1bc"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6641219601520",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4BSY09AKHZM90Z86JB75K89%27&entityId=%27a78e9e12-ff52-4144-9d55-28650eb7d1bc%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4BSY099G0B2QN6E2BS876ZM%27&entityId=%27a78e9e12-ff52-4144-9d55-28650eb7d1bc%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4BSYG8PTHTHQ1PJ5FV2NXBE%27&entityId=%27a78e9e12-ff52-4144-9d55-28650eb7d1bc%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "30457ad173098b72887340e3f6f5ce12a6a22890b3fa862b8e60941a4baf4d77",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Fiktionsserie",
+      "ExtraDetails": "Fiktionsserie | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": true,
+      "OwnedCategory": "Fiktionsserie,DR1",
+      "PageTitle": "The Other Bennet Sister",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "fiktionsserie"
+     ],
+     "keywords": [
+      "culturalorigin_ikke-dansk",
+      "editorialptaxsub_historisk drama",
+      "editorialptaxtop_serier",
+      "mood_feel good/hyggelig",
+      "mood_romantisk"
+     ]
+    },
+    {
+     "id": "158cfbc7-1d1c-4646-af93-689123b63f26",
+     "type": "season",
+     "subtype": "",
+     "title": "Mord efter bogen",
+     "shortDescription": "Han er boghandler i efterkrigstidens London - og så hjælper han politiet med at opklare drabssager. Britisk krimiserie.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/mord-efter-bogen_607402",
+     "scopes": [
+      "158cfbc7-1d1c-4646-af93-689123b63f26"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 2,
+     "seasonId": "158cfbc7-1d1c-4646-af93-689123b63f26",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6641007920512",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4E1316RN9X3T014NPDRVE9F%27&entityId=%27158cfbc7-1d1c-4646-af93-689123b63f26%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4E1316S1XWB11ECZN6GC0DQ%27&entityId=%27158cfbc7-1d1c-4646-af93-689123b63f26%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M4E13JB8KTDF8CQF8AD8857V%27&entityId=%27158cfbc7-1d1c-4646-af93-689123b63f26%27&entityType=%27Item%27&Width=720&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "a7ba31926d15b8e31a3c285c9d919a6c84b584943816e128b98dffa1e037ba94",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Fiktionsserie,Krimi",
+      "ExtraDetails": "Fiktionsserie | SÆSON 2",
+      "IsGeoRestricted": true,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Fiktionsserie,Krimi,DR1",
+      "PageTitle": "Mord efter bogen: Sæson 2",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "fiktionsserie",
+      "krimi"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "9ba970cd-afeb-4372-8bb5-621577409674",
+     "type": "show",
+     "subtype": "",
+     "title": "Stjernerne fra lokal-tv",
+     "shortDescription": "Bornholmske kultfigurer, erotik, nordjysk bingo og kristent børne-tv. En kulørt dansk kulturrevolution fortalt af dem, der vendte bunden i vejret på danskernes fjernsyn. Puk Elgård, Stéphanie Surrugue, Jacob Riising m.fl. ser tilbage på deres første spæde",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/stjernerne-fra-lokal_tv_625621",
+     "scopes": [
+      "9ba970cd-afeb-4372-8bb5-621577409674"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640257729322",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M8D25R78KGYYBF6RHDG2KBM9%27&entityId=%279ba970cd-afeb-4372-8bb5-621577409674%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M8D25R78F47E0TXQVS1DJFTC%27&entityId=%279ba970cd-afeb-4372-8bb5-621577409674%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M8D25R78RZYWGV7WJCS2VEJ5%27&entityId=%279ba970cd-afeb-4372-8bb5-621577409674%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR2",
+      "BrandingChannelShort": "DR2",
+      "Checksum": "ca537aaa39f1235497a141641e50ef3af48181593cbbc0bd3be5ec5cef8ab4c7",
+      "ClassificationRating": "MRAM-NOT-RATED",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Kultur",
+      "ExtraDetails": "Kultur | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Kultur,DR2",
+      "PageTitle": "Stjernerne fra lokal-tv",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR2 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "dr2",
+      "kultur"
+     ],
+     "keywords": [
+      "controlled_tv-historie",
+      "controlled_tv-værter",
+      "culturalorigin_dansk",
+      "editorialptaxsub_kunst/kultur",
+      "editorialptaxtop_tv-program",
+      "thesaurus_kulturhistorie",
+      "thesaurus_lokal-tv"
+     ]
+    },
+    {
+     "id": "d597df6f-a28f-4fd8-b869-81008c7e8231",
+     "type": "show",
+     "subtype": "",
+     "title": "Høst",
+     "shortDescription": "Landmanden Gorm afslører gårdens fremtid og peger på en arvtager ingen havde set komme. Det bliver begyndelsen på et opgør mellem hans voksne børn om, hvem der skal føre familiegården videre.\n\nMedvirkende: Katrine Greis-Rosenthal, Elliott Crosset Hove, Si",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/hoest_623827",
+     "scopes": [
+      "d597df6f-a28f-4fd8-b869-81008c7e8231"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:4742405844000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M45WRFW0EMQKZCENR3SCZAKN%27&entityId=%27d597df6f-a28f-4fd8-b869-81008c7e8231%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M45WRFW0XHFFG52T83EMX04K%27&entityId=%27d597df6f-a28f-4fd8-b869-81008c7e8231%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M45WRFW365KWXYW495KBRFX4%27&entityId=%27d597df6f-a28f-4fd8-b869-81008c7e8231%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "9dc00321b402ababb6a9c9e2d4d793a46bbdc79a8f52b3c94875d45b74a634d9",
+      "ClassificationRating": "MRAM-11",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Fiktionsserie",
+      "ExtraDetails": "Fiktionsserie | 1 SÆSON",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Fiktionsserie,DR1",
+      "PageTitle": "Høst",
+      "PresentationTypeCode": "Show",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_audio_description",
+      "acc_spoken_subtitles",
+      "dr1",
+      "fiktionsserie"
+     ],
+     "keywords": [
+      "culturalorigin_dansk",
+      "editorialptaxsub_drama",
+      "editorialptaxtop_serier",
+      "mood_autentisk/realistisk"
+     ]
+    },
+    {
+     "id": "f65289ca-f0cc-4770-98b2-aef0a9fc314a",
+     "type": "season",
+     "subtype": "",
+     "title": "Ultra Vildt!",
+     "shortDescription": "Hvor vildt kan det blive, når man kaster sig ud i naturens største udfordringer? Emil Poulsen tester på egen krop, hvad der sker, når han synker i kviksand i Danmark, overlever 24 timer på en øde ø eller dykker ned til sunkne skibe i iskoldt vand. Underve",
+     "classification": {
+      "code": "DR-Ultra",
+      "name": "Ultra"
+     },
+     "path": "/saeson/ultra-vildt_550416",
+     "scopes": [
+      "f65289ca-f0cc-4770-98b2-aef0a9fc314a"
+     ],
+     "releaseYear": 2025,
+     "seasonNumber": 1,
+     "seasonId": "f65289ca-f0cc-4770-98b2-aef0a9fc314a",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:5857390736000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M0ZD1G5S2KYJZY34FDWV3W8A%27&entityId=%27f65289ca-f0cc-4770-98b2-aef0a9fc314a%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M0ZD1G5SBWHSJZFWEKK9NHA2%27&entityId=%27f65289ca-f0cc-4770-98b2-aef0a9fc314a%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M0ZD1G5S5YPV4DP772WWRTJ3%27&entityId=%27f65289ca-f0cc-4770-98b2-aef0a9fc314a%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR Ultra",
+      "BrandingChannelShort": "TVL",
+      "Checksum": "ec3969d255079b32195c1c76970aa8eaf1cb95a85c6368744b2e924624c1c208",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv",
+       "ultra"
+      ],
+      "DisplayCategory": "Fakta",
+      "ExtraDetails": "Fakta | SÆSON 1",
+      "IsGeoRestricted": false,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Fakta,DR Ultra",
+      "PageTitle": "Ultra Vildt!: Sæson 1",
+      "PresentationTypeCode": "CurrentAffairs",
+      "PrimaryContentUniverse": "Ultra",
+      "RatingSegment": "Ultra",
+      "TargetAudience": "OlderKidsAndAdults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr ultra",
+      "fakta"
+     ],
+     "keywords": []
+    },
+    {
+     "id": "178d0eb3-92fc-4008-8d6e-8b0e66db0010",
+     "type": "season",
+     "subtype": "",
+     "title": "Frank & Kastaniegaarden",
+     "shortDescription": "I Frank & Kastaniegarden (tidligere Bonderøven) viser Frank Erichsen vejen til et liv med fokus på bæredygtighed og selvforsyning. Udgangspunktet er familielivet på Kastaniegaarden, hvor han finder på nye idéer med inspiration fra nær og fjern.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/saeson/frank-and-kastaniegaarden_567443",
+     "scopes": [
+      "178d0eb3-92fc-4008-8d6e-8b0e66db0010"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 2026,
+     "seasonId": "178d0eb3-92fc-4008-8d6e-8b0e66db0010",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6269972876000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M36YZ5RKYZ6ASYZ1N1JMDYJ7%27&entityId=%27178d0eb3-92fc-4008-8d6e-8b0e66db0010%27&entityType=%27Item%27&Width=720&Height=1080",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M36YX0Q1GYN76C4JM8C3283K%27&entityId=%27178d0eb3-92fc-4008-8d6e-8b0e66db0010%27&entityType=%27Item%27&Width=1920&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M36Z38Q5Q8HMB3GX3Q2NKX7R%27&entityId=%27178d0eb3-92fc-4008-8d6e-8b0e66db0010%27&entityType=%27Item%27&Width=1024&Height=576"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "d100fdb50a3b35a1c2d9ed471f54cb723c6fdbe801e59116e330a734ca359c47",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Livsstil,Underholdning,Natur,Bolig,Have",
+      "ExtraDetails": "Livsstil | SÆSON 2026",
+      "IsGeoRestricted": false,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Livsstil,Underholdning,Natur,Bolig,Have,DR1",
+      "PageTitle": "Frank & Kastaniegaarden: Sæson 2026",
+      "PresentationTypeCode": "CurrentAffairs",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "bolig",
+      "dr1",
+      "have",
+      "livsstil",
+      "natur",
+      "underholdning"
+     ],
+     "keywords": [
+      "controlled_selvforsyning",
+      "editorialptaxsub_hus/have",
+      "editorialptaxtop_tv-program",
+      "thesaurus_gør-det-selv",
+      "thesaurus_haver",
+      "thesaurus_landbrug"
+     ]
+    },
+    {
+     "id": "5ef9f771-a88b-4869-9429-17c57fd046c0",
+     "type": "show",
+     "subtype": "",
+     "title": "Kommissionen",
+     "shortDescription": "Aktuel satire. DR har nedsat Kommissionen for at undersøge magtens hykleri. Her tager Simon Talbot og et skarpt hold af satirikere dig gennem ugens aktuelle nyheder og verdens absurditeter.",
+     "classification": {
+      "code": "DR-Voksen",
+      "name": "Voksen"
+     },
+     "path": "/serie/kommissionen_589959",
+     "scopes": [
+      "5ef9f771-a88b-4869-9429-17c57fd046c0"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:6640667897975",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M63YA1DNKDE1610SH7ZBN66X%27&entityId=%275ef9f771-a88b-4869-9429-17c57fd046c0%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M63YA1DN232KCV6EM4NYSDRT%27&entityId=%275ef9f771-a88b-4869-9429-17c57fd046c0%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M63YA1DN8NWJHWT27N3PJKNH%27&entityId=%275ef9f771-a88b-4869-9429-17c57fd046c0%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "fc37967a0102e7883908cdc83109598192c3fac8eb590d775f32eef2f573bd45",
+      "ClassificationRating": "MRAM-15",
+      "ContentUniverses": [
+       "drtv"
+      ],
+      "DisplayCategory": "Underholdning,Humor,Satire",
+      "ExtraDetails": "Underholdning",
+      "IsGeoRestricted": false,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Underholdning,Humor,Satire,DR1",
+      "PageTitle": "Kommissionen",
+      "PresentationTypeCode": "CurrentAffairs",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "DRTV",
+      "TargetAudience": "Adults",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr1",
+      "humor",
+      "satire",
+      "underholdning"
+     ],
+     "keywords": [
+      "culturalorigin_dansk",
+      "editorialptaxsub_humor/satire",
+      "editorialptaxsub_underholdning",
+      "editorialptaxtop_tv-program"
+     ]
+    },
+    {
+     "id": "38939752-f702-4ab1-856d-f8c609621e4d",
+     "type": "show",
+     "subtype": "",
+     "title": "FredagsTamTam",
+     "shortDescription": "En fantastisk blanding af helt nye og klassiske tegnefilm for børn og deres forældre - det er god TamTam!",
+     "tagline": "En fantastisk blanding af helt nye og klassiske tegnefilm",
+     "classification": {
+      "code": "DR-Ramasjang",
+      "name": "Ramasjang"
+     },
+     "path": "/serie/fredagstamtam_357146",
+     "scopes": [
+      "38939752-f702-4ab1-856d-f8c609621e4d"
+     ],
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:series:4015573629000",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "square": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701KM3B0X8C0MQX69RAJ9WHK12G%27&entityId=%2738939752-f702-4ab1-856d-f8c609621e4d%27&entityType=%27Item%27&Width=1024&Height=1024",
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M0ZDFR52KXWM8N81RDW39F53%27&entityId=%2738939752-f702-4ab1-856d-f8c609621e4d%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M0ZDFR52SAAQ5ZYHMYKAYZPT%27&entityId=%2738939752-f702-4ab1-856d-f8c609621e4d%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M7WCEQN4NT2GEA5XF2KHNCDQ%27&entityId=%2738939752-f702-4ab1-856d-f8c609621e4d%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR1",
+      "BrandingChannelShort": "DR1",
+      "Checksum": "60765f76dff2f670154fa261f7ea72eac5cc016097a1d4223ace6cc201fec61d",
+      "ClassificationRating": "MRAM-ALL",
+      "ContentUniverses": [
+       "drtv",
+       "ultra",
+       "ramasjang"
+      ],
+      "DisplayCategory": "Underholdning,Tegnefilm",
+      "ExtraDetails": "Underholdning | 1 SÆSON",
+      "IsGeoRestricted": true,
+      "IsSeriesDRMPlayoutRequired": false,
+      "OwnedCategory": "Underholdning,Tegnefilm,DR1",
+      "PageTitle": "FredagsTamTam",
+      "PresentationTypeCode": "Ongoing",
+      "PrimaryContentUniverse": "DRTV",
+      "RatingSegment": "Ramasjang",
+      "ShortVideoUrl": "https://drod20n.akamaized.net/all/clear/none/9c/63b5ee53af5a611ae4536b9c/63b5ee43d50dfa0e2ce08090/stream_fmp4/master_manifest.m3u8",
+      "TargetAudience": "All",
+      "TitleExtraDetails": "DR1 | 1 SÆSON"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr ramasjang",
+      "dr1",
+      "tegnefilm",
+      "underholdning"
+     ],
+     "keywords": [
+      "agetargetgroup_6-8 år",
+      "agetargetgroup_9-11 år",
+      "agetargetgroup_familie",
+      "culturalorigin_dansk",
+      "editorialptaxsub_fiktion",
+      "editorialptaxtop_børn",
+      "format_serie",
+      "franchise_fredagstamtam",
+      "mood_sjov",
+      "recommendationgenre_animation"
+     ]
+    },
+    {
+     "id": "e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30",
+     "type": "season",
+     "subtype": "",
+     "title": "Ultra Gaming",
+     "shortDescription": "Her finder du sjove og vilde gaming-klip om Fortnite, FIFA, Minecraft og meget, meget andet godt.",
+     "classification": {
+      "code": "DR-Ultra",
+      "name": "Ultra"
+     },
+     "path": "/saeson/ultra-gaming_587030",
+     "scopes": [
+      "e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30"
+     ],
+     "releaseYear": 2026,
+     "seasonNumber": 10,
+     "seasonId": "e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30",
+     "genres": [
+      "ukendt"
+     ],
+     "sports": [],
+     "customId": "urn:dr:ocs:tv:content:season:6640817551645",
+     "round": "",
+     "offers": [
+      {
+       "id": "a6bf2d04-34d3-4dae-b5d3-c0629e82e9c7",
+       "name": "Free Offer",
+       "price": 0,
+       "availability": "Available",
+       "ownership": "Free",
+       "deliveryType": "StreamOrDownload",
+       "resolution": "Unknown"
+      }
+     ],
+     "images": {
+      "poster": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6SD4BHVCNSCAKRR2951N94H%27&entityId=%27e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30%27&entityType=%27Item%27&Width=720&Height=1080",
+      "tile": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6SD4BHV2B0FCZAJD5SFKJR2%27&entityId=%27e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30%27&entityType=%27Item%27&Width=1024&Height=576",
+      "wallpaper": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId=%2701M6SD4BHVBKVQ1PKNXX4N775X%27&entityId=%27e0e8f05d-ecd2-4a49-b9f2-3d0ec87c5b30%27&entityType=%27Item%27&Width=1920&Height=1080"
+     },
+     "themes": [],
+     "customFields": {
+      "BrandingChannelDisplayName": "DR Ultra",
+      "BrandingChannelShort": "TVL",
+      "Checksum": "0cde29f78e084032534e150f3ea7a959cdc225a218bfa72f7852a417dace4947",
+      "ClassificationRating": "MRAM-07",
+      "ContentUniverses": [
+       "drtv",
+       "ultra"
+      ],
+      "DisplayCategory": "Gaming",
+      "ExtraDetails": "Gaming | SÆSON 10",
+      "IsGeoRestricted": false,
+      "IsSeasonDRMPlayoutRequired": false,
+      "OwnedCategory": "Gaming,DR Ultra",
+      "PageTitle": "Ultra Gaming: Sæson 10",
+      "PresentationTypeCode": "CurrentAffairs",
+      "PrimaryContentUniverse": "Ultra",
+      "RatingSegment": "Ultra",
+      "TargetAudience": "OlderKidsAndAdults"
+     },
+     "trailerWatchPaths": [],
+     "buttonLabel": "",
+     "categories": [
+      "acc_spoken_subtitles",
+      "dr ultra",
+      "gaming"
+     ],
+     "keywords": []
+    }
+   ],
+   "listMeta": {
+    "isProfileList": false
+   },
+   "paging": {
+    "page": 1,
+    "size": 50,
+    "total": 1
+   },
+   "customFields": {
+    "PathIdSegment": "np-a_559086"
+   }
+  },
+  "themes": [],
+  "id": "f3dff0cb-f3be-8ea0-ba93-da9138ecbd1c",
+  "title": "Nye programmer",
+  "path": "/liste/nye-programmer-xf0na",
+  "template": "List Detail",
+  "key": "List",
+  "isStatic": false,
+  "isSystemPage": true
+ }
+}

@@ -66,6 +66,22 @@ def test_cache_path():
     assert not tvapi.cache_path('/liste/drtv-hero-saturday-18_00_89366')
 
 
+def test_cache_path_skips_the_drtv_platform_hero_lists():
+    """drtv-platform names the front page carousel after the weekday, so a
+    prefix match on the legacy '/liste/drtv-hero' let 'Daglige forslag' be
+    cached for the whole expiration window and show yesterday's list."""
+    assert not tvapi.cache_path('/liste/hero-fredag')
+    assert not tvapi.cache_path('/liste/hero-mandag')
+    assert not tvapi.cache_path('/liste/ramasjang-hero-fre-x09uw')
+
+
+def test_cache_path_still_caches_lists_that_merely_contain_hero():
+    """Only the hero segment bypasses the cache; a title that happens to spell
+    'hero' inside a word must stay cached."""
+    assert tvapi.cache_path('/liste/heroiske-kvinder-x1234')
+    assert tvapi.cache_path('/serie/hero_227278')
+
+
 def test_schedule_windows_single_request():
     # durations <= 24 never reach _schedule_windows (single request branch)
     assert tvapi.Api._schedule_windows(6) == [(0, 6)]
@@ -171,3 +187,26 @@ def test_schedule_windows_caps_at_seven_days():
     assert tvapi.Api._schedule_windows(168) == [(i, 24) for i in range(7)]
     assert tvapi.Api._schedule_windows(169) == [(i, 24) for i in range(7)]
     assert tvapi.Api._schedule_windows(200) == [(i, 24) for i in range(7)]
+
+
+def test_get_home_skips_the_text_link_strips():
+    """The front page's text-link strips (DRTV 'Top text links', Ultra's
+    'Ultra text links') and the 'Hjælp' row are site navigation, not content.
+    They are identified by DR's TX1 template, not by their titles, so a
+    renamed or translated strip is still skipped."""
+    api = _api_without_kodi()
+    api.get_programcard = lambda path, data=None, use_cache=True: {'entries': [
+        {'type': 'ListEntry', 'template': 'DRH6', 'title': '',
+         'list': {'title': 'Hero Fredag', 'path': '/liste/hero-fredag'}},
+        {'type': 'ListEntry', 'template': 'TX1', 'title': '',
+         'list': {'title': 'Top text links + Jul (2)', 'path': '/liste/top-text-links-jul-2'}},
+        {'type': 'ListEntry', 'template': 'P1', 'title': 'Nye programmer',
+         'list': {'title': 'Nye programmer', 'path': '/liste/nye-programmer-xipg9'}},
+        {'type': 'ListEntry', 'template': 'TX1', 'title': '',
+         'list': {'title': 'Hjælp', 'path': '/liste/hjlp-xjtmq'}},
+    ]}
+    titles = [item['title'] for item in api.get_home('drtv')]
+    assert 'Top text links + Jul (2)' not in titles
+    assert 'Hjælp' not in titles
+    assert 'Daglige forslag' in titles
+    assert 'Nye programmer' in titles

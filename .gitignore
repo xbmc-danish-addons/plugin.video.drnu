@@ -20,6 +20,7 @@ search6.pickle
 requests.cache*
 requests_cleaned
 secrets
+.secrets
 
 # Coverage
 .coverage

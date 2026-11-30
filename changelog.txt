@@ -1,3 +1,39 @@
+[B]Version 7.3.0 - 2026-11-27[/B]
+- Move to DR's new drtv-platform API (api.drtv-platform.dr.dk). DR froze the
+  editorial lists on the old host, so "Nye programmer" and the other front
+  page rows served days-old items; they now match dr.dk/drtv
+- Search now uses /v2/search. DR's search reports nothing without the
+  segments=drtv,optedin parameter, and the term parameter is 'term'
+- Live TV and playback work again for users in the EU: the addon asks DR
+  where the device is ('dk', 'eu' or 'abroad') instead of always sending
+  'dk'. With the wrong location DR returns unsigned URLs that the CDN
+  rejects with 403, which left only TVA Live playable (it is not geo-fenced).
+  DR still blocks DR1/DR2 outside the EU
+- The signed '...Eu' URLs DR returns outside Denmark expire after about a
+  day, so they are fetched fresh instead of from the request cache, which
+  could otherwise serve a URL the CDN already rejects
+- Live TV, the IPTV channels and the programme guide use the new API: the
+  channels are identified by UUID, and the guide's start times come from the
+  schedule's startDate because startTimeInDefaultTimeZone is now empty
+- Playback and the account lists (my list, continue watching) send
+  Authorization instead of X-Authorization, which the new host ignores
+- DRTV Ekstra has been discontinued by DR; the channel and its IPTV include
+  setting are gone
+- A token file written by an older version is discarded instead of crashing
+  the addon on the first start after the upgrade
+- Playback works without a DR login again: the new API has no anonymous token
+  route, so the stream is resolved through DR's legacy host (the route
+  yt-dlp uses) from the numeric id at the end of the item path. If that host
+  is switched off, playback says a login is needed and offers to open the
+  settings, instead of failing silently. Live TV and the account lists still
+  need a login
+- The front page no longer lists the "Top text links" strip or the "Hjælp"
+  row; they are site navigation, not programmes. They are recognised by DR's
+  TX1 template, so a renamed strip is still skipped
+- The first start after upgrading from an older version deletes the old API's
+  cached responses and token file, which otherwise made the new API calls
+  fail until they were removed by hand
+
 [B]Version 7.2.0 - 2026-10-24[/B]
 - New setting "Show duration in titles" (default off): playable items get
   their duration appended as [H:MM] to the title
