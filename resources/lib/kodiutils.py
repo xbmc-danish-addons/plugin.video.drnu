@@ -300,19 +300,14 @@ def clear_window_property(key, window_id=10000):
     Window(window_id).clearProperty(key)
 
 
-def show_ok_dialog(title, message, autoclose=False):
+def show_ok_dialog(title, message):
     """Show an OK dialog
 
     Args:
         title: Dialog title
         message: Dialog message
-        autoclose: If True, dialog auto-closes after a timeout
     """
-    dialog = xbmcgui.Dialog()
-    if autoclose:
-        dialog.ok(title, message, '', '')
-    else:
-        dialog.ok(title, message)
+    xbmcgui.Dialog().ok(title, message)
 
 
 def show_yesno_dialog(title, message, yeslabel=None, nolabel=None, autoclose=False):

@@ -1,5 +1,9 @@
-"""Unit tests for the service.py entry point loop and its playback guard."""
-import service as service_module
+"""Unit tests for the service loop and its playback guard.
+
+The logic lives in resources/lib/service.py; the service.py entry point only
+calls main().
+"""
+from resources.lib import service as service_module
 
 
 class FakeMonitor:
@@ -188,3 +192,37 @@ def test_run_wires_monitor_shutdown_into_recache(monkeypatch):
                                          service_module.recache_once('x', monitor.abortRequested)), 0)
     # the crawl's check reflects the monitor state, so it aborts on exit
     assert seen['shutdown_check']() is True
+
+
+def test_log_defaults_to_debug(monkeypatch):
+    """Routine service messages must not write to every user's log; the Kodi
+    repo asks add-ons to log at LOGDEBUG and leave INFO for the user."""
+    seen = []
+    monkeypatch.setattr(service_module.xbmc, 'log', lambda msg, level: seen.append(level))
+    service_module._log('routine')
+    assert seen == [service_module.xbmc.LOGDEBUG]
+
+
+def test_log_keeps_an_explicit_level(monkeypatch):
+    seen = []
+    monkeypatch.setattr(service_module.xbmc, 'log', lambda msg, level: seen.append(level))
+    service_module._log('bad', service_module.xbmc.LOGERROR)
+    assert seen == [service_module.xbmc.LOGERROR]
+
+
+def test_entrypoint_is_a_thin_shim():
+    """service.py is the Kodi entry point; the repo's checker warns when one
+    carries the logic itself, so it must only import and call main()."""
+    import ast
+    from pathlib import Path
+
+    source = Path(__file__).parent.parent / 'service.py'
+    tree = ast.parse(source.read_text())
+    body = [node for node in tree.body
+            if not (isinstance(node, ast.ImportFrom) and node.module == '__future__')]
+    # a docstring, the import, and the __main__ guard
+    assert len(body) == 3, [type(node).__name__ for node in body]
+    assert isinstance(body[0], ast.Expr)
+    assert isinstance(body[1], ast.ImportFrom)
+    assert body[1].module == 'resources.lib.service'
+    assert isinstance(body[2], ast.If)

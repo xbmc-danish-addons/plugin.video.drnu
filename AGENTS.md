@@ -13,9 +13,10 @@ program. License: GPL-2.0-only — keep headers on existing files.
 
 ```
 default.py                 entry point, calls DrDkTvAddon.route()
-service.py                 background service: periodic request-cache cleanup (expire + VACUUM)
+service.py                 service entry point, calls resources/lib/service.main()
 addon.xml                  addon metadata, version, dependencies
 resources/lib/addon.py     routing + GUI construction (DrDkTvAddon)
+resources/lib/service.py   background service: periodic request-cache cleanup (expire + VACUUM)
 resources/lib/tvapi.py     DR API client: auth, caching, listings, streams
 resources/lib/tvgui.py     AreaSelectorDialog (xbmcgui.WindowDialog)
 resources/lib/cronjob.py   removal of the deprecated service.cronxbmc job

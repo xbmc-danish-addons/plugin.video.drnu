@@ -8,7 +8,7 @@ import urllib.parse as urlparse
 
 
 from resources.lib import addon
-from resources.lib.kodiutils import get_addon
+from resources.lib.kodiutils import get_addon, tr
 
 plugin_url = 'plugin://plugin.video.drnu/'
 
@@ -153,7 +153,8 @@ def test_search(handle):
     res = [iteminfo(item) for item in get_items(handle).values()]
     assert res, 'search added no category items'
     first = res[0]['label']
-    assert first.startswith('Series (') and first.endswith(' found)'), first
+    # the count is followed by tr(30913) ('found'); the stub returns the id
+    assert first.startswith('Series (') and first.endswith(f' {tr(30913)})'), first
 
     handle.route(res[0]['url'])
     listed = [iteminfo(item) for item in get_items(handle).values()]

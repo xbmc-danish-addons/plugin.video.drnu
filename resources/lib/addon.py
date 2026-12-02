@@ -284,10 +284,9 @@ class DrDkTvAddon:
                          'fanart': channel['images']['logo']})
             item.addContextMenuItems(self.menuItems, False)
             url = self.api.get_channel_url(channel, bool_setting('enable.livetv_subtitles'))
-            item.setInfo('video', {
-                'title': channel['title'],
-                'plot': channel['schedule_str'],
-            })
+            video_info = item.getVideoInfoTag()
+            video_info.setTitle(channel['title'])
+            video_info.setPlot(channel['schedule_str'])
             item.setProperty('IsPlayable', 'true')
             items.append((url, item, False))
 
@@ -315,8 +314,8 @@ class DrDkTvAddon:
                     'tv']:
                 if search_results[key]['size'] > 0:
                     url = self._plugin_url + f"?searchresult={key}"
-                    directoryItems.append((url, xbmcgui.ListItem(
-                        f'{key.capitalize()} ({search_results[key]["size"]} found)', offscreen=True), True,))
+                    label = f'{key.capitalize()} ({search_results[key]["size"]} {tr(30913)})'
+                    directoryItems.append((url, xbmcgui.ListItem(label, offscreen=True), True,))
 
             if directoryItems:
                 with self.search_path.open('wb') as fh:
@@ -634,7 +633,7 @@ class DrDkTvAddon:
 
     def _route_recache(self, params):
         progress = xbmcgui.DialogProgress()
-        progress.create('video.drnu')
+        progress.create(get_addon_info('name'), tr(30524))
         progress.update(0)
         self.api.recache_items(clear_expired=True, progress=progress)
         progress.update(100)

@@ -199,6 +199,9 @@ class VideoInfoTag:  # pylint: disable=useless-object-inheritance
     def getTitle(self):
         return self.title
 
+    def getPlot(self):
+        return self.plot
+
     def setPlot(self, s):
         assert isinstance(s, str)
         self.plot = s

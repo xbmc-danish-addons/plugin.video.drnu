@@ -341,3 +341,7 @@ msgstr ""
 msgctxt "#30912"
 msgid "login påkrævet"
 msgstr ""
+
+msgctxt "#30913"
+msgid "fundet"
+msgstr ""
