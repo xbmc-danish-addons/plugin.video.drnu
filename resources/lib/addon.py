@@ -284,10 +284,9 @@ class DrDkTvAddon:
                          'fanart': channel['images']['logo']})
             item.addContextMenuItems(self.menuItems, False)
             url = self.api.get_channel_url(channel, bool_setting('enable.livetv_subtitles'))
-            item.setInfo('video', {
-                'title': channel['title'],
-                'plot': channel['schedule_str'],
-            })
+            video_info = item.getVideoInfoTag()
+            video_info.setTitle(channel['title'])
+            video_info.setPlot(channel['schedule_str'])
             item.setProperty('IsPlayable', 'true')
             items.append((url, item, False))
 
@@ -315,8 +314,8 @@ class DrDkTvAddon:
                     'tv']:
                 if search_results[key]['size'] > 0:
                     url = self._plugin_url + f"?searchresult={key}"
-                    directoryItems.append((url, xbmcgui.ListItem(
-                        f'{key.capitalize()} ({search_results[key]["size"]} found)', offscreen=True), True,))
+                    label = f'{key.capitalize()} ({search_results[key]["size"]} {tr(30913)})'
+                    directoryItems.append((url, xbmcgui.ListItem(label, offscreen=True), True,))
 
             if directoryItems:
                 with self.search_path.open('wb') as fh:
@@ -478,7 +477,7 @@ class DrDkTvAddon:
                 self.refresh_ui('?area=drtv')
 
     def displayError(self, message='n/a'):
-        heading = 'API error'
+        heading = tr(30914)
         xbmcgui.Dialog().ok(heading, '\n'.join([tr(30900), tr(30901), message]))
 
     def displayStartupError(self, ex):
@@ -490,7 +489,7 @@ class DrDkTvAddon:
         error dialog applies. Either way the user gets a dialog instead of the
         raw traceback Kodi used to show (issue 132).
         """
-        log(['startup exception', str(ex)], level=1)
+        log(['startup exception', str(ex)], level=xbmc.LOGERROR)
         if get_setting('drtv_username'):
             xbmcgui.Dialog().ok(tr(30306), '\n\n'.join([tr(30307), str(ex)]))
         else:
@@ -504,13 +503,13 @@ class DrDkTvAddon:
         shortcut into the settings instead of the generic API-error dialog,
         which left the user with no idea that a login was the missing piece.
         """
-        log(['login required', message], level=1)
+        log(['login required', message], level=xbmc.LOGWARNING)
         if xbmcgui.Dialog().yesno(tr(30912), message or tr(30909),
                                   yeslabel=tr(30910), nolabel=tr(30911)):
             get_addon().openSettings()
 
     def displayIOError(self, message='n/a'):
-        heading = 'I/O error'
+        heading = tr(30915)
         xbmcgui.Dialog().ok(heading, '\n'.join([tr(30902), tr(30903), message]))
 
     def route(self, query):
@@ -549,21 +548,21 @@ class DrDkTvAddon:
             # have; offer the settings shortcut rather than the generic
             # API-error dialog. Must precede the ApiException clause, which it
             # subclasses
-            log(['login required', query], level=1)
+            log(['login required', query], level=xbmc.LOGWARNING)
             self.displayLoginRequired(str(ex))
 
         except tvapi.ApiException as ex:
-            log(['API exception', query, str(ex)[:500]], level=1)
+            log(['API exception', query, str(ex)[:500]], level=xbmc.LOGERROR)
             self.displayError(str(ex))
 
         except OSError as ex:
-            log(['IO exception', query], level=1)
+            log(['IO exception', query], level=xbmc.LOGERROR)
             self.displayIOError(str(ex))
 
         except Exception as ex:
-            log(['Exception', query], level=1)
+            log(['Exception', query], level=xbmc.LOGERROR)
             stack = traceback.format_exc()
-            heading = 'drnu addon crash'
+            heading = tr(30916)
             xbmcgui.Dialog().ok(heading, '\n'.join([tr(30906), tr(30907), str(stack)]))
             raise ex
 
@@ -634,7 +633,7 @@ class DrDkTvAddon:
 
     def _route_recache(self, params):
         progress = xbmcgui.DialogProgress()
-        progress.create('video.drnu')
+        progress.create(get_addon_info('name'), tr(30524))
         progress.update(0)
         self.api.recache_items(clear_expired=True, progress=progress)
         progress.update(100)

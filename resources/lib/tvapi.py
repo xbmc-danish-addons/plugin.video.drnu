@@ -39,6 +39,7 @@ from urllib.parse import parse_qsl, urlencode, urlparse
 
 import requests
 import requests_cache
+import xbmc
 from dateutil import parser
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
@@ -540,7 +541,7 @@ class Api:
     def _log_recache_error(self, what: str, exc: Exception) -> None:
         """Log a recache failure and let the crawl carry on with the next item."""
         if self.log is not None:
-            self.log(f'recache: skipped {what}: {exc}')
+            self.log(f'recache: skipped {what}: {exc}', xbmc.LOGWARNING)
 
     def get_children_front_items(self, channel: str, progress: Any = None) -> list[dict]:
         return self.get_front_items(A_AA[channel], progress=progress)
@@ -632,7 +633,7 @@ class Api:
             headers = {'Authorization': f'Bearer {token}'}
             return self._fetch_stream(f'{LEGACY_URL}/account/items/{match.group(1)}/videos', data, headers)
         except (ApiException, requests.RequestException, KeyError, ValueError, IndexError) as ex:
-            self.log(['anonymous playback failed', path, str(ex)[:300]])
+            self.log(['anonymous playback failed', path, str(ex)[:300]], xbmc.LOGWARNING)
             raise LoginRequired(self.tr(30909)) from ex
 
     def _legacy_anonymous_token(self) -> str:

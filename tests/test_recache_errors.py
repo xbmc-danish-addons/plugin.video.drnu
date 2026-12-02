@@ -3,6 +3,8 @@
 Both guard the background re-cache service: a stalled login used to block the
 crawl indefinitely, and a single failing item used to abort the whole crawl.
 """
+import xbmc
+
 from resources.lib import drauth, tvapi
 from resources.lib.constants import GET_TIMEOUT
 
@@ -89,7 +91,13 @@ def _make_api():
     api.cachePath = None
     api.tr = lambda id: f'tr{id}'
     api.log_lines = []
-    api.log = api.log_lines.append
+    api.log_levels = []
+
+    def log(msg, level=xbmc.LOGDEBUG):
+        api.log_lines.append(msg)
+        api.log_levels.append(level)
+
+    api.log = log
     api.fetch_full_plot = False
     return api
 
@@ -131,6 +139,8 @@ def test_recache_items_skips_failing_item_and_continues():
     assert len(api.log_lines) == 2
     assert 'Broken' in api.log_lines[0]
     assert 'minisjang' in api.log_lines[1]
+    # a skipped item is a failure: it must reach a default Kodi log
+    assert api.log_levels == [xbmc.LOGWARNING, xbmc.LOGWARNING]
 
 
 def test_recache_items_still_aborts_on_progress_cancel():

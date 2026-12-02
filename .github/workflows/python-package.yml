@@ -38,6 +38,37 @@ jobs:
     - name: Test with kodi-addon-checker
       run: kodi-addon-checker --branch=omega --allow-folder-id-mismatch
 
+    # kdk is the linter behind the kodi-review bot on xbmc/repo-plugins pull
+    # requests, and a superset of kodi-addon-checker above. It needs Python
+    # 3.10+, so it gets its own venv rather than the 3.8 one.
+    #
+    # It validates an add-on directory, not a repo, so the add-on is staged
+    # from git archive and the development-only files dropped: run against the
+    # checkout, and .github/, tests/ and pyproject.toml count as add-on files
+    # and fail the add-on structure rules.
+    #
+    # --index makes it compare the version against the published omega index,
+    # which catches submitting a version that the repo already carries.
+    - name: Validate against the Kodi repo's add-on rules
+      run: |
+        uv venv --python 3.12 "$RUNNER_TEMP/kdk-venv"
+        VIRTUAL_ENV="$RUNNER_TEMP/kdk-venv" uv pip install kdk
+
+        mkdir -p "$RUNNER_TEMP/kodi-index"
+        curl -fsSL https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
+          -o "$RUNNER_TEMP/kodi-index/omega.xml.gz"
+
+        STAGE="$(mktemp -d)/plugin.video.drnu"
+        mkdir -p "$STAGE"
+        git archive HEAD | tar -x -C "$STAGE"
+        rm -rf "$STAGE"/{tests,.github,.gitignore,pyproject.toml}
+
+        "$RUNNER_TEMP/kdk-venv/bin/kdk" addon validate \
+          --release omega \
+          --index "$RUNNER_TEMP/kodi-index" \
+          --github \
+          "$STAGE"
+
     - name: Unit tests with coverage
       run: pytest tests --disable-warnings --cov --cov-report=term --cov-report=json:coverage.json
 

@@ -33,6 +33,10 @@
 - The first start after upgrading from an older version deletes the old API's
   cached responses and token file, which otherwise made the new API calls
   fail until they were removed by hand
+- Live TV channels are tagged through InfoTagVideo instead of the deprecated
+  ListItem.setInfo(), which logged a warning on every channel
+- The search result count and the re-cache dialog heading are translated
+  instead of hardcoded
 
 [B]Version 7.2.0 - 2026-10-24[/B]
 - New setting "Show duration in titles" (default off): playable items get

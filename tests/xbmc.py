@@ -12,15 +12,16 @@ import weakref
 
 from xbmcextra import ADDON_ID, global_settings, import_language
 
-LOGLEVELS = ['Debug', 'Info', 'Notice', 'Warning', 'Error', 'Severe', 'Fatal', 'None']
+LOGLEVELS = ['Debug', 'Info', 'Warning', 'Error', 'Fatal', 'None']
+# Kodi 19+ values (xbmc/commons/ilog.h). LOGNOTICE/LOGSEVERE were removed in
+# v19, which renumbered the levels above them; the old stub carried the
+# pre-v19 numbers, which made a wrong LOGWARNING look right in tests.
 LOGDEBUG = 0
 LOGINFO = 1
-LOGNOTICE = 2
-LOGWARNING = 3
-LOGERROR = 4
-LOGSEVERE = 5
-LOGFATAL = 6
-LOGNONE = 7
+LOGWARNING = 2
+LOGERROR = 3
+LOGFATAL = 4
+LOGNONE = 5
 
 INFO_LABELS = {
     'Container.FolderPath': 'plugin://' + ADDON_ID + '/',
@@ -199,6 +200,9 @@ class VideoInfoTag:  # pylint: disable=useless-object-inheritance
     def getTitle(self):
         return self.title
 
+    def getPlot(self):
+        return self.plot
+
     def setPlot(self, s):
         assert isinstance(s, str)
         self.plot = s
@@ -333,13 +337,15 @@ def log(msg, level=0):
     color1 = '\033[32;1m'
     color2 = '\033[32;0m'
     name = LOGLEVELS[level]
-    if level in (4, 5, 6, 7):
+    if level >= LOGFATAL:
         color1 = '\033[31;1m'
-        if level in (6, 7):
+        if level == LOGFATAL:
             raise Exception(msg)
-    elif level in (2, 3):
+    elif level >= LOGWARNING:
+        color1 = '\033[31;1m'
+    elif level == LOGINFO:
         color1 = '\033[33;1m'
-    elif level == 0:
+    elif level == LOGDEBUG:
         color2 = '\033[30;1m'
     print(f'{color1}{name}: {color2}{str(msg)}\033[39;0m')
 

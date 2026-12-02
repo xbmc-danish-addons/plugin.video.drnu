@@ -1,6 +1,8 @@
-"""Unit tests for resources/lib/recachescheduler.py (no Kodi needed)."""
+"""Unit tests for resources/lib/recachescheduler.py."""
 from datetime import datetime, time, timedelta
 from typing import Dict, List, Optional
+
+import xbmc
 
 from resources.lib import recachescheduler
 from resources.lib.recachescheduler import (IdleAbortProgress, RecacheState,
@@ -9,6 +11,13 @@ from resources.lib.recachescheduler import (IdleAbortProgress, RecacheState,
 
 NOW = datetime(2026, 10, 3, 3, 5)
 AT = time(3, 0)
+
+
+def _collect(lines: List[str]):
+    """Logger that records messages and ignores the level."""
+    def log_func(msg, level=xbmc.LOGDEBUG):
+        lines.append(msg)
+    return log_func
 
 
 def test_state_roundtrip(tmp_path):
@@ -298,7 +307,7 @@ def test_pass_logs_lifecycle_lines(tmp_path):
     api = FakeApi()
     lines: List[str] = []
     result = recache_pass(_settings(), lambda: api, tmp_path, NOW, lambda: True,
-                          FakeDialog, log_func=lines.append)
+                          FakeDialog, log_func=_collect(lines))
     assert result is True
     assert any('starting re-cache job' in line for line in lines)
 
@@ -314,9 +323,25 @@ def test_pass_logs_abort_reason(tmp_path):
     RecacheState(tmp_path).save(last)
     lines: List[str] = []
     result = recache_pass(_settings(), lambda: AbortingApi(), tmp_path, NOW,
-                          lambda: True, FakeDialog, log_func=lines.append)
+                          lambda: True, FakeDialog, log_func=_collect(lines))
     assert result is False
     assert any('did not finish: user became active' in line for line in lines)
+
+
+def test_pass_logs_abort_reason_as_a_warning(tmp_path):
+    """An unfinished crawl is a failure, so it must survive a default log."""
+    class AbortingApi(FakeApi):
+        def recache_items(self, progress=None, clear_expired=False):
+            progress.idle_check = lambda: False
+            progress.iscanceled()
+
+    last = datetime(2026, 10, 2, 12, 0)
+    RecacheState(tmp_path).save(last)
+    seen = []
+    recache_pass(_settings(), lambda: AbortingApi(), tmp_path, NOW, lambda: True,
+                 FakeDialog, log_func=lambda msg, level=xbmc.LOGDEBUG: seen.append((msg, level)))
+    # the routine start line stays at debug; the abort is a warning
+    assert [level for msg, level in seen if 'did not finish' in msg] == [xbmc.LOGWARNING]
 
 
 def test_pass_closes_dialog_on_success(tmp_path):

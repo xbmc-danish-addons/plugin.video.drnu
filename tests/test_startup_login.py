@@ -20,9 +20,15 @@ class DialogRecorder:
 
     def __init__(self):
         self.calls = []
+        self.yesno_calls = []
+        self.yesno_answer = False
 
     def ok(self, heading, message='', *args, **kwargs):
         self.calls.append((heading, message))
+
+    def yesno(self, heading, message='', *args, **kwargs):
+        self.yesno_calls.append((heading, message))
+        return self.yesno_answer
 
 
 @pytest.fixture
@@ -83,7 +89,7 @@ def test_route_reports_startup_error_with_the_api_dialog_when_anonymous(monkeypa
 
     assert len(dialogs.calls) == 1
     heading, message = dialogs.calls[0]
-    assert heading == 'API error'
+    assert heading == '30914'
     assert 'HTTP 502' in message
     assert end_of_directory == [False]
 
@@ -169,3 +175,36 @@ def test_unconfigured_api_reports_login_on_both_token_accessors(monkeypatch):
         api.profile_token()
     with pytest.raises(tvapi.ApiException, match=r'tr\(30909\)'):
         api.user_token()
+
+
+def test_route_error_paths_log_at_a_level_that_shows(monkeypatch, dialogs, end_of_directory):
+    """A failure the user sees as a dialog must not be logged at LOGINFO.
+
+    kodiutils.log() is gated behind the log.debug setting, but when it does
+    write, the level decides how the line reads in the log: a crash or an API
+    failure is an error, a missing login is a warning.
+    """
+    import xbmc
+
+    seen = []
+    monkeypatch.setattr(addon, 'log', lambda obj, level=xbmc.LOGDEBUG: seen.append(level))
+
+    handle = _addon_with_failing_login(monkeypatch, message='boom')
+    monkeypatch.delitem(get_addon().settings, 'drtv_username', raising=False)
+    handle.route('?area=drtv')
+
+    assert seen == [xbmc.LOGERROR]
+
+
+def test_missing_login_is_a_warning_not_an_error(monkeypatch, dialogs):
+    """An unconfigured addon is a user-fixable condition, not a crash, so the
+    login-required line is a warning."""
+    import xbmc
+
+    seen = []
+    monkeypatch.setattr(addon, 'log', lambda obj, level=xbmc.LOGDEBUG: seen.append(level))
+    handle = _addon_with_failing_login(monkeypatch)
+
+    handle.displayLoginRequired('need a login')
+
+    assert seen == [xbmc.LOGWARNING]

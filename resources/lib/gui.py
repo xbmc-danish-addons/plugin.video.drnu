@@ -28,6 +28,7 @@ from __future__ import annotations
 
 from typing import Any, Optional
 
+import xbmc
 import xbmcgui
 
 from resources.lib.kodiutils import bool_setting, log, resources_path, tr
@@ -146,7 +147,7 @@ def kodi_item(plugin_url: str, api: Any, menu_items: list[tuple[str, str]], fana
         icon_file = str(resources_path() / f'icons/{area}.png')
         listItem.setArt({'fanart': fanart_image, 'icon': icon_file})
 
-    log(f'{title} -- {item["id"]} | {item["type"]} | {item.get("path")}', level=1)
+    log(f'{title} -- {item["id"]} | {item["type"]} | {item.get("path")}', level=xbmc.LOGINFO)
     if item.get('in_mylist', False):
         runScript = f"RunPlugin(plugin://plugin.video.drnu/?delfavorite={item['id']})"
         menuItems.append((tr(30010), runScript))
