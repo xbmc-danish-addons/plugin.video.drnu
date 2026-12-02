@@ -477,7 +477,7 @@ class DrDkTvAddon:
                 self.refresh_ui('?area=drtv')
 
     def displayError(self, message='n/a'):
-        heading = 'API error'
+        heading = tr(30914)
         xbmcgui.Dialog().ok(heading, '\n'.join([tr(30900), tr(30901), message]))
 
     def displayStartupError(self, ex):
@@ -509,7 +509,7 @@ class DrDkTvAddon:
             get_addon().openSettings()
 
     def displayIOError(self, message='n/a'):
-        heading = 'I/O error'
+        heading = tr(30915)
         xbmcgui.Dialog().ok(heading, '\n'.join([tr(30902), tr(30903), message]))
 
     def route(self, query):
@@ -562,7 +562,7 @@ class DrDkTvAddon:
         except Exception as ex:
             log(['Exception', query], level=xbmc.LOGERROR)
             stack = traceback.format_exc()
-            heading = 'drnu addon crash'
+            heading = tr(30916)
             xbmcgui.Dialog().ok(heading, '\n'.join([tr(30906), tr(30907), str(stack)]))
             raise ex
 

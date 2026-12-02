@@ -348,3 +348,15 @@ msgstr ""
 msgctxt "#30913"
 msgid "found"
 msgstr ""
+
+msgctxt "#30914"
+msgid "API error"
+msgstr ""
+
+msgctxt "#30915"
+msgid "I/O error"
+msgstr ""
+
+msgctxt "#30916"
+msgid "drnu addon crash"
+msgstr ""

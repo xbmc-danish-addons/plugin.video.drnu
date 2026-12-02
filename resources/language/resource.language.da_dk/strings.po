@@ -345,3 +345,15 @@ msgstr ""
 msgctxt "#30913"
 msgid "fundet"
 msgstr ""
+
+msgctxt "#30914"
+msgid "API-fejl"
+msgstr ""
+
+msgctxt "#30915"
+msgid "I/O-fejl"
+msgstr ""
+
+msgctxt "#30916"
+msgid "drnu addon nedbrud"
+msgstr ""

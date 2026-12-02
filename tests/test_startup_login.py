@@ -89,7 +89,7 @@ def test_route_reports_startup_error_with_the_api_dialog_when_anonymous(monkeypa
 
     assert len(dialogs.calls) == 1
     heading, message = dialogs.calls[0]
-    assert heading == 'API error'
+    assert heading == '30914'
     assert 'HTTP 502' in message
     assert end_of_directory == [False]
 
