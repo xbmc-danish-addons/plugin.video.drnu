@@ -44,6 +44,8 @@ from typing import Callable, Optional
 
 import requests_cache
 
+from resources.lib.constants import LOGWARNING
+
 MARKER_FILE = 'requests_cleaned'
 VACUUM_MARKER_FILE = 'cache_vacuumed'
 CACHE_PREFIX = 'requests.cache'
@@ -83,7 +85,7 @@ def vacuum_db(db: Path, log_func: Optional[Callable] = None) -> bool:
         return True
     except sqlite3.Error as e:
         if log_func:
-            log_func(f'drnu service: VACUUM failed on {db}: {e}')
+            log_func(f'drnu service: VACUUM failed on {db}: {e}', LOGWARNING)
         return False
 
 
@@ -112,7 +114,7 @@ def cleanup_cache(cache_path: Path, expire_hours: int, log_func: Optional[Callab
             gc.collect()
     except Exception as e:
         if log_func:
-            log_func(f'drnu service: cache cleanup failed: {e}')
+            log_func(f'drnu service: cache cleanup failed: {e}', LOGWARNING)
         return False
 
     if not vacuum_db(db, log_func):

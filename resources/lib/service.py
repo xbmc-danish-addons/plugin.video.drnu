@@ -58,10 +58,11 @@ def idle_and_not_playing() -> bool:
 def _log(msg: str, level: int = xbmc.LOGDEBUG) -> None:
     """Log straight to Kodi, bypassing kodiutils.log's log.debug gate.
 
-    Routine service messages go out at LOGDEBUG so a default Kodi log stays
-    quiet; warnings and errors are passed an explicit level and always reach
-    the log. Routing through kodiutils.log instead would hide even the
-    failures unless the user enabled the addon's debug toggle.
+    Routine service messages go out at LOGDEBUG, which Kodi's own docs ask
+    add-ons to keep as the default; every failure path passes an explicit
+    LOGWARNING or LOGERROR so it still reaches a default Kodi log. Routing
+    through kodiutils.log instead would hide even the failures unless the
+    user enabled the addon's debug toggle.
     """
     xbmc.log(msg, level)
 

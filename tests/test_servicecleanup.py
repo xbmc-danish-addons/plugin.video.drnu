@@ -112,8 +112,13 @@ def test_cleanup_failure_returns_false_and_keeps_marker(tmp_path, monkeypatch):
         raise sqlite3.OperationalError('database is locked')
 
     monkeypatch.setattr('requests_cache.backends.sqlite.DbCache.remove_old_entries', boom)
-    assert servicecleanup.cleanup_cache(tmp_path, expire_hours=24, log_func=lambda m: None) is False
+    levels = []
+    assert servicecleanup.cleanup_cache(
+        tmp_path, expire_hours=24, log_func=lambda m, level=0: levels.append(level)) is False
     assert marker.read_text() == 'x'
+    # a failed cleanup is a failure, not routine chatter: it must be visible
+    # in a default Kodi log
+    assert levels == [servicecleanup.LOGWARNING]
 
 
 def test_vacuum_missing_file(tmp_path):
