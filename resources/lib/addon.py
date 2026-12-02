@@ -489,7 +489,7 @@ class DrDkTvAddon:
         error dialog applies. Either way the user gets a dialog instead of the
         raw traceback Kodi used to show (issue 132).
         """
-        log(['startup exception', str(ex)], level=xbmc.LOGINFO)
+        log(['startup exception', str(ex)], level=xbmc.LOGERROR)
         if get_setting('drtv_username'):
             xbmcgui.Dialog().ok(tr(30306), '\n\n'.join([tr(30307), str(ex)]))
         else:
@@ -503,7 +503,7 @@ class DrDkTvAddon:
         shortcut into the settings instead of the generic API-error dialog,
         which left the user with no idea that a login was the missing piece.
         """
-        log(['login required', message], level=xbmc.LOGINFO)
+        log(['login required', message], level=xbmc.LOGWARNING)
         if xbmcgui.Dialog().yesno(tr(30912), message or tr(30909),
                                   yeslabel=tr(30910), nolabel=tr(30911)):
             get_addon().openSettings()
@@ -548,19 +548,19 @@ class DrDkTvAddon:
             # have; offer the settings shortcut rather than the generic
             # API-error dialog. Must precede the ApiException clause, which it
             # subclasses
-            log(['login required', query], level=xbmc.LOGINFO)
+            log(['login required', query], level=xbmc.LOGWARNING)
             self.displayLoginRequired(str(ex))
 
         except tvapi.ApiException as ex:
-            log(['API exception', query, str(ex)[:500]], level=xbmc.LOGINFO)
+            log(['API exception', query, str(ex)[:500]], level=xbmc.LOGERROR)
             self.displayError(str(ex))
 
         except OSError as ex:
-            log(['IO exception', query], level=xbmc.LOGINFO)
+            log(['IO exception', query], level=xbmc.LOGERROR)
             self.displayIOError(str(ex))
 
         except Exception as ex:
-            log(['Exception', query], level=xbmc.LOGINFO)
+            log(['Exception', query], level=xbmc.LOGERROR)
             stack = traceback.format_exc()
             heading = 'drnu addon crash'
             xbmcgui.Dialog().ok(heading, '\n'.join([tr(30906), tr(30907), str(stack)]))
