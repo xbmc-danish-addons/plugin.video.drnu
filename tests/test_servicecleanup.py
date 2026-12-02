@@ -1,4 +1,4 @@
-"""Unit tests for resources/lib/servicecleanup.py (no Kodi needed)."""
+"""Unit tests for resources/lib/servicecleanup.py."""
 import os
 import sqlite3
 import time
@@ -8,6 +8,7 @@ from typing import Dict
 import pytest
 import requests.models
 import requests_cache
+import xbmc
 
 from resources.lib import servicecleanup
 
@@ -118,7 +119,7 @@ def test_cleanup_failure_returns_false_and_keeps_marker(tmp_path, monkeypatch):
     assert marker.read_text() == 'x'
     # a failed cleanup is a failure, not routine chatter: it must be visible
     # in a default Kodi log
-    assert levels == [servicecleanup.LOGWARNING]
+    assert levels == [xbmc.LOGWARNING]
 
 
 def test_vacuum_missing_file(tmp_path):

@@ -35,7 +35,7 @@ from datetime import datetime, time, timedelta
 from pathlib import Path
 from typing import Any, Callable, Optional
 
-from resources.lib.constants import LOGDEBUG, LOGWARNING
+import xbmc
 
 STATE_FILE = 'recache.state'
 DEFAULT_MAX_SECONDS = 30 * 60
@@ -163,7 +163,7 @@ class IdleAbortProgress:
         return True
 
 
-def _log(log_func: Optional[Callable[[str], None]], msg: str, level: int = LOGDEBUG) -> None:
+def _log(log_func: Optional[Callable[[str], None]], msg: str, level: int = xbmc.LOGDEBUG) -> None:
     """Report a service message; the level decides whether a default log shows it."""
     if log_func:
         log_func(msg, level)
@@ -203,7 +203,7 @@ def recache_pass(get_setting: Callable[[str], str], api_factory: Callable[[], An
     at = parse_time_setting(get_setting('recache.time'))
     if at is None:
         _log(log_func, f'drnu service: invalid recache.time setting '
-                       f'{get_setting("recache.time")!r}, skipping re-cache', LOGWARNING)
+                       f'{get_setting("recache.time")!r}, skipping re-cache', xbmc.LOGWARNING)
         return False
     state = RecacheState(cache_path)
     slot = recache_due(state, at, now)
@@ -238,7 +238,7 @@ def recache_pass(get_setting: Callable[[str], str], api_factory: Callable[[], An
         api.recache_items(progress=progress, clear_expired=True)
         if progress.was_aborted:
             _log(log_func, f'drnu service: re-cache did not finish: {progress.abort_reason}',
-                 LOGWARNING)
+                 xbmc.LOGWARNING)
             return False
         state.save(slot)
         return True

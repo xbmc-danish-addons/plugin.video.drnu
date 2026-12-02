@@ -48,11 +48,3 @@ A_AA = {
     'drtv': '/kategorier/a-aa',
     'gensyn': '/gensyn/a-aa',
 }
-
-# xbmc log levels, repeated here because the service modules are deliberately
-# free of Kodi imports (settings and the logger are injected). The values are
-# fixed by Kodi's API; the service logger needs them to send routine messages
-# to LOGDEBUG and failures to a level a default log shows.
-LOGDEBUG = 0
-LOGWARNING = 3
-LOGERROR = 4

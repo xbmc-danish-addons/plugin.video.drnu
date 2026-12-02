@@ -21,9 +21,9 @@
 """Background maintenance of the requests-cache sqlite database.
 
 Used by service.py to expire old responses and VACUUM the cache while Kodi
-is running, independent of addon invocations. Deliberately free of Kodi
-imports (settings are injected) so the logic is unit-testable without the
-Kodi stub modules.
+is running, independent of addon invocations. Settings and the logger are
+injected so the logic is unit-testable; the only Kodi dependency is the
+xbmc module for its log levels.
 
 The marker file and cache file names mirror Api.init_sqlite_db() in tvapi:
 the service rewrites 'requests_cleaned' after a cleanup so the addon skips
@@ -43,8 +43,7 @@ from pathlib import Path
 from typing import Callable, Optional
 
 import requests_cache
-
-from resources.lib.constants import LOGWARNING
+import xbmc
 
 MARKER_FILE = 'requests_cleaned'
 VACUUM_MARKER_FILE = 'cache_vacuumed'
@@ -85,7 +84,7 @@ def vacuum_db(db: Path, log_func: Optional[Callable] = None) -> bool:
         return True
     except sqlite3.Error as e:
         if log_func:
-            log_func(f'drnu service: VACUUM failed on {db}: {e}', LOGWARNING)
+            log_func(f'drnu service: VACUUM failed on {db}: {e}', xbmc.LOGWARNING)
         return False
 
 
@@ -114,7 +113,7 @@ def cleanup_cache(cache_path: Path, expire_hours: int, log_func: Optional[Callab
             gc.collect()
     except Exception as e:
         if log_func:
-            log_func(f'drnu service: cache cleanup failed: {e}', LOGWARNING)
+            log_func(f'drnu service: cache cleanup failed: {e}', xbmc.LOGWARNING)
         return False
 
     if not vacuum_db(db, log_func):

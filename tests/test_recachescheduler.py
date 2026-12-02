@@ -1,9 +1,10 @@
-"""Unit tests for resources/lib/recachescheduler.py (no Kodi needed)."""
+"""Unit tests for resources/lib/recachescheduler.py."""
 from datetime import datetime, time, timedelta
 from typing import Dict, List, Optional
 
+import xbmc
+
 from resources.lib import recachescheduler
-from resources.lib.constants import LOGDEBUG, LOGWARNING
 from resources.lib.recachescheduler import (IdleAbortProgress, RecacheState,
                                             due_slot, parse_time_setting,
                                             recache_due, recache_pass)
@@ -14,7 +15,7 @@ AT = time(3, 0)
 
 def _collect(lines: List[str]):
     """Logger that records messages and ignores the level."""
-    def log_func(msg, level=LOGDEBUG):
+    def log_func(msg, level=xbmc.LOGDEBUG):
         lines.append(msg)
     return log_func
 
@@ -338,9 +339,9 @@ def test_pass_logs_abort_reason_as_a_warning(tmp_path):
     RecacheState(tmp_path).save(last)
     seen = []
     recache_pass(_settings(), lambda: AbortingApi(), tmp_path, NOW, lambda: True,
-                 FakeDialog, log_func=lambda msg, level=LOGDEBUG: seen.append((msg, level)))
+                 FakeDialog, log_func=lambda msg, level=xbmc.LOGDEBUG: seen.append((msg, level)))
     # the routine start line stays at debug; the abort is a warning
-    assert [level for msg, level in seen if 'did not finish' in msg] == [LOGWARNING]
+    assert [level for msg, level in seen if 'did not finish' in msg] == [xbmc.LOGWARNING]
 
 
 def test_pass_closes_dialog_on_success(tmp_path):
