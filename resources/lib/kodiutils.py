@@ -105,12 +105,12 @@ def bool_setting(name, default=False):
     return get_setting(name) == 'true'
 
 
-def log(object, level=0):
+def log(object, level=xbmc.LOGDEBUG):
     """Log a message to Kodi debug log if debug logging is enabled
 
     Args:
         object: The object to log (will be converted to string)
-        level: Log level (default: 0 = xbmc.LOGDEBUG)
+        level: Log level (default: xbmc.LOGDEBUG)
     """
     if bool_setting('log.debug'):
         xbmc.log(str(object), level)
@@ -227,10 +227,10 @@ def container_refresh(url=None):
         url: Optional URL to refresh (defaults to current container)
     """
     if url:
-        log(3, f'Execute: Container.Refresh({url})')
+        log(f'Execute: Container.Refresh({url})', xbmc.LOGDEBUG)
         xbmc.executebuiltin(f'Container.Refresh({url})')
     else:
-        log(3, 'Execute: Container.Refresh')
+        log('Execute: Container.Refresh', xbmc.LOGDEBUG)
         xbmc.executebuiltin('Container.Refresh')
 
 
@@ -241,7 +241,7 @@ def container_update(url):
         url: URL to update
     """
     if url:
-        log(3, f'Execute: Container.Update({url})')
+        log(f'Execute: Container.Update({url})', xbmc.LOGDEBUG)
         xbmc.executebuiltin(f'Container.Update({url})')
     else:
         container_refresh()

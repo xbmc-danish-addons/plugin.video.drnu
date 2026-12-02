@@ -34,3 +34,31 @@ def test_version_with_dash_suffix():
 
 def test_version_single_component():
     assert kodiutils.version('20') == [20]
+
+
+def test_container_refresh_logs_the_message_not_the_level(monkeypatch):
+    """log(3, 'Execute: ...') had the arguments reversed, so the number went
+    out as the message. Both the text and the debug level must be right."""
+    import xbmc
+
+    seen = []
+    monkeypatch.setattr(xbmc, 'log', lambda msg, level=0: seen.append((msg, level)))
+    monkeypatch.setattr(kodiutils, 'bool_setting', lambda name: True)
+    monkeypatch.setattr(xbmc, 'executebuiltin', lambda command: None)
+
+    kodiutils.container_refresh('plugin://plugin.video.drnu/?show=1')
+    assert seen == [('Execute: Container.Refresh(plugin://plugin.video.drnu/?show=1)',
+                     xbmc.LOGDEBUG)]
+
+
+def test_container_update_logs_the_message_not_the_level(monkeypatch):
+    import xbmc
+
+    seen = []
+    monkeypatch.setattr(xbmc, 'log', lambda msg, level=0: seen.append((msg, level)))
+    monkeypatch.setattr(kodiutils, 'bool_setting', lambda name: True)
+    monkeypatch.setattr(xbmc, 'executebuiltin', lambda command: None)
+
+    kodiutils.container_update('plugin://plugin.video.drnu/?show=mylist')
+    assert seen == [('Execute: Container.Update(plugin://plugin.video.drnu/?show=mylist)',
+                     xbmc.LOGDEBUG)]
