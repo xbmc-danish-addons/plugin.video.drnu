@@ -56,13 +56,18 @@ jobs:
     #
     # --index makes it compare the version against the published omega index,
     # which catches submitting a version that the repo already carries.
+    #
+    # The index download retries: mirrors.kodi.tv 302s to a mirror (currently
+    # ftp.fau.de), and that mirror rate-limits shared CI egress with a 429
+    # often enough to fail the step on its own.
     - name: Validate against the Kodi repo's add-on rules
       run: |
         uv venv --python 3.12 "$RUNNER_TEMP/kdk-venv"
         uv pip install --python "$RUNNER_TEMP/kdk-venv/bin/python" kdk
 
         mkdir -p "$RUNNER_TEMP/kodi-index"
-        curl -fsSL https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
+        curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors \
+          https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
           -o "$RUNNER_TEMP/kodi-index/omega.xml.gz"
 
         STAGE="$(mktemp -d)/plugin.video.drnu"
