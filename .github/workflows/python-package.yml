@@ -42,6 +42,13 @@ jobs:
     # requests, and a superset of kodi-addon-checker above. It needs Python
     # 3.10+, so it gets its own venv rather than the 3.8 one.
     #
+    # --python must point at that venv's interpreter. The setup-uv step above
+    # exports UV_PYTHON=3.8 job-wide (and activate-environment puts the 3.8
+    # venv in VIRTUAL_ENV), and uv resolves an install against UV_PYTHON in
+    # preference to VIRTUAL_ENV -- so setting VIRTUAL_ENV inline is not
+    # enough and the install fails with "Python version (3.8.20) does not
+    # satisfy Python>=3.10".
+    #
     # It validates an add-on directory, not a repo, so the add-on is staged
     # from git archive and the development-only files dropped: run against the
     # checkout, and .github/, tests/ and pyproject.toml count as add-on files
@@ -52,7 +59,7 @@ jobs:
     - name: Validate against the Kodi repo's add-on rules
       run: |
         uv venv --python 3.12 "$RUNNER_TEMP/kdk-venv"
-        VIRTUAL_ENV="$RUNNER_TEMP/kdk-venv" uv pip install kdk
+        uv pip install --python "$RUNNER_TEMP/kdk-venv/bin/python" kdk
 
         mkdir -p "$RUNNER_TEMP/kodi-index"
         curl -fsSL https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
