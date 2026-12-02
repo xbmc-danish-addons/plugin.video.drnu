@@ -74,6 +74,20 @@ ruff check .
 # addon metadata/xml validation
 kodi-addon-checker --branch=omega --allow-folder-id-mismatch
 
+# the stricter check: kdk, the linter behind the kodi-review bot on
+# xbmc/repo-plugins pull requests. Needs Python 3.10+ and an add-on folder,
+# not a repo, so stage the add-on outside the checkout first.
+uv venv --python 3.12 /tmp/kdk-venv
+VIRTUAL_ENV=/tmp/kdk-venv uv pip install kdk
+mkdir -p /tmp/kodi-index
+curl -fsSL https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
+  -o /tmp/kodi-index/omega.xml.gz
+STAGE="$(mktemp -d)/plugin.video.drnu"; mkdir -p "$STAGE"
+git archive HEAD | tar -x -C "$STAGE"
+rm -rf "$STAGE"/{tests,.github,.gitignore,pyproject.toml}
+/tmp/kdk-venv/bin/kdk addon validate --release omega \
+  --index /tmp/kodi-index --github "$STAGE"
+
 # run a single test
 pytest tests/test_routing.py::test_basemenus --disable-warnings
 ```
@@ -87,6 +101,12 @@ Note: `kodi-addon-checker` scans the whole working tree, so a `.venv` inside
 the checkout makes it fail on the `.so` files in `site-packages` ("marked as
 stand-alone executable"). CI creates the venv outside the checkout for that
 reason; do the same locally (`uv venv --python 3.8 /tmp/drnu-venv`).
+
+Note: `kdk` validates one add-on folder, so running it on the checkout flags
+`.github/`, `tests/` and `pyproject.toml` as unexpected add-on files. That is
+why the command above stages the add-on with `git archive` instead. It reports
+one hint today (a non-empty `<news>` makes `changelog.txt` redundant); hints do
+not fail the step.
 
 ## Style
 
