@@ -355,5 +355,5 @@ msgid "I/O-fejl"
 msgstr ""
 
 msgctxt "#30916"
-msgid "drnu addon nedbrud"
+msgid "drnu addon crash"
 msgstr ""
