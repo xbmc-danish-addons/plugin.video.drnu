@@ -1,3 +1,8 @@
+[B]Version 7.4.0 - 2027-01-01[/B]
+- Search is now a folder: "Ny søgning" on top and below it the last 10 search
+  terms, newest first, so a repeated search is two clicks instead of retyping
+  it on the keyboard. A term can be removed from the list, or the whole list
+  cleared, from its context menu
 [B]Version 7.3.0 - 2026-11-27[/B]
 - Move to DR's new drtv-platform API (api.drtv-platform.dr.dk). DR froze the
   editorial lists on the old host, so "Nye programmer" and the other front

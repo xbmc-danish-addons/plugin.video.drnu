@@ -360,3 +360,16 @@ msgstr ""
 msgctxt "#30916"
 msgid "drnu addon crash"
 msgstr ""
+
+
+msgctxt "#30920"
+msgid "New search"
+msgstr ""
+
+msgctxt "#30921"
+msgid "Remove from list"
+msgstr ""
+
+msgctxt "#30922"
+msgid "Clear search history"
+msgstr ""
