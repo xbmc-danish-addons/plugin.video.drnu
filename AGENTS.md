@@ -25,6 +25,7 @@ resources/lib/iptvmanager.py  IPTV Manager (pvr.iptvsimple) socket interface
 resources/language/*/strings.po  localized strings (tr(id) reads these)
 resources/settings.xml     addon settings
 resources/icons|media/     artwork
+drxml/drxml.py             XMLTV guide writer for TVHeadend (not shipped in the addon; see drxml/README.md)
 tests/                     pytest + Kodi API stub modules
 tests/envs/requirements-test.txt  pip deps for the Python 3.8 test env (uv)
 ```
@@ -84,7 +85,7 @@ curl -fsSL https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
   -o /tmp/kodi-index/omega.xml.gz
 STAGE="$(mktemp -d)/plugin.video.drnu"; mkdir -p "$STAGE"
 git archive HEAD | tar -x -C "$STAGE"
-rm -rf "$STAGE"/{tests,.github,.gitignore,pyproject.toml}
+rm -rf "$STAGE"/{tests,drxml,.github,.gitignore,pyproject.toml}
 /tmp/kdk-venv/bin/kdk addon validate --release omega \
   --index /tmp/kodi-index --github "$STAGE"
 
@@ -103,7 +104,7 @@ stand-alone executable"). CI creates the venv outside the checkout for that
 reason; do the same locally (`uv venv --python 3.8 /tmp/drnu-venv`).
 
 Note: `kdk` validates one add-on folder, so running it on the checkout flags
-`.github/`, `tests/` and `pyproject.toml` as unexpected add-on files. That is
+`.github/`, `tests/`, `drxml/` and `pyproject.toml` as unexpected add-on files. That is
 why the command above stages the add-on with `git archive` instead. It reports
 one hint today (a non-empty `<news>` makes `changelog.txt` redundant); hints do
 not fail the step.

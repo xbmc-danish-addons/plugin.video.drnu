@@ -51,7 +51,7 @@ jobs:
     #
     # It validates an add-on directory, not a repo, so the add-on is staged
     # from git archive and the development-only files dropped: run against the
-    # checkout, and .github/, tests/ and pyproject.toml count as add-on files
+    # checkout, and .github/, tests/, drxml/ and pyproject.toml count as add-on files
     # and fail the add-on structure rules.
     #
     # --index makes it compare the version against the published omega index,
@@ -73,7 +73,7 @@ jobs:
         STAGE="$(mktemp -d)/plugin.video.drnu"
         mkdir -p "$STAGE"
         git archive HEAD | tar -x -C "$STAGE"
-        rm -rf "$STAGE"/{tests,.github,.gitignore,pyproject.toml}
+        rm -rf "$STAGE"/{tests,drxml,.github,.gitignore,pyproject.toml}
 
         "$RUNNER_TEMP/kdk-venv/bin/kdk" addon validate \
           --release omega \
