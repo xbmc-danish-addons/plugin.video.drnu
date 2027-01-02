@@ -85,7 +85,7 @@ curl -fsSL https://mirrors.kodi.tv/addons/omega/addons.xml.gz \
   -o /tmp/kodi-index/omega.xml.gz
 STAGE="$(mktemp -d)/plugin.video.drnu"; mkdir -p "$STAGE"
 git archive HEAD | tar -x -C "$STAGE"
-rm -rf "$STAGE"/{tests,drxml,.github,.gitignore,pyproject.toml}
+rm -rf "$STAGE"/{AGENTS.md,tests,drxml,.github,.gitignore,pyproject.toml}
 /tmp/kdk-venv/bin/kdk addon validate --release omega \
   --index /tmp/kodi-index --github "$STAGE"
 
@@ -104,10 +104,14 @@ stand-alone executable"). CI creates the venv outside the checkout for that
 reason; do the same locally (`uv venv --python 3.8 /tmp/drnu-venv`).
 
 Note: `kdk` validates one add-on folder, so running it on the checkout flags
-`.github/`, `tests/`, `drxml/` and `pyproject.toml` as unexpected add-on files. That is
-why the command above stages the add-on with `git archive` instead. It reports
-one hint today (a non-empty `<news>` makes `changelog.txt` redundant); hints do
-not fail the step.
+`.github/`, `tests/`, `drxml/`, `AGENTS.md` and `pyproject.toml` as unexpected
+add-on files. That is why the command above stages the add-on with `git archive`
+instead. It reports one hint today (a non-empty `<news>` makes `changelog.txt`
+redundant); hints do not fail the step.
+
+Note: with `--index`, kdk also errors when the addon.xml version is not above
+the version the omega repo already carries, so every pull request needs the
+next release's version even when it ships nothing user-visible.
 
 ## Style
 
