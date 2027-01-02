@@ -12,6 +12,9 @@ python3 drxml/drxml.py /path/to/guide.xml
 python3 drxml/drxml.py /tmp/guide.xml -H 6
 ```
 
+Run it with `python3`; it is not committed as an executable file, and cron has
+no way to guess the interpreter.
+
 It needs `requests`, `requests-cache` and `python-dateutil`; the Kodi API is
 not used, so any Python 3.8+ interpreter works (the addon's own 3.8 floor).
 
@@ -21,7 +24,7 @@ The guide is read by the IPTV/xmltv grabber, so the script is called from cron
 and TVHeadend's grabber cron picks the file up:
 
 ```cron
-45 * * * * /path/to/repo/drxml/drxml.py /path/to/tvheadend/config/guide.xml
+45 * * * * python3 /path/to/repo/drxml/drxml.py /path/to/tvheadend/config/guide.xml
 ```
 
 TVHeadend matches an XMLTV channel to a service by `<display-name>`, and the

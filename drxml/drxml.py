@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import shutil
 import sys
 import tempfile
 import types
@@ -92,10 +93,20 @@ def log(message: Any, level: Optional[int] = None) -> None:
 
 
 def get_api(cache_path: Optional[Path] = None) -> tvapi.Api:
+    """Api with a cache dir nothing else can reach.
+
+    The cache dir holds the request cache and the Api reads a pickled token.p
+    from it. A fixed path under the shared temp dir can be pre-created by
+    another user on the box, who could then plant a token.p that gets
+    unpickled as the cron account, so the default is a private directory that
+    only this process knows. refresh=False skips the token refresh entirely:
+    the guide reads public schedules and never logs in, so there is no token
+    to load in the first place.
+    """
     if cache_path is None:
-        cache_path = Path(tempfile.gettempdir()) / 'drnu-drxml'
+        cache_path = Path(tempfile.mkdtemp(prefix='drnu-drxml-'))
     cache_path.mkdir(parents=True, exist_ok=True)
-    return tvapi.Api(cache_path, tr, get_setting, log_func=log)
+    return tvapi.Api(cache_path, tr, get_setting, log_func=log, refresh=False)
 
 
 class Program:
@@ -217,11 +228,20 @@ def generate(channels: Sequence[Channel] = (), programs: Sequence[Program] = (),
     if file is None:
         return xml
 
-    # write and rename so a grabber reading guide.xml never sees half a file
+    # write and rename so a grabber reading guide.xml never sees half a file.
+    # A cron run and a manual run can overlap, so each writes its own temp
+    # name beside the target: a shared one would let the faster run rename
+    # the file the slower one is still writing.
     target = Path(file)
-    tmp = target.with_name(target.name + '.tmp')
-    tmp.write_text(xml, encoding='utf-8')
-    os.replace(tmp, target)
+    tmp = target.with_name(f'{target.name}.{os.getpid()}.{os.urandom(4).hex()}.tmp')
+    fd = os.open(tmp, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o666)
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8') as fh:
+            fh.write(xml)
+        os.replace(tmp, target)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
     return None
 
 
@@ -234,23 +254,26 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     args = aparser.parse_args(argv)
 
     api = get_api()
+    try:
+        print('getting channels...')
+        channels = get_channels(api)
 
-    print('getting channels...')
-    channels = get_channels(api)
+        if args.hours is not None:
+            print(f'getting schedules, for a {args.hours} hours...')
+            duration = int(args.hours)
+            hour = None
+        else:
+            print(f'getting schedules, for a {args.days} days...')
+            duration = int(args.days) * 24
+            hour = 0  # from midnight, so today is on the guide in full
 
-    if args.hours is not None:
-        print(f'getting schedules, for a {args.hours} hours...')
-        duration = int(args.hours)
-        hour = None
-    else:
-        print(f'getting schedules, for a {args.days} days...')
-        duration = int(args.days) * 24
-        hour = 0  # from midnight, so today is on the guide in full
+        programs = get_programs(api, hour=hour, duration=duration)
 
-    programs = get_programs(api, hour=hour, duration=duration)
-
-    print(f'writing "{args.output_file}"')
-    generate(channels, programs, args.output_file)
+        print(f'writing "{args.output_file}"')
+        generate(channels, programs, args.output_file)
+    finally:
+        # the private cache dir of this run goes with it
+        shutil.rmtree(str(api.cachePath), ignore_errors=True)
     return 0
 
 

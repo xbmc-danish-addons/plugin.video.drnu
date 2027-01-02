@@ -5,6 +5,9 @@ drxml/drxml.py is a script, not a package module, so it is imported by path.
 It reuses resources.lib.tvapi but has to run outside Kodi, where xbmc does not
 exist: the last test runs it as a subprocess to keep that path honest.
 """
+import os
+import shutil
+import stat
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -150,6 +153,77 @@ def test_generate_writes_the_file_atomically(tmp_path):
 
 def test_generate_is_not_handed_mutable_defaults():
     assert ET.fromstring(drxml.generate()).tag == 'tv'
+
+
+def test_generate_survives_an_overlapping_run(tmp_path, monkeypatch):
+    """A cron run and a manual run can both be between write and rename."""
+    channel = drxml.Channel()
+    channel.id = CHANNEL_A
+    channel.name = 'DR1'
+    target = tmp_path / 'guide.xml'
+    real_replace = os.replace
+    renamed = []
+
+    def replace(src, dst):
+        renamed.append(src)
+        if len(renamed) == 1:
+            # the other run finishes first, while this one still holds its
+            # temp file open
+            drxml.generate([channel], [], target)
+        real_replace(src, dst)
+
+    monkeypatch.setattr(drxml.os, 'replace', replace)
+
+    drxml.generate([channel], [drxml.get_program(_schedule())], target)
+
+    assert len(renamed) == 2, 'both runs renamed their own temp file'
+    assert renamed[0] != renamed[1]
+    assert ET.parse(target).getroot().tag == 'tv'
+    assert list(tmp_path.iterdir()) == [target]
+
+
+def test_get_api_uses_a_fresh_private_cache_dir(tmp_path, monkeypatch):
+    # a fixed path under the shared temp dir can be created first by another
+    # user on the box, who could then plant a token.p for the Api to unpickle
+    monkeypatch.setattr(drxml.tempfile, 'tempdir', str(tmp_path))
+
+    first = drxml.get_api()
+    second = drxml.get_api()
+    try:
+        assert first.cachePath.parent == tmp_path
+        assert first.cachePath != second.cachePath
+        assert first.cachePath.name.startswith('drnu-drxml-')
+        assert stat.S_IMODE(first.cachePath.stat().st_mode) == 0o700
+    finally:
+        shutil.rmtree(str(first.cachePath), ignore_errors=True)
+        shutil.rmtree(str(second.cachePath), ignore_errors=True)
+
+
+def test_get_api_never_reads_the_token_file(tmp_path, monkeypatch):
+    """The guide needs no login, so the token refresh (and its unpickle) is off."""
+    monkeypatch.setattr(drxml.tempfile, 'tempdir', str(tmp_path))
+
+    def no_refresh(self):
+        raise AssertionError('drxml must not refresh tokens')
+
+    monkeypatch.setattr(drxml.tvapi.Api, 'refresh_tokens', no_refresh)
+
+    api = drxml.get_api()
+
+    shutil.rmtree(str(api.cachePath), ignore_errors=True)
+
+
+def test_main_removes_its_cache_dir(tmp_path, monkeypatch):
+    monkeypatch.setattr(drxml.tempfile, 'tempdir', str(tmp_path))
+    monkeypatch.setattr(drxml, 'get_channels', lambda api: [])
+    monkeypatch.setattr(drxml, 'get_programs', lambda api, duration=24, hour=None: [])
+
+    target = tmp_path / 'guide.xml'
+
+    assert drxml.main([str(target)]) == 0
+
+    assert ET.parse(target).getroot().tag == 'tv'
+    assert list(tmp_path.iterdir()) == [target]
 
 
 class FakeApi:
