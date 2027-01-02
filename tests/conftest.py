@@ -29,6 +29,7 @@ import inputstreamhelper  # noqa: E402
 
 from resources.lib import addon  # noqa: E402
 from resources.lib.kodiutils import get_addon  # noqa: E402
+from resources.lib.searchhistory import SearchHistory  # noqa: E402
 
 PLUGIN_URL = 'plugin://plugin.video.drnu/'
 
@@ -113,6 +114,7 @@ def handle(addon_handle, tmp_path):
     get_addon().settings.update(DEFAULT_SETTINGS)
     # keep the search pickle out of the tracked userdata tree
     addon_handle.search_path = tmp_path / 'search6.pickle'
+    addon_handle.search_history = SearchHistory(tmp_path / 'search_history.json')
     return addon_handle
 
 

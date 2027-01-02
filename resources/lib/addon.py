@@ -35,6 +35,7 @@ from resources.lib.kodiutils import (
     bool_setting,
     get_addon,
     get_addon_info,
+    get_keyboard_input,
     get_setting,
     kodi_version_major,
     log,
@@ -43,6 +44,7 @@ from resources.lib.kodiutils import (
     tr,
     version,
 )
+from resources.lib.searchhistory import SearchHistory
 from resources.lib.subtitles import resolve_subtitle_action
 
 # written once the pre-7.3 purge has fully succeeded; its absence is what makes
@@ -122,6 +124,7 @@ class DrDkTvAddon:
         self.cache_path.mkdir(parents=True, exist_ok=True)
 
         self.search_path = self.cache_path / 'search6.pickle'
+        self.search_history = SearchHistory(self.cache_path / 'search_history.json')
         self.fanart_image = str(resources_path() / 'media' / 'fanart.jpg')
 
         self._purge_pre_7_3_state()
@@ -294,37 +297,75 @@ class DrDkTvAddon:
         xbmcplugin.addDirectoryItems(self._plugin_handle, items)
         xbmcplugin.endOfDirectory(self._plugin_handle)
 
-    def search(self):
-        keyboard = xbmc.Keyboard('', tr(30002))
-        keyboard.doModal()
+    def showSearch(self):
+        """The search folder: 'New search' first, then the recent terms."""
         directoryItems = []
-        if keyboard.isConfirmed():
-            keyword = keyboard.getText()
-            search_results = self.api.search(keyword)
-            for key in [
-                    'series',
-                    'playable',
-                    'competitions',
-                    'confederations',
-                    'events',
-                    'movies',
-                    'newshighlights',
-                    'persons',
-                    'teams',
-                    'tv']:
-                if search_results[key]['size'] > 0:
-                    url = self._plugin_url + f"?searchresult={key}"
-                    label = f'{key.capitalize()} ({search_results[key]["size"]} {tr(30913)})'
-                    directoryItems.append((url, xbmcgui.ListItem(label, offscreen=True), True,))
+        item = xbmcgui.ListItem(tr(30920), offscreen=True)
+        item.setArt({'fanart': self.fanart_image, 'icon': str(resources_path() / 'icons/search.png')})
+        item.addContextMenuItems(self.menuItems, False)
+        directoryItems.append((self._plugin_url + '?show=searchnew', item, True))
 
-            if directoryItems:
-                with self.search_path.open('wb') as fh:
-                    pickle.dump(search_results, fh)
+        terms = self.search_history.terms()
+        if terms:
+            # a context menu item is a script call, so it cannot end a
+            # directory; it clears or removes and rebuilds the list instead
+            clear_item = (tr(30922), f'RunPlugin({self._plugin_url}?clearsearchhistory=1)')
+            for term in terms:
+                item = xbmcgui.ListItem(term, offscreen=True)
+                item.setArt({'fanart': self.fanart_image, 'icon': str(resources_path() / 'icons/search.png')})
+                remove_item = (tr(30921), f'RunPlugin({self._plugin_url}?delsearchterm={urlparse.quote(term, safe="")})')
+                item.addContextMenuItems(self.menuItems + [remove_item, clear_item], False)
+                url = self._plugin_url + '?show=searchterm&term=' + urlparse.quote(term, safe='')
+                directoryItems.append((url, item, True))
+
+        xbmcplugin.addDirectoryItems(self._plugin_handle, directoryItems)
+        xbmcplugin.endOfDirectory(self._plugin_handle)
+
+    def search(self):
+        """Ask for a search term, then list what it found."""
+        keyword = (get_keyboard_input(tr(30002)) or '').strip()
+        directoryItems = []
+        if keyword:
+            self.search_history.add(keyword)
+            directoryItems = self.search_items(keyword)
 
         # always end the directory, also on cancel or zero results,
         # otherwise Kodi is left showing a busy spinner
         xbmcplugin.addDirectoryItems(self._plugin_handle, directoryItems)
         xbmcplugin.endOfDirectory(self._plugin_handle)
+
+    def showSearchResults(self, keyword):
+        """Search a stored term and list what it found, just like search()."""
+        # picking a term moves it back to the top of the history
+        self.search_history.add(keyword)
+        xbmcplugin.addDirectoryItems(self._plugin_handle, self.search_items(keyword))
+        xbmcplugin.endOfDirectory(self._plugin_handle)
+
+    def search_items(self, keyword):
+        """The 'Series (3 found)' entries for a search term, one per group."""
+        directoryItems = []
+        search_results = self.api.search(keyword)
+        for key in [
+                'series',
+                'playable',
+                'competitions',
+                'confederations',
+                'events',
+                'movies',
+                'newshighlights',
+                'persons',
+                'teams',
+                'tv']:
+            if search_results[key]['size'] > 0:
+                url = self._plugin_url + f"?searchresult={key}"
+                label = f'{key.capitalize()} ({search_results[key]["size"]} {tr(30913)})'
+                directoryItems.append((url, xbmcgui.ListItem(label, offscreen=True), True,))
+
+        if directoryItems:
+            with self.search_path.open('wb') as fh:
+                pickle.dump(search_results, fh)
+
+        return directoryItems
 
     def kodi_item(self, item, is_season=False):
         return gui.kodi_item(self._plugin_url, self.api, self.menuItems, self.fanart_image, item, is_season)
@@ -532,6 +573,8 @@ class DrDkTvAddon:
                 'addfavorite': self._route_addfavorite,
                 'delfavorite': self._route_delfavorite,
                 'delwatched': self._route_delwatched,
+                'delsearchterm': self._route_delsearchterm,
+                'clearsearchhistory': self._route_clearsearchhistory,
                 'loginnow': self._route_login,
                 're-cache': self._route_recache,
             }
@@ -569,7 +612,9 @@ class DrDkTvAddon:
     def _route_show(self, params):
         routes = {
             'liveTV': self.showLiveTV,
-            'search': self.search,
+            'search': self.showSearch,
+            'searchnew': self.search,
+            'searchterm': lambda: self.showSearchResults(params['term']),
             'areaselector': self.showAreaSelector,
             'mylist': lambda: self.listEpisodes(self.api.get_mylist()),
             'continue': lambda: self.listEpisodes(self.api.get_continue()),
@@ -623,6 +668,14 @@ class DrDkTvAddon:
     def _route_delfavorite(self, params):
         self.api.delete_from_mylist(params['delfavorite'])
         self.refresh_ui('?show=mylist')
+
+    def _route_delsearchterm(self, params):
+        self.search_history.remove(params['delsearchterm'])
+        self.refresh_ui('?show=search')
+
+    def _route_clearsearchhistory(self, params):
+        self.search_history.clear()
+        self.refresh_ui('?show=search')
 
     def _route_delwatched(self, params):
         self.api.delete_from_watched(params['delwatched'])

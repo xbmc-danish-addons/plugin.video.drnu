@@ -40,7 +40,7 @@ LANGUAGE = import_language(language=settings.get('locale.language'))
 class Keyboard:  # pylint: disable=useless-object-inheritance
     """A stub implementation of the xbmc Keyboard class"""
 
-    def __init__(self, line='', heading=''):
+    def __init__(self, line='', heading='', hidden=False):
         """A stub constructor for the xbmc Keyboard class"""
 
     def doModal(self, autoclose=0):

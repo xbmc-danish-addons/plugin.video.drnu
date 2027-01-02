@@ -357,3 +357,16 @@ msgstr ""
 msgctxt "#30916"
 msgid "drnu addon crash"
 msgstr ""
+
+
+msgctxt "#30920"
+msgid "Ny søgning"
+msgstr ""
+
+msgctxt "#30921"
+msgid "Fjern fra listen"
+msgstr ""
+
+msgctxt "#30922"
+msgid "Ryd søgehistorik"
+msgstr ""
